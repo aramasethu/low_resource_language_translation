@@ -1,0 +1,2301 @@
+source,reference,hypothesis,num_examples,prompt,examples_used
+"And they do traffic with these thing, and really many people have become poor.",وهربوا برشا حاجات ويقعدوا لعباد فقراء,وهوما بيشترون هذاكشي، وعبيد كثير ازدادوا الفقراء.,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): Before Egypt was in war with England and many other countries and many people stayed depressed  but there where others who work hard and really they could win
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+قبل كان المصري في حرب مع الأنجليز وبلدان اخرين و فما برشا ناس مانجموا يعملوا شيء وفما عباد كافحت وربحت الحرب<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and they do not care about those who are harmed with these cigarettes
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و ما يهمهمش إلي سواقر معمولة من بيتاذو<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): And they do traffic with these thing, and really many people have become poor.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""Before Egypt was in war with England and many other countries and many people stayed depressed  but there where others who work hard and really they could win"", ""target"": ""قبل كان المصري في حرب مع الأنجليز وبلدان اخرين و فما برشا ناس مانجموا يعملوا شيء وفما عباد كافحت وربحت الحرب""}, {""source"": ""and they do not care about those who are harmed with these cigarettes"", ""target"": ""و ما يهمهمش إلي سواقر معمولة من بيتاذو""}]"
+who oppress his wife won't think about his sister and he won't think but himself it means his interested if somebody id oppressing his sister and his interested only in him self,اللي يظلم مرتو مايخممش في اختو مايخمم كان في روحو يعني ما يهموش كان حد ظلملو اختو مايهمو كان في روحو,اللي يعذيب مراته ما يفكرش فاختيه وهو ما يتفكر غير نفسه ذا يعني مصلحتو لو كان معذيب اختوه ومصروفو فقط عليه نafs,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): But sometimes one sees what's before him as he wishes. If in this period in which shes thinks over she didn't find any
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اماساعات واحد يرا اللي قدامو كيفما هو يحب يراه في الفترة اللي باش تخمم فيها ما لقيتش<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): We write it, but that doesn't mean there shouldn't be a topic called introduce yourself and every new member of the forum can give us even a little introduction about himself.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نكتبوها اما هذا ما يمنعش ان يقعد موضوع اسمو عرف نفسك و كل مشترك جديد بالمنتدى يحكيلنا شوية على روحو<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): who oppress his wife won't think about his sister and he won't think but himself it means his interested if somebody id oppressing his sister and his interested only in him self
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""But sometimes one sees what's before him as he wishes. If in this period in which shes thinks over she didn't find any"", ""target"": ""اماساعات واحد يرا اللي قدامو كيفما هو يحب يراه في الفترة اللي باش تخمم فيها ما لقيتش""}, {""source"": ""We write it, but that doesn't mean there shouldn't be a topic called introduce yourself and every new member of the forum can give us even a little introduction about himself."", ""target"": ""نكتبوها اما هذا ما يمنعش ان يقعد موضوع اسمو عرف نفسك و كل مشترك جديد بالمنتدى يحكيلنا شوية على روحو""}]"
+Video exclusive and unique,مقطع حصري وفريد,فيديو حكر ومميز,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and unique but you don't see any replies on it and the topic dies
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ومميز و ماكش بش تلقى عليه ردود و يموت الموضوع<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): merci zoro seriously i wanted this song i can put it as tone secondly merci and always all exclusive at you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ميرسى يازورو برشا الحق انا كنت نحب الغناية هكا الواحد ينجم يحطها صونوري ميرسى مرة اخرى وديما هكا الحصرى عندك<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Video exclusive and unique
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and unique but you don't see any replies on it and the topic dies"", ""target"": ""ومميز و ماكش بش تلقى عليه ردود و يموت الموضوع""}, {""source"": ""merci zoro seriously i wanted this song i can put it as tone secondly merci and always all exclusive at you"", ""target"": ""ميرسى يازورو برشا الحق انا كنت نحب الغناية هكا الواحد ينجم يحطها صونوري ميرسى مرة اخرى وديما هكا الحصرى عندك""}]"
+in spite of emotion exchange between us,بالرغم المشاعر متبادلة بيناتنا,بالرغم من تبادل المشاعر بيننا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): Depending on the situation in front of you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+حسب الموقف اللي قدامك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and was able to bear my separation and between us a promise
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ونجمت تستحمل فراقي وبيناتنا وعد<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): in spite of emotion exchange between us
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""Depending on the situation in front of you"", ""target"": ""حسب الموقف اللي قدامك""}, {""source"": ""and was able to bear my separation and between us a promise"", ""target"": ""ونجمت تستحمل فراقي وبيناتنا وعد""}]"
+What are you waiting from thieves ?,شنوا تستنى من السراق؟,ما تخترص من اللصوص ؟,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): oh lost people in the forests..not stupid, what are you waiting for?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يا شعب يا ضايع ماكش غبي فاش تستنى<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): to the people who are lost in the jungles, you are stupid what are you waiting?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يا شعب يا ضايع ماكش غبي فاش تستنى<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): What are you waiting from thieves ?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""oh lost people in the forests..not stupid, what are you waiting for?"", ""target"": ""يا شعب يا ضايع ماكش غبي فاش تستنى""}, {""source"": ""to the people who are lost in the jungles, you are stupid what are you waiting?"", ""target"": ""يا شعب يا ضايع ماكش غبي فاش تستنى""}]"
+"I don't know why people keep visiting the blog area, although it is been empty for a while now and no one is writing any thing",انا ما نعرفش علاش الناس مازالو يدخلوا للبلوق و هو فارغ مافيه شئ وماعادش حد يكتب فيه,مشبعوش علااش الناس بزورو المكان دياالمدونة، بالرغم من إنها مكتوفة منذ وقت طويل ولا حد يكتب شيئ,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): And I know why you didn't like to report, and this is the crux of the topic, which Katr El nada blog is talking about, and it's breaking the wall of silence.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وانا نعرف علا ش انت ما حبيتش تبلغ و هذا هو صلب الوضوع اللي مدونة قطر الندى تحكي عليه وهو كسر جدار الصمت<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I don't know why , like having a thread that got deleted before without knowing the reason
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ماعرفتش علاش إلتوا مانحولي الموضوع وشنوا سبب<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): I don't know why people keep visiting the blog area, although it is been empty for a while now and no one is writing any thing
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""And I know why you didn't like to report, and this is the crux of the topic, which Katr El nada blog is talking about, and it's breaking the wall of silence."", ""target"": ""وانا نعرف علا ش انت ما حبيتش تبلغ و هذا هو صلب الوضوع اللي مدونة قطر الندى تحكي عليه وهو كسر جدار الصمت""}, {""source"": ""I don't know why , like having a thread that got deleted before without knowing the reason"", ""target"": ""ماعرفتش علاش إلتوا مانحولي الموضوع وشنوا سبب""}]"
+"what is up moon, how do you do? will you log in to the internet or not?",شنوة يا حلوة شعاملة شنوى ماكش باش تكنكتي,ما حبيبة القمر، كيفك؟ هادرة دخلي في الإنترنت أم لا؟,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): hi how are you...or should i say it in Lebanese accent cause the forum is shami
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مرحبا بيكم ولا نقول عسلامة على خاطر المنتدى الشامي<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): If only to know what is required of me, and how to joine you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+قولي شنوا نعمل باش ندخل معاكم<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): what is up moon, how do you do? will you log in to the internet or not?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""hi how are you...or should i say it in Lebanese accent cause the forum is shami"", ""target"": ""مرحبا بيكم ولا نقول عسلامة على خاطر المنتدى الشامي""}, {""source"": ""If only to know what is required of me, and how to joine you"", ""target"": ""قولي شنوا نعمل باش ندخل معاكم""}]"
+because you are a personality that i can not describe,على خاطرك شخصية بلحق منجمش نوصفها,لأنك شخصية لا استطيعوصفها,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): This is not a convincing reason my dear sister Safy, maybe because you are still new to the forum. Once you become familiar with the members you can't leave the forum again, you will know that later.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+هذا مش سبب مقنع اختي العزيزة صافي يمكن توا على خاطر مازلت جديدة و توا كيف تستانس بالاعضاء معادش تنجم تخلي المنتدى و الايام بيناتنا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and I would like to tell you that whatever I write and whatever I describe, believe me it's one in a million of the what's real, because it's really a dream come true beyond imagination.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و نحب نقلك اني مهما كتبت و مهما وصفت صدقني ما يجيش واحد في المليون من الحقيقة على خاطر بالحق الحلم ولى حقيقة فوق الخيال<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): because you are a personality that i can not describe
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""This is not a convincing reason my dear sister Safy, maybe because you are still new to the forum. Once you become familiar with the members you can't leave the forum again, you will know that later."", ""target"": ""هذا مش سبب مقنع اختي العزيزة صافي يمكن توا على خاطر مازلت جديدة و توا كيف تستانس بالاعضاء معادش تنجم تخلي المنتدى و الايام بيناتنا""}, {""source"": ""and I would like to tell you that whatever I write and whatever I describe, believe me it's one in a million of the what's real, because it's really a dream come true beyond imagination."", ""target"": ""و نحب نقلك اني مهما كتبت و مهما وصفت صدقني ما يجيش واحد في المليون من الحقيقة على خاطر بالحق الحلم ولى حقيقة فوق الخيال""}]"
+"Really Banboon, your topics are real nice and waiting for more of you",برسمي يا بنبونة كلك تحفة و نستناو منك اكثر,حقيقة يا بن بون، موضوعاتك حلوين جدًا ورماني انتظار المزيد منك,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): You are lightening Heba, we missed you. God make it all good. Thank you for passing by, and hopefully all your days will be happy, but this lady
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+منورة يا هبة والله ليك وحشة و ان شاء الله خير نشكرك على مرورك لحلو و يا رب تكون ايامك الكلها سعيدة اما المرا هذي<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Ninja thank you for keeping up with my topics and as you advised me in the brides section and assured that this food is nice you and Nehal
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نشكرك يا نينجا على متابعتك مواضيعي الكل وعلى نصيحتك ليا في قسم تجهيز العرايس و انك اكدت اللي الاكلة هاذي حلوة انت و نهال<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Really Banboon, your topics are real nice and waiting for more of you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""You are lightening Heba, we missed you. God make it all good. Thank you for passing by, and hopefully all your days will be happy, but this lady"", ""target"": ""منورة يا هبة والله ليك وحشة و ان شاء الله خير نشكرك على مرورك لحلو و يا رب تكون ايامك الكلها سعيدة اما المرا هذي""}, {""source"": ""Ninja thank you for keeping up with my topics and as you advised me in the brides section and assured that this food is nice you and Nehal"", ""target"": ""نشكرك يا نينجا على متابعتك مواضيعي الكل وعلى نصيحتك ليا في قسم تجهيز العرايس و انك اكدت اللي الاكلة هاذي حلوة انت و نهال""}]"
+and love whatever you want because you are going to leave it..,حب كل الي تريدوا على خاطرك ماشي و مخليه,واحب كلشي تريده لأنك راح تخليقله..,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): Moneer, you are nothing. None of us is better than the other. And I am not ashamed to tell you that my wife doesn't love me. At least she didn't leave me for someone else.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+منير انت ما تجي شيء و مافماش شكون خير من صاحبوا الكلنا كيف كيف وانا مانيش حاشم كيف قتلك مرتي ما تحبنيش على الأقل ما سيبتنيش على خاطر واحد اخر<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): What is wrong if you say to your mother I love you! You might feel strange first but if you keep saying it again and again you would start seeing amazing results
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+شفيها كان تقول لامك نحبك من لول باش تستغرب اما كان تقولهالها ديما توى ترى نتيجة هايلة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and love whatever you want because you are going to leave it..
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""Moneer, you are nothing. None of us is better than the other. And I am not ashamed to tell you that my wife doesn't love me. At least she didn't leave me for someone else."", ""target"": ""منير انت ما تجي شيء و مافماش شكون خير من صاحبوا الكلنا كيف كيف وانا مانيش حاشم كيف قتلك مرتي ما تحبنيش على الأقل ما سيبتنيش على خاطر واحد اخر""}, {""source"": ""What is wrong if you say to your mother I love you! You might feel strange first but if you keep saying it again and again you would start seeing amazing results"", ""target"": ""شفيها كان تقول لامك نحبك من لول باش تستغرب اما كان تقولهالها ديما توى ترى نتيجة هايلة""}]"
+you know what pisses me the most?,تعرف شنوى اللي غايظني أكثر ؟,عرفتشن ما كايجيبلك المزاجة الكبير؟,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): The person who knows you well should kn ow what bothers you.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+العبد اللي يعرفك بالباهي المفروض يعرف شنوى يغششك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I know how much you mind the subject.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انا نعرف اللي الموضوع هذا يهمك برشا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): you know what pisses me the most?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""The person who knows you well should kn ow what bothers you."", ""target"": ""العبد اللي يعرفك بالباهي المفروض يعرف شنوى يغششك""}, {""source"": ""I know how much you mind the subject."", ""target"": ""انا نعرف اللي الموضوع هذا يهمك برشا""}]"
+and from the point of view of boys who take the subject as just a waste of time not something else,وحسب الشباب الموضوع مضيعة للوقت و اكهو,من وجه نظر الولاد اللي يرون الموضوع مجرد هدر من الزمان ما غير شي تاني,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): And I chosen my way that the talking or friendship of the boys is forbidden because as I said in the beginning
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و انا خذيت قرار اللي كلام ولا صحبة الولاد ممنوعة على خاطر كيما قلت مالاول<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): this is not done by all girls, of course. but we know that it definitely happens,and really it's time to change our opinions.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+لكلام هذا مايعملوهش لبنات الكل أما جاء الوقت بش نصلحو و نبدلوا راينا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and from the point of view of boys who take the subject as just a waste of time not something else
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""And I chosen my way that the talking or friendship of the boys is forbidden because as I said in the beginning"", ""target"": ""و انا خذيت قرار اللي كلام ولا صحبة الولاد ممنوعة على خاطر كيما قلت مالاول""}, {""source"": ""this is not done by all girls, of course. but we know that it definitely happens,and really it's time to change our opinions."", ""target"": ""لكلام هذا مايعملوهش لبنات الكل أما جاء الوقت بش نصلحو و نبدلوا راينا""}]"
+possible you return to many books and read judgments of every sheikh in explanation,تنجم ترجع لبرشا كتب و تقرا اجتهاد كل شيخ في التفسير,ممكن ترجع للكتب كتير وتقرا أحكام كل شيخ بتوضيح,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and i wish you will tell us about all your cases in a all of egypt
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انشاء الله تولي تحكيلنا كيفاش تصول و تجول في صالات المحاكم في مصر الكل<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): possible you return to many books and read judgments of every sheikh in explanation
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife"", ""target"": ""واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك""}, {""source"": ""and i wish you will tell us about all your cases in a all of egypt"", ""target"": ""انشاء الله تولي تحكيلنا كيفاش تصول و تجول في صالات المحاكم في مصر الكل""}]"
+oh sure Ala' deserved it but if you're a football fan you'd have known that he's strongly wounded and will sit for a month and his level will sure decrease,بالطبيعة علاء يستحق كان جيت اتبع الكورة راك عرفت اللي هو مضروب وضربيو خطيرة ماهوش باش يلعب شهر واكيد مستواه باش يطيح يا كبتن,أوه أكيد علاء يستاهل لكن إذا كنت مشجع كرة قدم فكنت تعرف أنه مصاب قوي وقاعد يخدع شهر وسيفنقص مستواه بالتأكيد,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): And sure i won't be happy if he left me , although that i wouldn't blame him a lot if he did so
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و اكيد مانيش باش نفرح كان هو سيبني و لو اني ما كنتش باش نلوموا كان عمل هكا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): You are lightening Heba, we missed you. God make it all good. Thank you for passing by, and hopefully all your days will be happy, but this lady
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+منورة يا هبة والله ليك وحشة و ان شاء الله خير نشكرك على مرورك لحلو و يا رب تكون ايامك الكلها سعيدة اما المرا هذي<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): oh sure Ala' deserved it but if you're a football fan you'd have known that he's strongly wounded and will sit for a month and his level will sure decrease
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""And sure i won't be happy if he left me , although that i wouldn't blame him a lot if he did so"", ""target"": ""و اكيد مانيش باش نفرح كان هو سيبني و لو اني ما كنتش باش نلوموا كان عمل هكا""}, {""source"": ""You are lightening Heba, we missed you. God make it all good. Thank you for passing by, and hopefully all your days will be happy, but this lady"", ""target"": ""منورة يا هبة والله ليك وحشة و ان شاء الله خير نشكرك على مرورك لحلو و يا رب تكون ايامك الكلها سعيدة اما المرا هذي""}]"
+"on your face, but when a genius like me stand in a front of an animal like you",كيفاش واحد عبقري كيفي يقف قدام حيوان كيفك,على وجهك، لكن لما يقدام جينιος مثلّي يقف قدام حيوان كتاني,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): Depending on the situation in front of you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+حسب الموقف اللي قدامك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): come on man to stand in front of them better than they stand in front of us
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ايجا يا عمي نقفوا قدامهما خير ماللي يقفوا قدامنا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): on your face, but when a genius like me stand in a front of an animal like you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""Depending on the situation in front of you"", ""target"": ""حسب الموقف اللي قدامك""}, {""source"": ""come on man to stand in front of them better than they stand in front of us"", ""target"": ""ايجا يا عمي نقفوا قدامهما خير ماللي يقفوا قدامنا""}]"
+and tell her  a lot of things about your worrying and problems,وتحكيلها برشا حاجات عليك مشاكلك همومك,وتوصلها بزاف من الحاجات عن همك و مشاكلك,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): there a lot of things that tell us shut up and brake us...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+فما برشا حاجات تسكتنا و توقفنا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and i wish you will tell us about all your cases in a all of egypt
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انشاء الله تولي تحكيلنا كيفاش تصول و تجول في صالات المحاكم في مصر الكل<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and tell her  a lot of things about your worrying and problems
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""there a lot of things that tell us shut up and brake us..."", ""target"": ""فما برشا حاجات تسكتنا و توقفنا""}, {""source"": ""and i wish you will tell us about all your cases in a all of egypt"", ""target"": ""انشاء الله تولي تحكيلنا كيفاش تصول و تجول في صالات المحاكم في مصر الكل""}]"
+"look my great brother, the expensive not in the Hama",شوف يا خويا الغلا موش من السخانة,انظري يا اخو الصغير، المرهق ما فية هاما,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): An advice from a loyal brother, when I was in the army I used to spend my time sleeping! This way I defeated the harsh life
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نصيحة من خو مخلص كيف كنت في الجيش كنت نعدي وقتي راقد .. وهكا نجمت نعدي الوقت<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I am with you my dear brother in all that you said
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+أنا معاك ياخويا في كلامك الكل<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): look my great brother, the expensive not in the Hama
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""An advice from a loyal brother, when I was in the army I used to spend my time sleeping! This way I defeated the harsh life"", ""target"": ""نصيحة من خو مخلص كيف كنت في الجيش كنت نعدي وقتي راقد .. وهكا نجمت نعدي الوقت""}, {""source"": ""I am with you my dear brother in all that you said"", ""target"": ""أنا معاك ياخويا في كلامك الكل""}]"
+"and why would you stay silent for time, talk",علاش تسكت للوقت تكلم,وا لماذا تبقى ساكت لفترة، تكلم,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): And I know why you didn't like to report, and this is the crux of the topic, which Katr El nada blog is talking about, and it's breaking the wall of silence.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وانا نعرف علا ش انت ما حبيتش تبلغ و هذا هو صلب الوضوع اللي مدونة قطر الندى تحكي عليه وهو كسر جدار الصمت<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and if you caught him , he would say : i`m going out , and quickly slams the door
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و كان شديتو توا يقلك انا هابط ويسكر الباب فيسع<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and why would you stay silent for time, talk
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""And I know why you didn't like to report, and this is the crux of the topic, which Katr El nada blog is talking about, and it's breaking the wall of silence."", ""target"": ""وانا نعرف علا ش انت ما حبيتش تبلغ و هذا هو صلب الوضوع اللي مدونة قطر الندى تحكي عليه وهو كسر جدار الصمت""}, {""source"": ""and if you caught him , he would say : i`m going out , and quickly slams the door"", ""target"": ""و كان شديتو توا يقلك انا هابط ويسكر الباب فيسع""}]"
+Believe me man if I gave up on my right once I will give many times,صدقني يا باشا كان إتنازلت على حقي مرة بش نتنازل برشا,آمن بيي يا رجل لو انساك على حقّي مرّة، هكذا سأعطي مرات كتير,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): would reach me even if I hold my self in the roof
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+باش توصلي حتى كان علقت روحي في السقف<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and I feel that I am about to give him, and put my hand in my pocket
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و حسيت باش يعطيه ياخي حطيت يدي في جيبي<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Believe me man if I gave up on my right once I will give many times
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""would reach me even if I hold my self in the roof"", ""target"": ""باش توصلي حتى كان علقت روحي في السقف""}, {""source"": ""and I feel that I am about to give him, and put my hand in my pocket"", ""target"": ""و حسيت باش يعطيه ياخي حطيت يدي في جيبي""}]"
+"and also the woman, the latest fashion",و زادة المراة و احدث الازياء,وعلى الأغلب المرأة، الموضة الأخيرة,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): And the woman forgot her womanhood
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وتجاهلت المرأة أنوثتها<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and two man's are walking and seeing her, so one say to the other, oh did you see how much this woman love her husband?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وزوز رجال ماشيين و شافوها قام واحد قال للاخر شوف لمراء هاذي قاداش تحب راجلها؟<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and also the woman, the latest fashion
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""And the woman forgot her womanhood"", ""target"": ""وتجاهلت المرأة أنوثتها""}, {""source"": ""and two man's are walking and seeing her, so one say to the other, oh did you see how much this woman love her husband?"", ""target"": ""وزوز رجال ماشيين و شافوها قام واحد قال للاخر شوف لمراء هاذي قاداش تحب راجلها؟""}]"
+"in a don't want honey from you, greetings, ""ALA FOULI""",ما نحبش العسل من عندك سلم على الفولي,"ما بحتاج لسكين منك، تحية، ""الا فولي""",2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): i hope not you fall in it i don't know that this Egypt is a country was not as my country
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نتمنى ماتغلطوش و ما كنتش نعرف اللي مصر بلاد ما عادش كيف بلادي<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Yes Husseini , why don't you answer me , or even come to the family , are you sick or what? please reply to me in the thread
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اه يا حسيني انت علاش ما تجاوبنيش هاك تهبط للعشيرة وانت تاعب بالله جاوبني<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): in a don't want honey from you, greetings, ""ALA FOULI""
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""i hope not you fall in it i don't know that this Egypt is a country was not as my country"", ""target"": ""نتمنى ماتغلطوش و ما كنتش نعرف اللي مصر بلاد ما عادش كيف بلادي""}, {""source"": ""Yes Husseini , why don't you answer me , or even come to the family , are you sick or what? please reply to me in the thread"", ""target"": ""اه يا حسيني انت علاش ما تجاوبنيش هاك تهبط للعشيرة وانت تاعب بالله جاوبني""}]"
+"my son these doctors are living in their world alone, there is a correction for the repeated, deleted, late and many other things",يا ولدي الدكاترة هاذم في كوكب وحدهم مش بتصحيح وإلغاء وتوخير بركة في برشة حاجات أخرى,بني، هؤلاء الأطباء هم يعيشوا في عالمهم الوحيد، فيه تعليم للكرور، مكتوب، متأخر وهدة حجات تانية,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): And he's studying in university and people are homeles and a lot of other things.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وهو في الجامعة وناس مشردين في الشوارع وحاجات برشا برشا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Peace be upon you, by the way, this is my first time to participate in such discussion, But I feel that there is no one in the whole world.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+السلام عليكم على فكرة هذي اول مرة نشارك في المناقشة اما نحس اللي ما فما حد في العالم الكل<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): my son these doctors are living in their world alone, there is a correction for the repeated, deleted, late and many other things
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""And he's studying in university and people are homeles and a lot of other things."", ""target"": ""وهو في الجامعة وناس مشردين في الشوارع وحاجات برشا برشا""}, {""source"": ""Peace be upon you, by the way, this is my first time to participate in such discussion, But I feel that there is no one in the whole world."", ""target"": ""السلام عليكم على فكرة هذي اول مرة نشارك في المناقشة اما نحس اللي ما فما حد في العالم الكل""}]"
+and then,اما بعد,وبعد ذلك,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): then many problems will happen and lead to divorce
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ومبعد تصير مشاكل توصلهم للطلاق<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and of it is a team at the journal, then see it
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+شوف كان هبطوا الفريق في الجريدة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and then
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""then many problems will happen and lead to divorce"", ""target"": ""ومبعد تصير مشاكل توصلهم للطلاق""}, {""source"": ""and of it is a team at the journal, then see it"", ""target"": ""شوف كان هبطوا الفريق في الجريدة""}]"
+we shouldn't be negative all the times,لازم مانكنوش سلبيين برشة و ديما,ما بنسمح نتجاوب سلبية دايمين,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): really we will pay all the bad things that we do against the Islam because we are watching these things
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+واحنا السبب متاع كل شيء على خاطر نتبعوا فيهم و نستهزؤو بدين الاسلام<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and also don't come with us, and we will leave the place of the trip to your suggestion
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و زادة ما يجيش معانا و نخليو الرحلة على خاطرك انت اقتراحت<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): we shouldn't be negative all the times
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""really we will pay all the bad things that we do against the Islam because we are watching these things"", ""target"": ""واحنا السبب متاع كل شيء على خاطر نتبعوا فيهم و نستهزؤو بدين الاسلام""}, {""source"": ""and also don't come with us, and we will leave the place of the trip to your suggestion"", ""target"": ""و زادة ما يجيش معانا و نخليو الرحلة على خاطرك انت اقتراحت""}]"
+So that he won't lose you over it.,باش ما يخسركش بسبب ذلك,لكن ليه مشاكس تفوتيك على هاذالشيء.,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): And sure i won't be happy if he left me , although that i wouldn't blame him a lot if he did so
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و اكيد مانيش باش نفرح كان هو سيبني و لو اني ما كنتش باش نلوموا كان عمل هكا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): But maybe I would say that he won't lose trust in god
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اما يمكن نقول انو ما يفقدش الثقة بالله<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): So that he won't lose you over it.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""And sure i won't be happy if he left me , although that i wouldn't blame him a lot if he did so"", ""target"": ""و اكيد مانيش باش نفرح كان هو سيبني و لو اني ما كنتش باش نلوموا كان عمل هكا""}, {""source"": ""But maybe I would say that he won't lose trust in god"", ""target"": ""اما يمكن نقول انو ما يفقدش الثقة بالله""}]"
+"Even if it on my head, not everyone can keep it down.",ولوعه وأسى ... وموش أي واحد ينجم يخبيه ...,وإن كان على رأسي، ما كل واحد يقدر يخفيها.,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): or to beat him, but I even couldn't raise my head.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مانجمتش نضرب و حتى راسي مانجمتش نهزو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): If the conditions allowed, so there is no deterrent, the important thing is to judge with my mind on that love
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اذا الظروف تسمح علاش لا المهم نخمم بمخي في الحب<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Even if it on my head, not everyone can keep it down.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""or to beat him, but I even couldn't raise my head."", ""target"": ""مانجمتش نضرب و حتى راسي مانجمتش نهزو""}, {""source"": ""If the conditions allowed, so there is no deterrent, the important thing is to judge with my mind on that love"", ""target"": ""اذا الظروف تسمح علاش لا المهم نخمم بمخي في الحب""}]"
+"but I wish people that the replies are not only encouraging, but also the replies will contain new addition or new information related to the subject",اما ياريت يا جماعة الردود ماتكونش مشجعة اكهو لازم تكون زادة ردود فيهااضافة جديدة او معلومة جديدة متعلقة بالموضوع,لكن أنا بدي الناس الدخلة الموجودة غير مجرد محفزة، بل كمان تكون الجواب بتضيف جديد أو معلومات جديدة متعلقة بالموضوع,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): This is not a convincing reason my dear sister Safy, maybe because you are still new to the forum. Once you become familiar with the members you can't leave the forum again, you will know that later.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+هذا مش سبب مقنع اختي العزيزة صافي يمكن توا على خاطر مازلت جديدة و توا كيف تستانس بالاعضاء معادش تنجم تخلي المنتدى و الايام بيناتنا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and have new information, as for the ordinary topics, because I do not want to say a topic is not nice
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+فما معلومات جديدة أما المواضيع عادية ومانحبش نقول حاجة موش باهية<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): but I wish people that the replies are not only encouraging, but also the replies will contain new addition or new information related to the subject
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""This is not a convincing reason my dear sister Safy, maybe because you are still new to the forum. Once you become familiar with the members you can't leave the forum again, you will know that later."", ""target"": ""هذا مش سبب مقنع اختي العزيزة صافي يمكن توا على خاطر مازلت جديدة و توا كيف تستانس بالاعضاء معادش تنجم تخلي المنتدى و الايام بيناتنا""}, {""source"": ""and have new information, as for the ordinary topics, because I do not want to say a topic is not nice"", ""target"": ""فما معلومات جديدة أما المواضيع عادية ومانحبش نقول حاجة موش باهية""}]"
+god help the Muslims and Islam,ربي ينصر الاسلام و المسليمين جزاكم الله كل خير,يا ربي هعون المسلميين وإسلامنا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and may god keep them for me, a muslim girl, the queen Sero Zainab Amy
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ربي يخليهملي بنتي المسلمة اميرة و زينب و ايمي<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): with all the sectarian violence that was happening in Alexandria I never sensed any tension in the relationship between Muslims and Christians in AlMehmera
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+برغم العنف الطائفي اللي كان صاير فى الإسكندرية عُمرى ما حسيت بحتى توتر فى العلاقة بين المسلمين و المسيحيين<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): god help the Muslims and Islam
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and may god keep them for me, a muslim girl, the queen Sero Zainab Amy"", ""target"": ""ربي يخليهملي بنتي المسلمة اميرة و زينب و ايمي""}, {""source"": ""with all the sectarian violence that was happening in Alexandria I never sensed any tension in the relationship between Muslims and Christians in AlMehmera"", ""target"": ""برغم العنف الطائفي اللي كان صاير فى الإسكندرية عُمرى ما حسيت بحتى توتر فى العلاقة بين المسلمين و المسيحيين""}]"
+"actually he reminds me about the Brazilian legend ""Beleeh"" .",بصراحة إفكرني ببيلي الاسطورة البرازيلي,"فعلًا يخطرلي على الأذهان легند البرازيلي ""بيليه"".",2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): i know the Spiral by mustafa once i talk to him about the football in Bortgal he and Islam who invited me to participate in it
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انا عرفت الحلزونة من مصطفى وقت إلي كلمتو مرة في الكرة في البرتغال هو و اسلام ستدعاوني باش نشارك فيها<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): No , and the surprise is that he was saying the words of someone that actually has dignity , imagine this?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+لا و المفاجئة انو يتكلم كلام واحد بالحق عندو كرامة تصوروا؟<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): actually he reminds me about the Brazilian legend ""Beleeh"" .
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""i know the Spiral by mustafa once i talk to him about the football in Bortgal he and Islam who invited me to participate in it"", ""target"": ""انا عرفت الحلزونة من مصطفى وقت إلي كلمتو مرة في الكرة في البرتغال هو و اسلام ستدعاوني باش نشارك فيها""}, {""source"": ""No , and the surprise is that he was saying the words of someone that actually has dignity , imagine this?"", ""target"": ""لا و المفاجئة انو يتكلم كلام واحد بالحق عندو كرامة تصوروا؟""}]"
+that is rapping the entire body of woman,يعني يغتصب بدن لمراء الكل,هذا كايرقة جسم المرأة كامل,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): so the rest of the movie that she did, doesn't cause tiring for any body
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+باهي اللي عملتو في بقية الفيلم موش يتعب اي واحد نفسنيا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): They saw, and I ask refuge from God, a woman with half of her body, the upper part without legs, and her hands reaching the ground.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+شافوا و العياذ بالله مرا بنص بدنها الفوقاني بلاش ساقين و يديها توصل للارض<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): that is rapping the entire body of woman
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""so the rest of the movie that she did, doesn't cause tiring for any body"", ""target"": ""باهي اللي عملتو في بقية الفيلم موش يتعب اي واحد نفسنيا""}, {""source"": ""They saw, and I ask refuge from God, a woman with half of her body, the upper part without legs, and her hands reaching the ground."", ""target"": ""شافوا و العياذ بالله مرا بنص بدنها الفوقاني بلاش ساقين و يديها توصل للارض""}]"
+Habhoob.,هبهههوب,حبووب,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): Ha
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ههه<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Baha Sultan....Your heart Oh Haollehhah
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+بهاء سلطان ... قلبك ياحول الله<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Habhoob.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""Ha"", ""target"": ""ههه""}, {""source"": ""Baha Sultan....Your heart Oh Haollehhah"", ""target"": ""بهاء سلطان ... قلبك ياحول الله""}]"
+Computer?,ارديناتور؟,اردیناتور؟,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): via the internet because now you have a computer
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+من الأنترنات على خاطر توا ولاو عندهم ارديناتور<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): that's it
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+هكا اكهو<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Computer?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""via the internet because now you have a computer"", ""target"": ""من الأنترنات على خاطر توا ولاو عندهم ارديناتور""}, {""source"": ""that's it"", ""target"": ""هكا اكهو""}]"
+I`m wondering what's the most thing that bothered you and affected your life,زعمة شنوى اكثر حاجة قلقتك و اثرتلك على حيلتك برشا,أنا بحتريس شو الأهمشي اللي كان يعذيبك وكيعيطلك بالحياة,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): The most important thing of my life is that i love my life , and i never one day try to think about what has passes and what i left behind , and what might happen one day
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اهم حاجة فى حياتى انى نعشق حياتى ولا نهار حاولت نفكر فى اللى فات واللى تعدى واللي ينجم يصير<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): 4- the best gift i had was a gun that  shoot fire i remember because i was very shocked when i saw the fire and i had cried 5- the  person that i had hate the most was the mens who wear JILBAB ( Egyptian country clothes robe) and turbans but i'm not sure why
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+احسن هدية نتفكرها فرد بالنار لتوا نتفكروا اول ما لعبت بيه و خرج النار تفجعت و قعدت نبكي في صغري كرهت الرجال اللي يلبسوا جلاليب و عمم اما ما نعرفش علاش<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): I`m wondering what's the most thing that bothered you and affected your life
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""The most important thing of my life is that i love my life , and i never one day try to think about what has passes and what i left behind , and what might happen one day"", ""target"": ""اهم حاجة فى حياتى انى نعشق حياتى ولا نهار حاولت نفكر فى اللى فات واللى تعدى واللي ينجم يصير""}, {""source"": ""4- the best gift i had was a gun that  shoot fire i remember because i was very shocked when i saw the fire and i had cried 5- the  person that i had hate the most was the mens who wear JILBAB ( Egyptian country clothes robe) and turbans but i'm not sure why"", ""target"": ""احسن هدية نتفكرها فرد بالنار لتوا نتفكروا اول ما لعبت بيه و خرج النار تفجعت و قعدت نبكي في صغري كرهت الرجال اللي يلبسوا جلاليب و عمم اما ما نعرفش علاش""}]"
+Mr I am holding the lady and depriving her form getting out and wearing dresses and holding the kids to get them learn the name of the prophets and the talks till my throat was dry,راني شاد عليها العسة ومانخليهاش تخرج وقاعد نحفض في ولادي في أسماء الصحابة والأحاديث حتى ريقي شاح.,سي، أنا بحمل البنات وبغني عن خروجها ورشوشا وتجوز الأطفال لتعلم أسماء الأنبياء والقصايد حتى جفعت الراس,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and told her, when I was kicked out of my job you were with me, and when I got sick
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و قالها وقت اللي طردوني من الخدمة وقفت معايا و كيف مرضت زادة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and I had spoken before about the description of a great lady to be like 100 men.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+كنت حكيت على تشبيه لبنية المتربية بميات راجل<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Mr I am holding the lady and depriving her form getting out and wearing dresses and holding the kids to get them learn the name of the prophets and the talks till my throat was dry
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and told her, when I was kicked out of my job you were with me, and when I got sick"", ""target"": ""و قالها وقت اللي طردوني من الخدمة وقفت معايا و كيف مرضت زادة""}, {""source"": ""and I had spoken before about the description of a great lady to be like 100 men."", ""target"": ""كنت حكيت على تشبيه لبنية المتربية بميات راجل""}]"
+then you are asking i am asking about what they are doing so,ومبعد تسألني شبيهم يعملوا هكا,فأنت بتسألني، أنا بتسال عن شويا عم يعملوه كذا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): he ask him what you are did ? he said i find you turn it around so i cut it to let you rest
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يقول إنت شنوى إللي عملتوا قال لقيتك تحبها هازيتها باش ما تتعبش<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I am not going to tell you that you bear some responsibility, that you should make sure of them before you trust them, because you don't know deception these days
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و طبعا موش باش نقلك ان عندك مسؤولية و هي انك لازم تتاكد منهم قبل ما تعطيهم الثيقة على خاطر توا الغشة موجودة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): then you are asking i am asking about what they are doing so
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""he ask him what you are did ? he said i find you turn it around so i cut it to let you rest"", ""target"": ""يقول إنت شنوى إللي عملتوا قال لقيتك تحبها هازيتها باش ما تتعبش""}, {""source"": ""I am not going to tell you that you bear some responsibility, that you should make sure of them before you trust them, because you don't know deception these days"", ""target"": ""و طبعا موش باش نقلك ان عندك مسؤولية و هي انك لازم تتاكد منهم قبل ما تعطيهم الثيقة على خاطر توا الغشة موجودة""}]"
+isn't there any body to do me a favor and kidnap me too!!,حد ما يكسب فيا ثواب و يخطفني انا زادة,ما في حد يخدمني بسرقوني معاك!!,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): I mean, maybe if he is a complete criminal and there's nothing else she can do to escape death at his hands
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يعني كان جاء مجرم محترف و موش حاجة اخرى كانت تنجم تهرب من ايديه<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): you brought me a babe elephant and want me to raise him
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+جبتلي طفل كالفيل و تحبني نربيه؟<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): isn't there any body to do me a favor and kidnap me too!!
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""I mean, maybe if he is a complete criminal and there's nothing else she can do to escape death at his hands"", ""target"": ""يعني كان جاء مجرم محترف و موش حاجة اخرى كانت تنجم تهرب من ايديه""}, {""source"": ""you brought me a babe elephant and want me to raise him"", ""target"": ""جبتلي طفل كالفيل و تحبني نربيه؟""}]"
+"a friend stands by his friend in good times and in bad, is not embarrassed by him for any reason, is happy for his happiness and sad for his sadness, he has a wise opinion for you",الصاحب ياقف مع صاحبو في الباهي و الخايب ما يحشمش منو يفرح لفرحو و يحزن لحزنو ويكون حكيم في رأيه معاك,صديقو يقدر يخدّم صديقه وقت الحال الجيد والسيئ، ما يشعر به منللا لأي سبب، سعيد بفرحته وسادي بسؤده، له رأي حكيم لك,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): you are looking for the  the Saidi that he is a Backward man after there are a lot of language's school and foreign  universities had a voice in the country
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و انتوما وليتوا تخزروا للفلاح على انو عبد مختلق كان بعد ما ولات مدارس اللغات و الجامعات الاجنبية باسمها في لبلاد<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): There are many that has their manners as their bases and like there is a good one there is a bad one! Thanks for this nice topic
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+فما برشا اخلاقهم هي اساسهم وكيما فما الطالح فما الصالح و شكرا على الموضوع لحلو هذا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): a friend stands by his friend in good times and in bad, is not embarrassed by him for any reason, is happy for his happiness and sad for his sadness, he has a wise opinion for you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""you are looking for the  the Saidi that he is a Backward man after there are a lot of language's school and foreign  universities had a voice in the country"", ""target"": ""و انتوما وليتوا تخزروا للفلاح على انو عبد مختلق كان بعد ما ولات مدارس اللغات و الجامعات الاجنبية باسمها في لبلاد""}, {""source"": ""There are many that has their manners as their bases and like there is a good one there is a bad one! Thanks for this nice topic"", ""target"": ""فما برشا اخلاقهم هي اساسهم وكيما فما الطالح فما الصالح و شكرا على الموضوع لحلو هذا""}]"
+To film ironing and cheese.,باش نصوروا مكة و قريش,لنفعل سينما دبسي ورقانة.,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): While i was ironing my clothes and preparing myself to go with him
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وقت اللي انا نحدد في دبشي و نحضر في روحي باش نمشي معاه<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): to install the film from here, not a bad film
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+باش تحمل الفيلم من هنا فيلم مش خايب<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): To film ironing and cheese.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""While i was ironing my clothes and preparing myself to go with him"", ""target"": ""وقت اللي انا نحدد في دبشي و نحضر في روحي باش نمشي معاه""}, {""source"": ""to install the film from here, not a bad film"", ""target"": ""باش تحمل الفيلم من هنا فيلم مش خايب""}]"
+I am not more expensive than a pearl...,انا مانيش اغلى من الدرة,ما نيبرقش من لعلقة...,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): i'm not a burro rider so that you could be afraid of me, i'm a donkey as well, just like you, no, even more...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+أنا مانيش بهيم باش تخاف مني مالة أنا بهيم وإنت أبهم مني<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Moneer, you are nothing. None of us is better than the other. And I am not ashamed to tell you that my wife doesn't love me. At least she didn't leave me for someone else.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+منير انت ما تجي شيء و مافماش شكون خير من صاحبوا الكلنا كيف كيف وانا مانيش حاشم كيف قتلك مرتي ما تحبنيش على الأقل ما سيبتنيش على خاطر واحد اخر<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): I am not more expensive than a pearl...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""i'm not a burro rider so that you could be afraid of me, i'm a donkey as well, just like you, no, even more..."", ""target"": ""أنا مانيش بهيم باش تخاف مني مالة أنا بهيم وإنت أبهم مني""}, {""source"": ""Moneer, you are nothing. None of us is better than the other. And I am not ashamed to tell you that my wife doesn't love me. At least she didn't leave me for someone else."", ""target"": ""منير انت ما تجي شيء و مافماش شكون خير من صاحبوا الكلنا كيف كيف وانا مانيش حاشم كيف قتلك مرتي ما تحبنيش على الأقل ما سيبتنيش على خاطر واحد اخر""}]"
+And the watermelon will be bald anyway,البطيخة يا تطلع قرعة ولا قرعة,والخيار ده بيكون برع بالطريقة دي دايما,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and I assure you that the concert will be almost empty
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و انا ناكدلكم اللي الحفلة باش تكون فارغة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): the important is all world today will be red in red and chaos
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+المهم الدنيا الكل اليوم بش تولي احمر في احمر و شيخة عدا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): And the watermelon will be bald anyway
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and I assure you that the concert will be almost empty"", ""target"": ""و انا ناكدلكم اللي الحفلة باش تكون فارغة""}, {""source"": ""the important is all world today will be red in red and chaos"", ""target"": ""المهم الدنيا الكل اليوم بش تولي احمر في احمر و شيخة عدا""}]"
+"so I hit him with a stick in his head, so I wiped his blood",ضربتلوا راسوا بالعكاز كسرتهولوا و سيحت دموا,فماتش هزيت به عصا فراسو، ومسحت دمو,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and I'll not finish. I really hope to kiss him or to prepare a lecture to give with him
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مانيش باش نكمل برسمي أنا نتمنى نحضر معاه حصة ولا ندوة باش نكلمو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): or to beat him, but I even couldn't raise my head.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مانجمتش نضرب و حتى راسي مانجمتش نهزو<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): so I hit him with a stick in his head, so I wiped his blood
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and I'll not finish. I really hope to kiss him or to prepare a lecture to give with him"", ""target"": ""مانيش باش نكمل برسمي أنا نتمنى نحضر معاه حصة ولا ندوة باش نكلمو""}, {""source"": ""or to beat him, but I even couldn't raise my head."", ""target"": ""مانجمتش نضرب و حتى راسي مانجمتش نهزو""}]"
+"How are you, and what are your news",شنحوالك شعامل,كم الحال بك و شو خبرك,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): You are lightening Heba, we missed you. God make it all good. Thank you for passing by, and hopefully all your days will be happy, but this lady
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+منورة يا هبة والله ليك وحشة و ان شاء الله خير نشكرك على مرورك لحلو و يا رب تكون ايامك الكلها سعيدة اما المرا هذي<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Mr Hamdy, you are wonderful in your flashes, and I wish you success and thanks to the owner of the website ""Mr Mahmood""
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+الاستاذ حمدي رائع في ومضاتك و نتمنالك التوفيق و نشكر صاحب الموقع الاستاذ محمود<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): How are you, and what are your news
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""You are lightening Heba, we missed you. God make it all good. Thank you for passing by, and hopefully all your days will be happy, but this lady"", ""target"": ""منورة يا هبة والله ليك وحشة و ان شاء الله خير نشكرك على مرورك لحلو و يا رب تكون ايامك الكلها سعيدة اما المرا هذي""}, {""source"": ""Mr Hamdy, you are wonderful in your flashes, and I wish you success and thanks to the owner of the website \""Mr Mahmood\"""", ""target"": ""الاستاذ حمدي رائع في ومضاتك و نتمنالك التوفيق و نشكر صاحب الموقع الاستاذ محمود""}]"
+"you'll be in the heavem and I'll be in the hell fire, and you'll do all what is prohibited that I do",انت باش تدخل الجنة وانا باش ندخل النار و باش تعمل الحرام الكل اللي انا نعمل فيه,هتكون فالسما وانا هيكون ف النار، وتبغى تقوم بكل مانحرم عليه أنا أقدم,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): this is not Justice I will not talk until i get married and see what my wife will do in the valantine's day
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+والله حرام عليكم انا مانيش بش نتكلم حتى نعرس و نشوف مرتي شنوة بش تعمل في عيد الحب<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): you'll be in the heavem and I'll be in the hell fire, and you'll do all what is prohibited that I do
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife"", ""target"": ""واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك""}, {""source"": ""this is not Justice I will not talk until i get married and see what my wife will do in the valantine's day"", ""target"": ""والله حرام عليكم انا مانيش بش نتكلم حتى نعرس و نشوف مرتي شنوة بش تعمل في عيد الحب""}]"
+"The doctor was disappointed, but he got surprised with a shyly raising hand it was Waseem's hand",و الطبيب حس بخيبة امل اما اتفا جأ بيدين مهزوزة و طلعت يد سليم,الطبيب كان مرفوع، لكن غيّر الصدمة بيدي خجولة كانت أيدها وسييم,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): Because the movement of ""brando's"" hand in the first scene of the movie , when he scratches his cheek with his middle finger
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+على خاطر حركة يد «براندو» في أول مشهد فى الفيلم وقت يعمل خدعة بصبعو الوسط<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): he was barking on someone who did not hear, a peasant got the door closed on his finger....the door became swollen...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+كان ينبح على واحد وما يسمعش و صارت للفلاحين و سكروا الباب على صبعهم تنفخ الباب<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): The doctor was disappointed, but he got surprised with a shyly raising hand it was Waseem's hand
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""Because the movement of \""brando's\"" hand in the first scene of the movie , when he scratches his cheek with his middle finger"", ""target"": ""على خاطر حركة يد «براندو» في أول مشهد فى الفيلم وقت يعمل خدعة بصبعو الوسط""}, {""source"": ""he was barking on someone who did not hear, a peasant got the door closed on his finger....the door became swollen..."", ""target"": ""كان ينبح على واحد وما يسمعش و صارت للفلاحين و سكروا الباب على صبعهم تنفخ الباب""}]"
+"and from their evil, and when they were kind god said about them Truly mighty is women snare",ومن شرهم هذا كيف كانو طيبين و رايضين ربي قال عليهم ان كيدهن عظيم,من شرورهم، وعندما كانوا صابرين الله قال عناهم حقيقة قوية هي شبك لنساء,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): When they got suprirised that they are in opposition to that, they get tired and pray on them
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وقت اللي يفاجئو اللي هوما العكس يتعبوا و يدعيو عليهم<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): They saw, and I ask refuge from God, a woman with half of her body, the upper part without legs, and her hands reaching the ground.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+شافوا و العياذ بالله مرا بنص بدنها الفوقاني بلاش ساقين و يديها توصل للارض<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and from their evil, and when they were kind god said about them Truly mighty is women snare
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""When they got suprirised that they are in opposition to that, they get tired and pray on them"", ""target"": ""وقت اللي يفاجئو اللي هوما العكس يتعبوا و يدعيو عليهم""}, {""source"": ""They saw, and I ask refuge from God, a woman with half of her body, the upper part without legs, and her hands reaching the ground."", ""target"": ""شافوا و العياذ بالله مرا بنص بدنها الفوقاني بلاش ساقين و يديها توصل للارض""}]"
+"We must know and admit that we were Defeated, but we must know the enemy will never turn into a friend, and we must teach our sons and daughter that this is our enemy.",احنا لازم نعرفوا انا تغلبنا و نستعرفوا اما لازم نعرفوا اللي العدو ما ينجمش يولي صاحب و لازم نقول لولادنا ان هذاكا عدونا,عليسنا ندري ونتحمل إننا هزمنا، لكن علينا نتعلم العدو ما يتحولش صديق، وعلينا نتعلّم ولدانا ورضيعانا إنها عدوونا.,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and what I know that we are the people, and the ruler must get us our rights
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وأنا إلي نعرفوا إلي انا راعي وما على الراعي كان يتلهى بحقوقنا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): We must know and admit that we were Defeated, but we must know the enemy will never turn into a friend, and we must teach our sons and daughter that this is our enemy.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and what I know that we are the people, and the ruler must get us our rights"", ""target"": ""وأنا إلي نعرفوا إلي انا راعي وما على الراعي كان يتلهى بحقوقنا""}, {""source"": ""and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife"", ""target"": ""واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك""}]"
+i did see here but i'll say what are you going to download this time Marwan,أنا ريتها مع ثمانية وإنت باش تهبط توا يا مروان,لقد رايت هنياكن لكن هنيقول ما بتخدملها ديوانة هاذra الوقت مراد,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): But what I see in the public scene is that there are worse website that Al-Qimma in talking about sexual subjects.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اما اللي نشوفو في الساحة العامة فما برشا مواقع خايبة تحكي على الجنس و المطاوعة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): thank you mr.gamal i hope to be not late another time in writing
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نشكرك أستاذ جمال أما نتمنى ماتغيبش مرة أخرى على كتابة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): i did see here but i'll say what are you going to download this time Marwan
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""But what I see in the public scene is that there are worse website that Al-Qimma in talking about sexual subjects."", ""target"": ""اما اللي نشوفو في الساحة العامة فما برشا مواقع خايبة تحكي على الجنس و المطاوعة""}, {""source"": ""thank you mr.gamal i hope to be not late another time in writing"", ""target"": ""نشكرك أستاذ جمال أما نتمنى ماتغيبش مرة أخرى على كتابة""}]"
+and exploits our intelligent and tested human who link with him and will live with him rest of our life,و نستغل ذكائنا و نجرب العبد اللي ارتبطنا بيه واللي باش نكمل معاه حياتي,وهذه هي استغلال ذكياننا ومتعلم الإنسان اللي متصل بيها ويكون معاه بقية حياتنا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): even in goodness but every human should act with goodwill so that God may reward him and I'm sure God protects every person with good intention no matter what happens to him
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+حتى في الطيبة اما المهم كل انسان يتصرف بنية باهية باش ربي يجزيه عليهاو اكيد زادة ربي يحفظ كل شخص نيتوا باهية مهما صار<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): same as you save someone from the execution and so on he will live with new soul
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+كانك انقذت واحد من الاعدام هذاكا علاش يعيش بروح جديده<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and exploits our intelligent and tested human who link with him and will live with him rest of our life
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""even in goodness but every human should act with goodwill so that God may reward him and I'm sure God protects every person with good intention no matter what happens to him"", ""target"": ""حتى في الطيبة اما المهم كل انسان يتصرف بنية باهية باش ربي يجزيه عليهاو اكيد زادة ربي يحفظ كل شخص نيتوا باهية مهما صار""}, {""source"": ""same as you save someone from the execution and so on he will live with new soul"", ""target"": ""كانك انقذت واحد من الاعدام هذاكا علاش يعيش بروح جديده""}]"
+listen really the party topic at the university is not true because basically the university is a place for teaching this is basically which means that the party has its own place,شوف هو بالحق موضوع الحفلات فى الجامعة موش صحيح جملة على خاطر المفروض ان الجامعة نقراو فيها هذا هو المفروض والحفلات هاذي ليها بقعتها,اسمع حقيقة موضوع الحزب في الجامعة مكتوب مش صادق، لأن بالأساس الجامعة مكان تعليمي، هاذي هي الأساسية يعني إن الحزب كايمكين عنده مكانه خاص,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and this is not right , because this is a university forum , it means people who enter it are from the college
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وهذا موش صحيح على خاطر هذا منتدى جامعي ما يدخلو كان طلاب الجامعة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and have new information, as for the ordinary topics, because I do not want to say a topic is not nice
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+فما معلومات جديدة أما المواضيع عادية ومانحبش نقول حاجة موش باهية<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): listen really the party topic at the university is not true because basically the university is a place for teaching this is basically which means that the party has its own place
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and this is not right , because this is a university forum , it means people who enter it are from the college"", ""target"": ""وهذا موش صحيح على خاطر هذا منتدى جامعي ما يدخلو كان طلاب الجامعة""}, {""source"": ""and have new information, as for the ordinary topics, because I do not want to say a topic is not nice"", ""target"": ""فما معلومات جديدة أما المواضيع عادية ومانحبش نقول حاجة موش باهية""}]"
+that program enter written file or any written things will extract from other side as audio file recorded with what written in the paper on shape of extension,هالبرنامج تدخلو ملف مكتوب ولا اى حاجة مكتوبة يخرجها من ا لجهة لخرى ملف صوت متسجل بالكلام اللى مكتوب فى الورقة على هيئة امتداد,ديربوج دخل ملف مكتوب او حتا شي حاجة مكتوبة هتستخرج من الجانب التاني كملف صوتي محفوظ بلي خلاصة ما بتكون في ورقة على شكل امتداد,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): so how we will get the student's affairs in what and get the deal of doctors in what
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ا مال كيفاش نخرج معاملة شؤون الطلبة وكيفاش نخرج معاملة الدكاترة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): This idea will open a topic in the beginning I would say that someone has a complaint give it at the beginning of the topic
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+هذي الفكرة باش تحل موضوع من الاول نحب نقول انو فما حد باش تعطيه شكوى من الاول<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): that program enter written file or any written things will extract from other side as audio file recorded with what written in the paper on shape of extension
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""so how we will get the student's affairs in what and get the deal of doctors in what"", ""target"": ""ا مال كيفاش نخرج معاملة شؤون الطلبة وكيفاش نخرج معاملة الدكاترة""}, {""source"": ""This idea will open a topic in the beginning I would say that someone has a complaint give it at the beginning of the topic"", ""target"": ""هذي الفكرة باش تحل موضوع من الاول نحب نقول انو فما حد باش تعطيه شكوى من الاول""}]"
+"the father of this nation, good morning your honor",بو وطن صباح شريف يا سيدي,أب هذه الأمة، صباح الخير يا سيادتكم,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and may God keep your words in light of your good works
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وربي يخلي كلامك في ميزان حسناتك<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): the father of this nation, good morning your honor
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife"", ""target"": ""واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك""}, {""source"": ""and may God keep your words in light of your good works"", ""target"": ""وربي يخلي كلامك في ميزان حسناتك""}]"
+I get very happy also for the supporting words and that someone troubled himself and stopped to comment with a word that he thinks it could ease things up for me.,راني نفرح عالاخر كي نلقى شكون يواسيني ويقف معايا,أنا بزاف فرحانين عالكلمات اللي تدعموني وهاد شخص مشغول نفسه وقفل ليكتفي بالكلمة اللي يعتقد إنها يمكن تحركتشي الموقف لي.,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): to be sensitive is finding a good word to ease the pain of a hurt person , a nice word that can make him happy , a word we can avoid so that we don't hurt the feelings of someone
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+شنوى الذوق كلمة طيبة تخفف بيها على انسان مجروح كلمة باهية ممكن تفرحوا كلمة نتجنبوها بش ما توجع حد<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): And sure i won't be happy if he left me , although that i wouldn't blame him a lot if he did so
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و اكيد مانيش باش نفرح كان هو سيبني و لو اني ما كنتش باش نلوموا كان عمل هكا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): I get very happy also for the supporting words and that someone troubled himself and stopped to comment with a word that he thinks it could ease things up for me.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""to be sensitive is finding a good word to ease the pain of a hurt person , a nice word that can make him happy , a word we can avoid so that we don't hurt the feelings of someone"", ""target"": ""شنوى الذوق كلمة طيبة تخفف بيها على انسان مجروح كلمة باهية ممكن تفرحوا كلمة نتجنبوها بش ما توجع حد""}, {""source"": ""And sure i won't be happy if he left me , although that i wouldn't blame him a lot if he did so"", ""target"": ""و اكيد مانيش باش نفرح كان هو سيبني و لو اني ما كنتش باش نلوموا كان عمل هكا""}]"
+this is more danger from one Gambling on souif or mohamrd bakry targets and also,هذا اخطر ببرشة من حد يعلق على اهداف سويف ولا محمد بكري,هذا أكثر خطورة من لعب الرماية على صوف أو محمد بركري الهدفين وبالأيضا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): call this number and prizes are immediately from 0900 and weekly prize is two thousand pounds and big prize is twenty thousands and car why you wait
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اطلب رقم هذا كادوات بالوقت 2000 جنيه و20000 جنيه وكرهبة ايا شنوى مستنين<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I first time hearing this topic and no need for any one to say bade  on Um Nabeel site and in general all sites became as like bad
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انا اول مرة نسمع على الموضوع هذا و مش لازم تتبولدوا على شبكة ام نبيل و حصيلو الشبكات الكل ولاو كيف كيف خيبين<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): this is more danger from one Gambling on souif or mohamrd bakry targets and also
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""call this number and prizes are immediately from 0900 and weekly prize is two thousand pounds and big prize is twenty thousands and car why you wait"", ""target"": ""اطلب رقم هذا كادوات بالوقت 2000 جنيه و20000 جنيه وكرهبة ايا شنوى مستنين""}, {""source"": ""I first time hearing this topic and no need for any one to say bade  on Um Nabeel site and in general all sites became as like bad"", ""target"": ""انا اول مرة نسمع على الموضوع هذا و مش لازم تتبولدوا على شبكة ام نبيل و حصيلو الشبكات الكل ولاو كيف كيف خيبين""}]"
+"or what? consider it a sitting like any sitting...haha, may god help you",ولا شنوى حسبتها قاعدة كيما قاعدة ربي معاك,او شو؟ تعتبروها مقعد مثل أي مقعد... هاها، يارب يساعدك,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): I have a suggestion I hope you like it, we have a forum and call it the chair of admitting
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+أنا عندي إقتراح و إنشاء الله يعجبكم نعمل منتدى و نسميه كرسى الاعتراف<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I do not know sometimes it is a place that reminds me with a certain incident or someone in particular
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مانيش عارف ساعات بلاصة تفكرني بحاجة معينة و شخص معين<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): or what? consider it a sitting like any sitting...haha, may god help you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""I have a suggestion I hope you like it, we have a forum and call it the chair of admitting"", ""target"": ""أنا عندي إقتراح و إنشاء الله يعجبكم نعمل منتدى و نسميه كرسى الاعتراف""}, {""source"": ""I do not know sometimes it is a place that reminds me with a certain incident or someone in particular"", ""target"": ""مانيش عارف ساعات بلاصة تفكرني بحاجة معينة و شخص معين""}]"
+and my greetings Mr Mohammad Nabeel,وتحياتي ليك استاذ محمد نبيل,ونحييك يامحمد نبيل,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): greetings Rashid, that's the first visit and won't be the last
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نحييك يا راشد هذي موش اول زيارة و موش الاخيرة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): And I hope dear teacher doctor Mahmoud Khader not get mad of my topics because he warned me before and I am sorry to all and this is the last
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و انشاء الله حبيبي و استاذي الدكتور محمود خضر مايتغشش من مقالاتي على خاطر نبه عليا من قبل وانا نعتذر من الجميع و هذي اخر مرة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and my greetings Mr Mohammad Nabeel
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""greetings Rashid, that's the first visit and won't be the last"", ""target"": ""نحييك يا راشد هذي موش اول زيارة و موش الاخيرة""}, {""source"": ""And I hope dear teacher doctor Mahmoud Khader not get mad of my topics because he warned me before and I am sorry to all and this is the last"", ""target"": ""و انشاء الله حبيبي و استاذي الدكتور محمود خضر مايتغشش من مقالاتي على خاطر نبه عليا من قبل وانا نعتذر من الجميع و هذي اخر مرة""}]"
+We will bring a couple of books that talks about standards,نوليو نجيبوا شويا كتب يحكيو على المقاييس,نشحط ليكم بزاف من الكتب تتكلم عن المعايير,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): We write it, but that doesn't mean there shouldn't be a topic called introduce yourself and every new member of the forum can give us even a little introduction about himself.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نكتبوها اما هذا ما يمنعش ان يقعد موضوع اسمو عرف نفسك و كل مشترك جديد بالمنتدى يحكيلنا شوية على روحو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): we will raise it till it reaches the ceiling of every Egyptian with a house
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+باش نعليوها حتى توصل سطح كل دار مصري<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): We will bring a couple of books that talks about standards
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""We write it, but that doesn't mean there shouldn't be a topic called introduce yourself and every new member of the forum can give us even a little introduction about himself."", ""target"": ""نكتبوها اما هذا ما يمنعش ان يقعد موضوع اسمو عرف نفسك و كل مشترك جديد بالمنتدى يحكيلنا شوية على روحو""}, {""source"": ""we will raise it till it reaches the ceiling of every Egyptian with a house"", ""target"": ""باش نعليوها حتى توصل سطح كل دار مصري""}]"
+hhh but those their story finished in the past,ههه اما هذوما حكايتهم وفاة عندها برشا ههه,hhh بس هوما حكايتهم تمت فالماضي,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): the present...in the end of the story oh Hooria...not in the start
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+الكادو في لخر مش من لول يا عسل<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Thank you very much for the beautiful reply , but all the story is
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نشكرك على الإجابة لحلوة وإنشاء الله ماتطلعش وراها حكاية<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): hhh but those their story finished in the past
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""the present...in the end of the story oh Hooria...not in the start"", ""target"": ""الكادو في لخر مش من لول يا عسل""}, {""source"": ""Thank you very much for the beautiful reply , but all the story is"", ""target"": ""نشكرك على الإجابة لحلوة وإنشاء الله ماتطلعش وراها حكاية""}]"
+Then he deserves to be killed,يولي يستاهل القتل,وبعده ده بيكون مرتاح ليفقده,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and after all, he said am I going to be kidnapped or will I get kidnapped
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و برا عادا ياخي باش يخطفوني ولا باش يخطفوني<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): the important thing is who afraid of war then he have many things to loose
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اللي خايف مالحرب أكيد عندو حاجة خايف عليها<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Then he deserves to be killed
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and after all, he said am I going to be kidnapped or will I get kidnapped"", ""target"": ""و برا عادا ياخي باش يخطفوني ولا باش يخطفوني""}, {""source"": ""the important thing is who afraid of war then he have many things to loose"", ""target"": ""اللي خايف مالحرب أكيد عندو حاجة خايف عليها""}]"
+it is corrupted..this is the carpenter of your wheels..this is my fate?,دوالبكم مخربين و انا نجار نصلحهم هذاك زهري؟,هذا مفسد... ده الميكانيكي دياكللك... هذ هو مصيري؟,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): the echo of your voice returns and resonates in my ear, I whisper and repeat it again
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يرجع صوتك يطنطن في و ذني نسرح و ندندن فيه و نعاود مرة اخرى<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I wish I had read a message like this during the days of my learning ...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يا ليتني قريت جواب كيف هذا كيف كنت نقرا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): it is corrupted..this is the carpenter of your wheels..this is my fate?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""the echo of your voice returns and resonates in my ear, I whisper and repeat it again"", ""target"": ""يرجع صوتك يطنطن في و ذني نسرح و ندندن فيه و نعاود مرة اخرى""}, {""source"": ""I wish I had read a message like this during the days of my learning ..."", ""target"": ""يا ليتني قريت جواب كيف هذا كيف كنت نقرا""}]"
+"And forget about the inner taste , forget to say a sweet word",تنجم تنسى بش تقول كلام حلو,وفرق من ذوق الداخلي، فرق من قول كلمة حلوة,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): I mean for example if I say to my fiancee she will think that I am not being fair with her and I am half of the society and that I am wasting her rights
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يعني مثال انا كان قلت لخطيبتي ما تخدمش بش يجي في مخها اني نضلم فيها و انها نصف المجتمع و ان حقوقها ضايعة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and the disrespecting starts with a word, and this word pulls disaster after while
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وتطييح لقدر يبدا بكلمة و يصير بعدها<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): And forget about the inner taste , forget to say a sweet word
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""I mean for example if I say to my fiancee she will think that I am not being fair with her and I am half of the society and that I am wasting her rights"", ""target"": ""يعني مثال انا كان قلت لخطيبتي ما تخدمش بش يجي في مخها اني نضلم فيها و انها نصف المجتمع و ان حقوقها ضايعة""}, {""source"": ""and the disrespecting starts with a word, and this word pulls disaster after while"", ""target"": ""وتطييح لقدر يبدا بكلمة و يصير بعدها""}]"
+And you have the choice after all,وانت اللي تختار في الاول وفي الاخر,وبالنسبة منك تختار بعد كل شيء,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and you must follow the orders, it is an enjoyment after which there is no enjoyment
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ولازمك ا تبع التعليمات راهو موش نورمال<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I die, you say about me I am old and I have the heart of a boy
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نموت و تقول علي شايب و انا قلبي شباب<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): And you have the choice after all
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and you must follow the orders, it is an enjoyment after which there is no enjoyment"", ""target"": ""ولازمك ا تبع التعليمات راهو موش نورمال""}, {""source"": ""I die, you say about me I am old and I have the heart of a boy"", ""target"": ""نموت و تقول علي شايب و انا قلبي شباب""}]"
+"Thanks a lot for the very nice topic and I would love to thank you for this nice reply! About the guys, god guide all! God bless you",ومرسي برشا على التوبيك لحلو هذا وانا نحب نشكرك على الجاست لحلوة اما الشباب ربي يهديهم وربي يخليك,نقدرلك على موضوع حلو تاين وبدنا نبارك ليك على إجابتك لحلوها! عن الرجال، يارب يوصل الجميع! بارك الله فيك,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and have new information, as for the ordinary topics, because I do not want to say a topic is not nice
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+فما معلومات جديدة أما المواضيع عادية ومانحبش نقول حاجة موش باهية<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Thank you very much for the beautiful reply , but all the story is
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نشكرك على الإجابة لحلوة وإنشاء الله ماتطلعش وراها حكاية<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Thanks a lot for the very nice topic and I would love to thank you for this nice reply! About the guys, god guide all! God bless you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and have new information, as for the ordinary topics, because I do not want to say a topic is not nice"", ""target"": ""فما معلومات جديدة أما المواضيع عادية ومانحبش نقول حاجة موش باهية""}, {""source"": ""Thank you very much for the beautiful reply , but all the story is"", ""target"": ""نشكرك على الإجابة لحلوة وإنشاء الله ماتطلعش وراها حكاية""}]"
+"no, those guys understand but you know what, if the Olympics were in India i would have believed that they could do the logo this way",الناس هذوما ما يفهموش اما انت تعرف كان الالمبيادهاذي في الهنديمكن كنت نصدق اللي الشعار يعملوه هكا,اللى هؤلاء فهماو لكن تعرف شو، لو كان الأولمبية فِي الهند كنت معتقد إنهم يمكن يفعلو الشعار بهذا الطريقة,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): No, I mean that nobody knows what bozo means? No one? Do you know?professor? Doctor? Engineer?
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+لا نقصد انو حتى حد ما يعرف معنى بوزو ؟حتى حد ؟تعرفشي ؟ استاذ؟ اطبيب؟ مهندس؟<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I hope that you are convinced, and these are not the only arguments I have. But all what a graduand student of archeology studied
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انشاء الله تكونوا إقتنعتوا و الحاجات هاذي الكل مش كل الأدلة اللي عندي أما هذا كل اللي قراه أقل طالب متخرج من الأثار<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): no, those guys understand but you know what, if the Olympics were in India i would have believed that they could do the logo this way
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""No, I mean that nobody knows what bozo means? No one? Do you know?professor? Doctor? Engineer?"", ""target"": ""لا نقصد انو حتى حد ما يعرف معنى بوزو ؟حتى حد ؟تعرفشي ؟ استاذ؟ اطبيب؟ مهندس؟""}, {""source"": ""I hope that you are convinced, and these are not the only arguments I have. But all what a graduand student of archeology studied"", ""target"": ""انشاء الله تكونوا إقتنعتوا و الحاجات هاذي الكل مش كل الأدلة اللي عندي أما هذا كل اللي قراه أقل طالب متخرج من الأثار""}]"
+While every guys that wants to be with a girl for real and take most of what he wants from her,فى حين أن كل شاب يأنف أن يرتبط جديا بفتاة أخذ منها معظم ما يريد,بين كل راجل يريدها يكون مع بنة حقيقي و يتمنى يستفيد من عليها بزاف,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): then , if the girl accepted to relate to a man that knew girls before her , then it would be her fault , and she takes responsibility in this , not the man
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مادام البنية قبلت تاخو الراجل و هو يعرف بنات قبلها و هذي غلطتهاو لازمها تتحمل مسؤوليتها موش هو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I mean for example if I say to my fiancee she will think that I am not being fair with her and I am half of the society and that I am wasting her rights
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يعني مثال انا كان قلت لخطيبتي ما تخدمش بش يجي في مخها اني نضلم فيها و انها نصف المجتمع و ان حقوقها ضايعة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): While every guys that wants to be with a girl for real and take most of what he wants from her
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""then , if the girl accepted to relate to a man that knew girls before her , then it would be her fault , and she takes responsibility in this , not the man"", ""target"": ""مادام البنية قبلت تاخو الراجل و هو يعرف بنات قبلها و هذي غلطتهاو لازمها تتحمل مسؤوليتها موش هو""}, {""source"": ""I mean for example if I say to my fiancee she will think that I am not being fair with her and I am half of the society and that I am wasting her rights"", ""target"": ""يعني مثال انا كان قلت لخطيبتي ما تخدمش بش يجي في مخها اني نضلم فيها و انها نصف المجتمع و ان حقوقها ضايعة""}]"
+The letter of this type I appreciate it a lot and keep it for me always,الجواب اللي من النوع هذا انا نعتز بيها برشا و نخليها ديما عندي,الرسالة دي النوع احسنها بزاف واخدومها دايما معايا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and may god keep them for me, a muslim girl, the queen Sero Zainab Amy
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ربي يخليهملي بنتي المسلمة اميرة و زينب و ايمي<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): And I hope dear teacher doctor Mahmoud Khader not get mad of my topics because he warned me before and I am sorry to all and this is the last
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و انشاء الله حبيبي و استاذي الدكتور محمود خضر مايتغشش من مقالاتي على خاطر نبه عليا من قبل وانا نعتذر من الجميع و هذي اخر مرة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): The letter of this type I appreciate it a lot and keep it for me always
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and may god keep them for me, a muslim girl, the queen Sero Zainab Amy"", ""target"": ""ربي يخليهملي بنتي المسلمة اميرة و زينب و ايمي""}, {""source"": ""And I hope dear teacher doctor Mahmoud Khader not get mad of my topics because he warned me before and I am sorry to all and this is the last"", ""target"": ""و انشاء الله حبيبي و استاذي الدكتور محمود خضر مايتغشش من مقالاتي على خاطر نبه عليا من قبل وانا نعتذر من الجميع و هذي اخر مرة""}]"
+And some people gets mad of each other and dear ones who leave each other,فما ناس يتغششوا على بعضهم وأحباب يبعدوا على بعضهم,وبعض الناس يغضبون على بعض وذوي القربى اللي يتفرقوا عن بعض,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and unfortunately that is the end of any two who love each other for reasons stronger than them
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و خسارة هاذي نهاية كل زوز يحبو بعضهم لاسباب اقوى منهم<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): And he's studying in university and people are homeles and a lot of other things.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وهو في الجامعة وناس مشردين في الشوارع وحاجات برشا برشا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): And some people gets mad of each other and dear ones who leave each other
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and unfortunately that is the end of any two who love each other for reasons stronger than them"", ""target"": ""و خسارة هاذي نهاية كل زوز يحبو بعضهم لاسباب اقوى منهم""}, {""source"": ""And he's studying in university and people are homeles and a lot of other things."", ""target"": ""وهو في الجامعة وناس مشردين في الشوارع وحاجات برشا برشا""}]"
+but the truth is that we hear good words from each other,اما الحقيقة اننا نسمعوا بعضنا كلام باهي و موش باهي,لكن الحقيقة إننا سمعنا كلام طيب من بعضنا البعض,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): But we want to hear his teeth noise crashing each other hard and he closes his mouth hard to an extent that we were afraid that he would eat his tongue so we had two pens in his mouth
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اما نحبوا نسمعوا صوت سينيه تضرب برشا في بعضها و يسكر فمو بالقوي حتى خفنا لا يعض لسانو ياخي حطينا زوز ستلوات في فمو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): but any opinion that fulfills the measures of logic, scrutiny and is as far as possible from personal conflicts and fundamentalist
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+أما انا راي يستوفي معايير المعقولية ويبعد قدر المستطاع على الغش و المشاكل الشخصية<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): but the truth is that we hear good words from each other
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""But we want to hear his teeth noise crashing each other hard and he closes his mouth hard to an extent that we were afraid that he would eat his tongue so we had two pens in his mouth"", ""target"": ""اما نحبوا نسمعوا صوت سينيه تضرب برشا في بعضها و يسكر فمو بالقوي حتى خفنا لا يعض لسانو ياخي حطينا زوز ستلوات في فمو""}, {""source"": ""but any opinion that fulfills the measures of logic, scrutiny and is as far as possible from personal conflicts and fundamentalist"", ""target"": ""أما انا راي يستوفي معايير المعقولية ويبعد قدر المستطاع على الغش و المشاكل الشخصية""}]"
+"Play for him the song,  we love you ass",نحطولوا غناية بنحبك يا حمار,غني له هاد الاغنية، نحبوك بزازع,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): which go without smoke, we look for it around you, the true pure love too
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اللى طلع من غير دخان ،لوجوا عليه عندك .. زادة الحب الصافى لوجوا عليه عندك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): in yoyr birthday party i will ask him to play the song his eye once back i like this song too much O people
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+في عيد ميلادك باش نحطو غناية العين ظاهرة برشا مرات يا جماعة انا نحبها برشا الغناية هاذي<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Play for him the song,  we love you ass
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""which go without smoke, we look for it around you, the true pure love too"", ""target"": ""اللى طلع من غير دخان ،لوجوا عليه عندك .. زادة الحب الصافى لوجوا عليه عندك""}, {""source"": ""in yoyr birthday party i will ask him to play the song his eye once back i like this song too much O people"", ""target"": ""في عيد ميلادك باش نحطو غناية العين ظاهرة برشا مرات يا جماعة انا نحبها برشا الغناية هاذي""}]"
+We have to increase their awareness.,و لازمنا نزيدو نوعيوهم,لزود الواعية ديالهم.,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): they say Oh from a year, we must re-innovate and I hope Doctor Mahmoud to take us with him in that discussion
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+عندنا عام و هوما يقولو ايييه، اكيد لازم نطورو و اش خص كان دكتور محمود يجي معانا في هالحوار<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Thank God we have Ala , who bring for us in every topic
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و الحمد لله عندنا علاء اللي يجبلنا في كل مشاركة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): We have to increase their awareness.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""they say Oh from a year, we must re-innovate and I hope Doctor Mahmoud to take us with him in that discussion"", ""target"": ""عندنا عام و هوما يقولو ايييه، اكيد لازم نطورو و اش خص كان دكتور محمود يجي معانا في هالحوار""}, {""source"": ""Thank God we have Ala , who bring for us in every topic"", ""target"": ""و الحمد لله عندنا علاء اللي يجبلنا في كل مشاركة""}]"
+"And be very nice, shy but not very shy or be in all the stands a man",و انو يكون متخلق و حشا اما موش حشام برشا و يكون راجل في كل المواقف,وهادي كتر ناعس، حتيش خجول بس مش خجولة او تكون ف كل الميادين راجل,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): then , if the girl accepted to relate to a man that knew girls before her , then it would be her fault , and she takes responsibility in this , not the man
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مادام البنية قبلت تاخو الراجل و هو يعرف بنات قبلها و هذي غلطتهاو لازمها تتحمل مسؤوليتها موش هو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): you are looking for the  the Saidi that he is a Backward man after there are a lot of language's school and foreign  universities had a voice in the country
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و انتوما وليتوا تخزروا للفلاح على انو عبد مختلق كان بعد ما ولات مدارس اللغات و الجامعات الاجنبية باسمها في لبلاد<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): And be very nice, shy but not very shy or be in all the stands a man
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""then , if the girl accepted to relate to a man that knew girls before her , then it would be her fault , and she takes responsibility in this , not the man"", ""target"": ""مادام البنية قبلت تاخو الراجل و هو يعرف بنات قبلها و هذي غلطتهاو لازمها تتحمل مسؤوليتها موش هو""}, {""source"": ""you are looking for the  the Saidi that he is a Backward man after there are a lot of language's school and foreign  universities had a voice in the country"", ""target"": ""و انتوما وليتوا تخزروا للفلاح على انو عبد مختلق كان بعد ما ولات مدارس اللغات و الجامعات الاجنبية باسمها في لبلاد""}]"
+Your blog is very nice,مزيانة برشا مدونتك,وبلاجك ح لوبرشا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): the love is very nice thing
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+الحب حاجة حلوة برشا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): after each other, your topic is very good dear
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+حبيبتي موضوعك حلو برشا برشا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Your blog is very nice
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""the love is very nice thing"", ""target"": ""الحب حاجة حلوة برشا""}, {""source"": ""after each other, your topic is very good dear"", ""target"": ""حبيبتي موضوعك حلو برشا برشا""}]"
+"In the case I am sure of her behavior, I will tell my mother",في حالة نتاكد من تصرفاتها و مبعد نقول لماما,في الحالة مكتوب عندي سأقول لأمّي بالوضوح على تصرفاتها,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): I mean for example if I say to my fiancee she will think that I am not being fair with her and I am half of the society and that I am wasting her rights
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يعني مثال انا كان قلت لخطيبتي ما تخدمش بش يجي في مخها اني نضلم فيها و انها نصف المجتمع و ان حقوقها ضايعة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): the problem is I trust that every one who is going to read these advices will feel that he used to make mistakes before just like my case of course...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+المشكلة اني متاكد اللي كل واحد باش يقرى النصايح باش يحس اللي هو كان غالط كيفي<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): In the case I am sure of her behavior, I will tell my mother
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""I mean for example if I say to my fiancee she will think that I am not being fair with her and I am half of the society and that I am wasting her rights"", ""target"": ""يعني مثال انا كان قلت لخطيبتي ما تخدمش بش يجي في مخها اني نضلم فيها و انها نصف المجتمع و ان حقوقها ضايعة""}, {""source"": ""the problem is I trust that every one who is going to read these advices will feel that he used to make mistakes before just like my case of course..."", ""target"": ""المشكلة اني متاكد اللي كل واحد باش يقرى النصايح باش يحس اللي هو كان غالط كيفي""}]"
+"by the way, i spoke about this in my blog",على فكرة انا حكيت على الموضوع هذا في مدونتي,على فكرة، قلت عن هذا في مدونتي,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): Peace be upon you, by the way, this is my first time to participate in such discussion, But I feel that there is no one in the whole world.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+السلام عليكم على فكرة هذي اول مرة نشارك في المناقشة اما نحس اللي ما فما حد في العالم الكل<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): And I know why you didn't like to report, and this is the crux of the topic, which Katr El nada blog is talking about, and it's breaking the wall of silence.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وانا نعرف علا ش انت ما حبيتش تبلغ و هذا هو صلب الوضوع اللي مدونة قطر الندى تحكي عليه وهو كسر جدار الصمت<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): by the way, i spoke about this in my blog
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""Peace be upon you, by the way, this is my first time to participate in such discussion, But I feel that there is no one in the whole world."", ""target"": ""السلام عليكم على فكرة هذي اول مرة نشارك في المناقشة اما نحس اللي ما فما حد في العالم الكل""}, {""source"": ""And I know why you didn't like to report, and this is the crux of the topic, which Katr El nada blog is talking about, and it's breaking the wall of silence."", ""target"": ""وانا نعرف علا ش انت ما حبيتش تبلغ و هذا هو صلب الوضوع اللي مدونة قطر الندى تحكي عليه وهو كسر جدار الصمت""}]"
+the other said: what bothers me is that it is very low,جاوبو الثاني اللي مقلقني انو واطي برشا,قال التاني: ما يزعلي هو إنها بسيطة جدا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): Or it feels that something is close. the Snake has a very precious jewellery.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ولا يحس الي فماحاجة قريبة الافعى عندها مجوهرات غالية برشا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): is it that much the topic is normal or there is no care
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+هو هكا الموضوع عادي ولا بالحق نورمال<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): the other said: what bothers me is that it is very low
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""Or it feels that something is close. the Snake has a very precious jewellery."", ""target"": ""ولا يحس الي فماحاجة قريبة الافعى عندها مجوهرات غالية برشا""}, {""source"": ""is it that much the topic is normal or there is no care"", ""target"": ""هو هكا الموضوع عادي ولا بالحق نورمال""}]"
+"and to you peace and mercy and blessings of god,sister shayma",و عليكم السلام و رحمة الله و بركاته أختي شيماء,وعلىيك السلام وبركة الله ورحمته أخت شيما,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): May Allah reward you well , and god willing i will Dr. Ayda will agree if she was going to do this , and may god reward both her and you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+جزاك الله كل الخير وان شاء الله نلقي موافقه من عايده اذا باش تتولى الامر وجزاها الله وجزاك كل الخير<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and to you peace and mercy and blessings of god,sister shayma
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife"", ""target"": ""واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك""}, {""source"": ""May Allah reward you well , and god willing i will Dr. Ayda will agree if she was going to do this , and may god reward both her and you"", ""target"": ""جزاك الله كل الخير وان شاء الله نلقي موافقه من عايده اذا باش تتولى الامر وجزاها الله وجزاك كل الخير""}]"
+"I hope we make peace with the train, and return his happiness but not on the account of the people and the poor ones who love him",نتمناو نصلحوا القطر على روحو و نرجعولو فرحتو و سعادتو اما موش على حساب الناس الزواولة اللي تحبو,نتمنى نشوفوا سلام بالقطار، ونجيب راحة له غير على حساب الناس والفقراء اللي بيحبوها,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and I'll not finish. I really hope to kiss him or to prepare a lecture to give with him
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مانيش باش نكمل برسمي أنا نتمنى نحضر معاه حصة ولا ندوة باش نكلمو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): they say Oh from a year, we must re-innovate and I hope Doctor Mahmoud to take us with him in that discussion
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+عندنا عام و هوما يقولو ايييه، اكيد لازم نطورو و اش خص كان دكتور محمود يجي معانا في هالحوار<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): I hope we make peace with the train, and return his happiness but not on the account of the people and the poor ones who love him
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and I'll not finish. I really hope to kiss him or to prepare a lecture to give with him"", ""target"": ""مانيش باش نكمل برسمي أنا نتمنى نحضر معاه حصة ولا ندوة باش نكلمو""}, {""source"": ""they say Oh from a year, we must re-innovate and I hope Doctor Mahmoud to take us with him in that discussion"", ""target"": ""عندنا عام و هوما يقولو ايييه، اكيد لازم نطورو و اش خص كان دكتور محمود يجي معانا في هالحوار""}]"
+The geniuses who will develop our world.,النوابغ اللي باش يطورولنا دنيتنا,الجينيوس اللي هيمشروع عالمنا.,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): the important is all world today will be red in red and chaos
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+المهم الدنيا الكل اليوم بش تولي احمر في احمر و شيخة عدا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): even Sayed, the Arabic teacher in our village
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و حتى سيد معلم اللغة العربية في حومتنا ...<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): The geniuses who will develop our world.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""the important is all world today will be red in red and chaos"", ""target"": ""المهم الدنيا الكل اليوم بش تولي احمر في احمر و شيخة عدا""}, {""source"": ""even Sayed, the Arabic teacher in our village"", ""target"": ""و حتى سيد معلم اللغة العربية في حومتنا ...""}]"
+oh sweet boys,ملا عسل يا لولاد,ياهالسبوع,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): sweet...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يا حلاااوة ...<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): dodo my sweet heart
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+دودو حبي<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): oh sweet boys
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""sweet..."", ""target"": ""يا حلاااوة ...""}, {""source"": ""dodo my sweet heart"", ""target"": ""دودو حبي""}]"
+a thousand thanks seriously,ألف ألف ألف شكر بالحق ..,عليك ألف شكر بجدية,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): a thousand thanks Mr Shamy, I will install it on your warranty
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ألف شكر يا سي شامي والحملة على ضمانتك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): a thousand health for you Maiada
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اللطف عليك يا ميادة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): a thousand thanks seriously
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""a thousand thanks Mr Shamy, I will install it on your warranty"", ""target"": ""ألف شكر يا سي شامي والحملة على ضمانتك""}, {""source"": ""a thousand health for you Maiada"", ""target"": ""اللطف عليك يا ميادة""}]"
+would you dream with me? Alshayma' Hamed,نحلم بشيماء حامد معايا,هتم تمنى معايا؟ الشيماء حميد,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and I would like to tell you that whatever I write and whatever I describe, believe me it's one in a million of the what's real, because it's really a dream come true beyond imagination.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و نحب نقلك اني مهما كتبت و مهما وصفت صدقني ما يجيش واحد في المليون من الحقيقة على خاطر بالحق الحلم ولى حقيقة فوق الخيال<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): i forget i love in you , i hear your talking, i lived my life, wait with me and your touch
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انا نسيتك نحبك قعدت طول حياتي نستنى لمسة منك<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): would you dream with me? Alshayma' Hamed
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and I would like to tell you that whatever I write and whatever I describe, believe me it's one in a million of the what's real, because it's really a dream come true beyond imagination."", ""target"": ""و نحب نقلك اني مهما كتبت و مهما وصفت صدقني ما يجيش واحد في المليون من الحقيقة على خاطر بالحق الحلم ولى حقيقة فوق الخيال""}, {""source"": ""i forget i love in you , i hear your talking, i lived my life, wait with me and your touch"", ""target"": ""انا نسيتك نحبك قعدت طول حياتي نستنى لمسة منك""}]"
+my regards,تحياتى,تحياتي,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): my regards, I am waiting for you
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+تحياتي على ما ياتي<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): the photo my dear
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+التصاور يا غالي<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): my regards
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""my regards, I am waiting for you"", ""target"": ""تحياتي على ما ياتي""}, {""source"": ""the photo my dear"", ""target"": ""التصاور يا غالي""}]"
+and this field i like it so much specially the characters and How you feel while you are writing,وإختصاص هذا أنا نحبو خاصةً كي تبدا تكب على الشخصيات والإحساس إلي تحسو,وهذا المجال بحبوك بزعفرة خاصيتو كيف تشعرين وقت الكتابة,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and I would like to tell you that whatever I write and whatever I describe, believe me it's one in a million of the what's real, because it's really a dream come true beyond imagination.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و نحب نقلك اني مهما كتبت و مهما وصفت صدقني ما يجيش واحد في المليون من الحقيقة على خاطر بالحق الحلم ولى حقيقة فوق الخيال<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): I have a suggestion I hope you like it, we have a forum and call it the chair of admitting
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+أنا عندي إقتراح و إنشاء الله يعجبكم نعمل منتدى و نسميه كرسى الاعتراف<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and this field i like it so much specially the characters and How you feel while you are writing
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and I would like to tell you that whatever I write and whatever I describe, believe me it's one in a million of the what's real, because it's really a dream come true beyond imagination."", ""target"": ""و نحب نقلك اني مهما كتبت و مهما وصفت صدقني ما يجيش واحد في المليون من الحقيقة على خاطر بالحق الحلم ولى حقيقة فوق الخيال""}, {""source"": ""I have a suggestion I hope you like it, we have a forum and call it the chair of admitting"", ""target"": ""أنا عندي إقتراح و إنشاء الله يعجبكم نعمل منتدى و نسميه كرسى الاعتراف""}]"
+Or a thing but I learned to play on Ood as I can like this,حتى شئ اما انا قاعد نتعلم العزف على العود على قد ما انجم,أو شي لكن عرفت لأعبث بزاف فالمسايلة بحالنا داك,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): I first time hearing this topic and no need for any one to say bade  on Um Nabeel site and in general all sites became as like bad
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انا اول مرة نسمع على الموضوع هذا و مش لازم تتبولدوا على شبكة ام نبيل و حصيلو الشبكات الكل ولاو كيف كيف خيبين<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): finally, i can't but to thank you, shosho, for your great topic, but shame on you, you reminded me of things i wanted to forget
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و في النهاية مشكورة يا احلى شوشو في التوبيك الرائع متاعك اما حرام عليك حيرتلي المواجع اللي كنت نحاول ننساهم<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Or a thing but I learned to play on Ood as I can like this
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""I first time hearing this topic and no need for any one to say bade  on Um Nabeel site and in general all sites became as like bad"", ""target"": ""انا اول مرة نسمع على الموضوع هذا و مش لازم تتبولدوا على شبكة ام نبيل و حصيلو الشبكات الكل ولاو كيف كيف خيبين""}, {""source"": ""finally, i can't but to thank you, shosho, for your great topic, but shame on you, you reminded me of things i wanted to forget"", ""target"": ""و في النهاية مشكورة يا احلى شوشو في التوبيك الرائع متاعك اما حرام عليك حيرتلي المواجع اللي كنت نحاول ننساهم""}]"
+Saturday Sunday Monday... different in the names but at the end such as each other,سبت أحد إثنين ...مختلفين فالإسم اما كيف بعضهم,سبت، أحد، اثنين... مختلفين بالاسماء بس بآخر كداخل بعض,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): all of us sufficant from this subject and exactly such as if ride metro and  would love that if doing that's at morning or at time when the staff exit
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+الكلنا نعانيو من الموضوع هذابالذات مثال كيف تركب ميترو و ماذابيك الصباح بكري ولا في وقت خروج الخدامة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): but days pass all like each other, nothing new...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اما الايام الكل نجريو ديما ما فماش حاجة جديدة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): Saturday Sunday Monday... different in the names but at the end such as each other
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""all of us sufficant from this subject and exactly such as if ride metro and  would love that if doing that's at morning or at time when the staff exit"", ""target"": ""الكلنا نعانيو من الموضوع هذابالذات مثال كيف تركب ميترو و ماذابيك الصباح بكري ولا في وقت خروج الخدامة""}, {""source"": ""but days pass all like each other, nothing new..."", ""target"": ""اما الايام الكل نجريو ديما ما فماش حاجة جديدة""}]"
+"OK, thanks God, we present the thread again, even if it's copied, at least it's beneficial and contains new subject which is nice and everyone can benefit from it ...",باهي و الحمد لله و نعاودوا تقديم الموضوع حتى لو كان مسجل على الاقل حاجة مفيدة و فيها برشا مواضيع جديدة و الكل ينجموا يستفادوا منو,أهلا، شكرا الله، نطرح المشاركة تاني، حتى لو مكتوب، على الأقل مفيد ومحتوي على مواضيع جديدة جميلة وكل واحد يمكن يستفاد منها...,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and even the way we copy can be considered stealing because we say what we copy without writing the source we copied it from
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+حتى طريقة النقل هاذي هي سرقة على خاطر يلزمتقول على المصدر<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): We write it, but that doesn't mean there shouldn't be a topic called introduce yourself and every new member of the forum can give us even a little introduction about himself.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نكتبوها اما هذا ما يمنعش ان يقعد موضوع اسمو عرف نفسك و كل مشترك جديد بالمنتدى يحكيلنا شوية على روحو<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): OK, thanks God, we present the thread again, even if it's copied, at least it's beneficial and contains new subject which is nice and everyone can benefit from it ...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and even the way we copy can be considered stealing because we say what we copy without writing the source we copied it from"", ""target"": ""حتى طريقة النقل هاذي هي سرقة على خاطر يلزمتقول على المصدر""}, {""source"": ""We write it, but that doesn't mean there shouldn't be a topic called introduce yourself and every new member of the forum can give us even a little introduction about himself."", ""target"": ""نكتبوها اما هذا ما يمنعش ان يقعد موضوع اسمو عرف نفسك و كل مشترك جديد بالمنتدى يحكيلنا شوية على روحو""}]"
+And say that it is I who is convinced of this talk.,انا وتقول انا اللى مقتنع بالكلام هذا,وعندما أقول إنني متمسك بهذه الكلمة,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and when I say that this is my personal opinion
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وأنا كيف نقول حاجة رهوا هذا رأيي الشخصي<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): And say that it is I who is convinced of this talk.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and what you don't accept for your family, know that this is the religion which can't be postponed and this is the talk of the honest trustworthy meaning it is going to be paid back to you in life either for your sister or daughter or your wife"", ""target"": ""واللي ماترضاهش لاهلك اعرف اللي هذا دين اللي ما يتاجلش وهذا لكلام الصادق الامين يعني تلقاه في الدنيا اما في اختك ولا بنتك ولا مرتك""}, {""source"": ""and when I say that this is my personal opinion"", ""target"": ""وأنا كيف نقول حاجة رهوا هذا رأيي الشخصي""}]"
+As there is no poor king,ما تلقاش ملك زوالي,ما فية ملك فقير,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and you must follow the orders, it is an enjoyment after which there is no enjoyment
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+ولازمك ا تبع التعليمات راهو موش نورمال<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): i hope not you fall in it i don't know that this Egypt is a country was not as my country
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+نتمنى ماتغلطوش و ما كنتش نعرف اللي مصر بلاد ما عادش كيف بلادي<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): As there is no poor king
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and you must follow the orders, it is an enjoyment after which there is no enjoyment"", ""target"": ""ولازمك ا تبع التعليمات راهو موش نورمال""}, {""source"": ""i hope not you fall in it i don't know that this Egypt is a country was not as my country"", ""target"": ""نتمنى ماتغلطوش و ما كنتش نعرف اللي مصر بلاد ما عادش كيف بلادي""}]"
+"and the hearts of the poor, a means to satisfaction...",قلوب الفقراء قنوعة,وبقلوب الفقراء، وسيلة للاستمتاع...,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): But the story of a respectful job means a flat and a car
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وشكون قال أن الوظيفة الباهية هي دار وكرهبة<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): for the nation and we can not Sacrifice of a product
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+على خاطر الامة واحنا ما نجموش نضحيو بمنتج<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and the hearts of the poor, a means to satisfaction...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""But the story of a respectful job means a flat and a car"", ""target"": ""وشكون قال أن الوظيفة الباهية هي دار وكرهبة""}, {""source"": ""for the nation and we can not Sacrifice of a product"", ""target"": ""على خاطر الامة واحنا ما نجموش نضحيو بمنتج""}]"
+although I am supposed to be of the excellent people who are expected to have above ninety,اما المفروض الناس المتفوقة يفوتوا التسعين,على الرغم من إنني مكتوب أنني من الخلقة الجيدة اللي متوقعلهم يكون فوق تسعين,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and I am one of the people who will die if they do not eat Cantelopes
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و انا من الناس اللي تموت كان ما كلاتش كنتالوب<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and I had spoken before about the description of a great lady to be like 100 men.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+كنت حكيت على تشبيه لبنية المتربية بميات راجل<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): although I am supposed to be of the excellent people who are expected to have above ninety
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and I am one of the people who will die if they do not eat Cantelopes"", ""target"": ""و انا من الناس اللي تموت كان ما كلاتش كنتالوب""}, {""source"": ""and I had spoken before about the description of a great lady to be like 100 men."", ""target"": ""كنت حكيت على تشبيه لبنية المتربية بميات راجل""}]"
+"and when I feel pity, I see the pathos in others",وكي نبدا فاد نشوف لخرين ساخفين علي,وعندما أشعر بالعاطفة، أرى المأساة في الآخرين,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): And I am from the luckiest girl, because there are worse, did you see these stories, which surprised me personally, since my mother became interested in that topic.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و انا اكثر بنية مزهارة على خاطرني في مرحلة خايبة و اللي فاجئني اهتمام امي بالموضوع هذا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Prevent me and sat me and calm me and at last i leave after they put me in the wrong
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+شدوني وقعدوني وهدوني وفي الاخر مشيت بعد ما غلطوني<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): and when I feel pity, I see the pathos in others
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""And I am from the luckiest girl, because there are worse, did you see these stories, which surprised me personally, since my mother became interested in that topic."", ""target"": ""و انا اكثر بنية مزهارة على خاطرني في مرحلة خايبة و اللي فاجئني اهتمام امي بالموضوع هذا""}, {""source"": ""Prevent me and sat me and calm me and at last i leave after they put me in the wrong"", ""target"": ""شدوني وقعدوني وهدوني وفي الاخر مشيت بعد ما غلطوني""}]"
+offcourse transported subject is deserved meaning has adjectives and properties which is said lately thanks to you my sister emey on care,بالطبيعة وقت اللي يكون الموضوع المنقل يستاهل يعني فيه الصفات و الخصائص اللي مازال كيف قلناها توى نشكروك اختي ايمي على الاهتمام,بالطبع، موضوع النقل هو ذو معنى يستحق ويمتاز بالصفات التي قيل عنها شكراً لك يا أختي إيمي على العناية,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): The most important thing of my life is that i love my life , and i never one day try to think about what has passes and what i left behind , and what might happen one day
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اهم حاجة فى حياتى انى نعشق حياتى ولا نهار حاولت نفكر فى اللى فات واللى تعدى واللي ينجم يصير<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and thanks on subject
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+وشكرا على الموضوع<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): offcourse transported subject is deserved meaning has adjectives and properties which is said lately thanks to you my sister emey on care
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""The most important thing of my life is that i love my life , and i never one day try to think about what has passes and what i left behind , and what might happen one day"", ""target"": ""اهم حاجة فى حياتى انى نعشق حياتى ولا نهار حاولت نفكر فى اللى فات واللى تعدى واللي ينجم يصير""}, {""source"": ""and thanks on subject"", ""target"": ""وشكرا على الموضوع""}]"
+"my beautiful friends, I love you all",اصحابي الغاليين الكلكم نحبكم,أصدقائي الجميلين، أنا بحبكم جميعا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): i love all people but someone enter my heart i will never like this to happen who Live   my heart is just God Almighty
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انا نحب الناس الكل اما مانحبش حتى حد يدخل قلبي كان ربي سبحانه وتعالى و اكهو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): i forget i love in you , i hear your talking, i lived my life, wait with me and your touch
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+انا نسيتك نحبك قعدت طول حياتي نستنى لمسة منك<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): my beautiful friends, I love you all
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""i love all people but someone enter my heart i will never like this to happen who Live   my heart is just God Almighty"", ""target"": ""انا نحب الناس الكل اما مانحبش حتى حد يدخل قلبي كان ربي سبحانه وتعالى و اكهو""}, {""source"": ""i forget i love in you , i hear your talking, i lived my life, wait with me and your touch"", ""target"": ""انا نسيتك نحبك قعدت طول حياتي نستنى لمسة منك""}]"
+what did we do ??,و احنا شنوى عملنا؟؟,شفتنا ما فعلنا؟,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): What did you do son!
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+شنوا يا ولدي إلي عملتو هذا<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): Which we got, but what is happening the exact opposite
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+المقدمة لينا اما إللي صاير العكس<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): what did we do ??
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""What did you do son!"", ""target"": ""شنوا يا ولدي إلي عملتو هذا""}, {""source"": ""Which we got, but what is happening the exact opposite"", ""target"": ""المقدمة لينا اما إللي صاير العكس""}]"
+I told him you can understand it the way you like Hanya's son,قتلو افهمها كيما تفهمها يا ولد هنية,قلت له يمكنك تفهموها كيف تشофا بن هانيا,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): why do you say that my son is stupid and don't understand any thing. The teacher
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+علاش تقول على ولدي بهيم وما يفهمش المعلم<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): he ask him what you are did ? he said i find you turn it around so i cut it to let you rest
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يقول إنت شنوى إللي عملتوا قال لقيتك تحبها هازيتها باش ما تتعبش<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): I told him you can understand it the way you like Hanya's son
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""why do you say that my son is stupid and don't understand any thing. The teacher"", ""target"": ""علاش تقول على ولدي بهيم وما يفهمش المعلم""}, {""source"": ""he ask him what you are did ? he said i find you turn it around so i cut it to let you rest"", ""target"": ""يقول إنت شنوى إللي عملتوا قال لقيتك تحبها هازيتها باش ما تتعبش""}]"
+"If she could forget, maybe weeks, months and years",هذا كان نجمت تنسى يمكن تقعد اسابيع ولا شهور ولا عوام وشوف تنسى ولا لا,إذا قدرت نسيانها، ممكن أسبوعيات، شهرياً، وعاماً,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): I mean, maybe if he is a complete criminal and there's nothing else she can do to escape death at his hands
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يعني كان جاء مجرم محترف و موش حاجة اخرى كانت تنجم تهرب من ايديه<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): then , if the girl accepted to relate to a man that knew girls before her , then it would be her fault , and she takes responsibility in this , not the man
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مادام البنية قبلت تاخو الراجل و هو يعرف بنات قبلها و هذي غلطتهاو لازمها تتحمل مسؤوليتها موش هو<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): If she could forget, maybe weeks, months and years
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""I mean, maybe if he is a complete criminal and there's nothing else she can do to escape death at his hands"", ""target"": ""يعني كان جاء مجرم محترف و موش حاجة اخرى كانت تنجم تهرب من ايديه""}, {""source"": ""then , if the girl accepted to relate to a man that knew girls before her , then it would be her fault , and she takes responsibility in this , not the man"", ""target"": ""مادام البنية قبلت تاخو الراجل و هو يعرف بنات قبلها و هذي غلطتهاو لازمها تتحمل مسؤوليتها موش هو""}]"
+"anyway, believe me, I love animals a lot",على كل حال صدقيني انا نحب الحيوانات برشا,بالنسبة لذلك، صدقيني، احترس بزنسيا، بحبوك الحيوانات كتير,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and I would like to tell you that whatever I write and whatever I describe, believe me it's one in a million of the what's real, because it's really a dream come true beyond imagination.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و نحب نقلك اني مهما كتبت و مهما وصفت صدقني ما يجيش واحد في المليون من الحقيقة على خاطر بالحق الحلم ولى حقيقة فوق الخيال<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): i'm not a burro rider so that you could be afraid of me, i'm a donkey as well, just like you, no, even more...
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+أنا مانيش بهيم باش تخاف مني مالة أنا بهيم وإنت أبهم مني<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): anyway, believe me, I love animals a lot
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and I would like to tell you that whatever I write and whatever I describe, believe me it's one in a million of the what's real, because it's really a dream come true beyond imagination."", ""target"": ""و نحب نقلك اني مهما كتبت و مهما وصفت صدقني ما يجيش واحد في المليون من الحقيقة على خاطر بالحق الحلم ولى حقيقة فوق الخيال""}, {""source"": ""i'm not a burro rider so that you could be afraid of me, i'm a donkey as well, just like you, no, even more..."", ""target"": ""أنا مانيش بهيم باش تخاف مني مالة أنا بهيم وإنت أبهم مني""}]"
+"but in this case, it'll be a burden to be a leader",اما في الحالة هاذي شكون أدمين لحكاية صعيبة عليه برشا,لكن فاين هذا، سيكون شغل خفيف على يكون قائد,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): then , if the girl accepted to relate to a man that knew girls before her , then it would be her fault , and she takes responsibility in this , not the man
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مادام البنية قبلت تاخو الراجل و هو يعرف بنات قبلها و هذي غلطتهاو لازمها تتحمل مسؤوليتها موش هو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and this is not a challenge, but it's a desire from me to increase her participation's topics with us
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+هذا موش تحدي ليها اما انا نحبها يزيد تشارك معانا<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): but in this case, it'll be a burden to be a leader
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""then , if the girl accepted to relate to a man that knew girls before her , then it would be her fault , and she takes responsibility in this , not the man"", ""target"": ""مادام البنية قبلت تاخو الراجل و هو يعرف بنات قبلها و هذي غلطتهاو لازمها تتحمل مسؤوليتها موش هو""}, {""source"": ""and this is not a challenge, but it's a desire from me to increase her participation's topics with us"", ""target"": ""هذا موش تحدي ليها اما انا نحبها يزيد تشارك معانا""}]"
+And Otnmny to be the daughter of Mr.flan.,و شخص يا ولدي كان جيت ولد سي فلان,وأتنمى أنني بنت سيدي فلان,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): and I had spoken before about the description of a great lady to be like 100 men.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+كنت حكيت على تشبيه لبنية المتربية بميات راجل<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): and it appears to me even if I thought of something called the Egyptian personality, I would be being unfair to them1
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+كان جيت نخمم في الشخصية المصرية نولي باش نظلمهم<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): And Otnmny to be the daughter of Mr.flan.
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""and I had spoken before about the description of a great lady to be like 100 men."", ""target"": ""كنت حكيت على تشبيه لبنية المتربية بميات راجل""}, {""source"": ""and it appears to me even if I thought of something called the Egyptian personality, I would be being unfair to them1"", ""target"": ""كان جيت نخمم في الشخصية المصرية نولي باش نظلمهم""}]"
+to see to you an cure at halzona hospital for free,على خاطر بش نشوفلك الدواء في صبيطار الحلزونة بلاش,نشوفلك علاج بحرية فري في مستشفى الحوزة,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): as it is enough for me to see you and no one is certain about how long he will live
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+يزيني نحب نشوفك حد ما ضامن عمرو<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): a thousand health for you Maiada
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+اللطف عليك يا ميادة<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): to see to you an cure at halzona hospital for free
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""as it is enough for me to see you and no one is certain about how long he will live"", ""target"": ""يزيني نحب نشوفك حد ما ضامن عمرو""}, {""source"": ""a thousand health for you Maiada"", ""target"": ""اللطف عليك يا ميادة""}]"
+"He raised his voice a little and said there is a tree ahead, also he didn't reply to him",علي صوتك شوية قدامك شجرة باش نجم نرجع عليك,رفع صوتو قليل وقال هناك شجرة أمامنا، وكمان لم ياجيبله,2,"<|begin_of_text|><|im_start|>user
+CRITICAL: You are translating to Tunisian Arabic (Derja). Output ONLY Tunisian Arabic text. Never output Modern Standard Arabic or Egyptian Arabic.
+
+Study the following examples carefully. Use them as a guide to translate the target sentence in the same style and format.
+
+Example 1:
+Source (English): you are looking for the  the Saidi that he is a Backward man after there are a lot of language's school and foreign  universities had a voice in the country
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+و انتوما وليتوا تخزروا للفلاح على انو عبد مختلق كان بعد ما ولات مدارس اللغات و الجامعات الاجنبية باسمها في لبلاد<|im_end|>
+<|im_start|>user
+Example 2:
+Source (English): He went and when he got back, he asked his wife were are the kids, she said each kid had his father picking him up
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+مشى و وقت اللي رجع ملقاش لولاد سأل مرتو وين لولاد قالتلو كل واحد جاء بوه هزو<|im_end|>
+<|im_start|>user
+Now translate the following sentence. Use the examples above as a guide to match the translation style and format:
+
+Source (English): He raised his voice a little and said there is a tree ahead, also he didn't reply to him
+Translation (Tunisian Arabic):<|im_end|>
+<|im_start|>assistant
+","[{""source"": ""you are looking for the  the Saidi that he is a Backward man after there are a lot of language's school and foreign  universities had a voice in the country"", ""target"": ""و انتوما وليتوا تخزروا للفلاح على انو عبد مختلق كان بعد ما ولات مدارس اللغات و الجامعات الاجنبية باسمها في لبلاد""}, {""source"": ""He went and when he got back, he asked his wife were are the kids, she said each kid had his father picking him up"", ""target"": ""مشى و وقت اللي رجع ملقاش لولاد سأل مرتو وين لولاد قالتلو كل واحد جاء بوه هزو""}]"

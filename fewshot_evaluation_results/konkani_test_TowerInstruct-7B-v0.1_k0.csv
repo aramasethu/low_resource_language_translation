@@ -1,0 +1,1436 @@
+source,reference,hypothesis,num_examples,prompt,examples_used
+"Ajanta, located in the Aurangabad District of Maharashtra has twenty-nine caitya and vihara caves decorated with sculptures and paintings from the first century B.C.E. to the fifth century C.E.","महाराष्ट्रांतल्या औरंगाबाद जिल्ल्यांत आशिल्लें अजंठा, हांगां शिल्पां आनी चित्रांनी सजयल्ल्यो वर्तमान सन पुर्वाचें पयलें शतक ते वर्तमान सन पांचवें शतक मेरेनच्यो एकोणतीस कैत्य आनी विहाराच्यो गुहा आसात.","Ajanta , situado no distrito de Aurangabād em Maharastra tem vinte e nove grutas de Caithya e Vihara decoradas com esculturas e pinturas do primeiro século a.c. ao quinto século d.c..",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Ajanta, located in the Aurangabad District of Maharashtra has twenty-nine caitya and vihara caves decorated with sculptures and paintings from the first century B.C.E. to the fifth century C.E.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Potatoes mixed in masalas, coated in besan batter and deep fried to perfection form this delicious and famous dish of Maharashtra.",बटाटां भितर मसालो भरसून ते बेसनाच्या पिठयेंत बुडोवन तेलांत बरे तळ्ळे कांय महाराष्ट्रांतलो हो सुवादीक आनी फामाद पदार्थ तयार जाता.,एक अद्भुत महाराष्ट्रीय खाने का पूजारी विध सब्ज़ी। आलू मिश्रणी मसालों में समेत चित्रित कराई और गरमाज़ डेप फ़्रायर की जाती है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Potatoes mixed in masalas, coated in besan batter and deep fried to perfection form this delicious and famous dish of Maharashtra.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The purpose of the book appears to encourage proficiency in Sanskrit expression and the knowledge of wise behaviour.,संस्कृतांत उलोवपाचे कुशळटायेक प्रोत्साहन दिवप आनी शाणेपणान वागपाचें ज्ञान मेळोवप हो ह्या पुस्तकाचो हेत अशें दिसता.,"इस कार्यकलेंदुमेंट पुस्तिशाली है। जोख़िड भाषा विकसित करने और बड़े आचार की जानकाರी के अनुभव को सहायकता देने, ज़रूरी थी।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The purpose of the book appears to encourage proficiency in Sanskrit expression and the knowledge of wise behaviour.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Professor Asitkumar Bandyopadhyay played a pioneering role in compiling the complete history of his hometown Howrah titled as Howrah Saharer Itibrrito (First and Second Volume) in 1994 & 1995.,1994 आनी 1995 वर्सा प्राध्यापक असीतकुमार बंधोपाध्यायाचो हावडा सहारेर इत्तिबृतो (पयलो आनी दुसरो खंड) ह्या नांवान ताचें मूळ शार हावडाचो पुराय इतिहास संकलीत करपांत मुखेल वांटो आशिल्लो.,"प्रोफेसर अशितकुमार बन्द्योपध्यायी होंगड़ा के वक्त आजादी की पूरी तैयारी Howrah saharer itibruto mein (१, २ भाग) 1857-2003 का लेख करने में अन्तरजातीय भूमिका을 निभा।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Professor Asitkumar Bandyopadhyay played a pioneering role in compiling the complete history of his hometown Howrah titled as Howrah Saharer Itibrrito (First and Second Volume) in 1994 & 1995.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The Bagh Caves, consisting of Buddhist mural paintings, are located 97 km from the Dhar district of Madhya Pradesh.",बुध्दधर्मी म्युरल चित्रां आशिल्ल्यो बाघ गुहा मध्य प्रदेशांतल्या धार जिल्ल्या कडल्यान 97 किलोमीटर पयस आसात.,The Bagh caves with their beautiful murals is situated at a distance of 96 kms from dhar district madhyapradesh.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Bagh Caves, consisting of Buddhist mural paintings, are located 97 km from the Dhar district of Madhya Pradesh.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The usual meaning of the word mula in Sanskrit literature is the root of a plant or tree, but figuratively, the foot or lowest part or bottom of anything.","संस्कृत साहित्यांतल्या मूलम् ह्या उतराचो सामान्य अर्थ रोपाचें वा झाडाचें मूळ असो जाता, मात अळंकारीक नदरेन पावल वा सकयल्लो भाग खंयच्याय गजालीचो तळ असो जाता.",उसकार्ण मुलाशीचे अंगून विद्यमान तरंगी होते आहे। परंतु भाषांतरीकरणात जागा अथवा बटम आणि खड़े का नीचा हिन्दी अनुवाद नहीं करें।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The usual meaning of the word mula in Sanskrit literature is the root of a plant or tree, but figuratively, the foot or lowest part or bottom of anything.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"He is answered by Sanjaya, who relates what is happening on the battlefield.",रणभूमीचेर कितें घडटा तें कथन करता तो संजय ताका जाप दिता.,उन्हें संजयादितीयों की बैड़़ पर मुख्य भूमिका वाले चरित्र के अनुसंधान से जाने में  शामिल हुआ।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): He is answered by Sanjaya, who relates what is happening on the battlefield.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Vasishtha now turned to the King and spoke gently: ""It ill becomes you, King, to refuse having promised once"".","वशिष्ठान आतां राजावटेन घुंवन शांतपणान सांगलेंः ""तुजी चूक जातली, राजा, एकदां उतर दिवन तें न्हयकारल्यार.""",वसिष्ठा अब कीन्तेज्यों पर मुड़ा था। “हैंगे किन्टेज़्यून आपके देश भारत के”,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Vasishtha now turned to the King and spoke gently: ""It ill becomes you, King, to refuse having promised once"".
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"As you add the rice flour into the container, in between, you may also add small quantities of grated coconut.","आयदनांत तांदळाचे पीठ घालतनाच, तुमी मदीं, इल्लिशी कांतिल्ली सोय घालपाक शकतात.","जब आपने एक डालियों में चावला आटू ड्राइ़ की तैयार होते हुँ, अभी-अभiei समझदारी के साथ कोणाली अधिगम संख्या का ज़रूर शीशमाला (कोकोनाल) किस्मत कर लें",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): As you add the rice flour into the container, in between, you may also add small quantities of grated coconut.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"You may begin by adding a spoonful of grated coconut into the cylindrical container, followed by the well-mixed rice flour.",लंबवाटकुळाकार आयदनांत एक चमचोभर कांतिल्ली सोय घालून तुमीं सुरवात करपाक शकतात आनी मागीर बरें तरेन एकठांय केल्लें तांदळाचे पीठ घालपाक शकतात.,आप्रलाYते सिंगूनकीचे मशीन उदाहरणारों से अनुभव केलेलये जाते। सब्जीकेट में कोणाली खून की स्थानीय कार्ड कैसे? १/२ खुदा समेत સ્વાदિષૂક,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): You may begin by adding a spoonful of grated coconut into the cylindrical container, followed by the well-mixed rice flour.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In recent days, there have been divergent views on the exchange rate of the rupee and the adequacy of our forex reserves.","हालींच्या दिसांनी, रुपयाच्या विनिमय दराविशीं आनी आमच्या फॉरॅक्स रिझर्वांच्या फावोशेपणाविशीं वेगवेगळीं मतां आसात.",अगले दिनों में रुपया의 व्याख्यूत की संभावित होने वाली चरणों에 대한 विश्वास और बड़ी आजादी के साथ अधिकतम वैश्‍यिक सहायता का वेट करने।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In recent days, there have been divergent views on the exchange rate of the rupee and the adequacy of our forex reserves.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In macroeconomics, the subject is typically a nation and how all markets interact to generate big phenomena that economists call aggregate variables.","सर्वसमावेशक अर्थवेवस्थेंत, मुखेल विशय आसता तो म्हटल्यार राष्ट्र आनी एक व्हडलें वास्तव घडोवपाखातीर बाजारांचें कशें आदान-प्रदान जाता तें, अर्थशास्त्री ताका वट्ट बदल म्हणटात.","इन macroeconômica, o assunto é tipicamente uma nação e como todos os mercados interagem para gerar grandes fenômenos que os economistas chamam de variáveis agregadas.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In macroeconomics, the subject is typically a nation and how all markets interact to generate big phenomena that economists call aggregate variables.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Liquefied Natural Gas (LNG) is assuming greater importance in the energy segment as it is used to operate Power Plants and Industrial (fertilizer) Plants.,उर्जेच्या मळार द्रवीक सैमीक गॅसाक चड म्हत्व येवपाक लागलां कारण ताचो वापर विजेचे प्लांट आनी उद्देगीक (खत) प्लांट चलोवपा खातीर जाता.,"एलअीजी(LNG, Liquid Natural Gas)는 에너지 부문에서 힘을 얻고 있다. 이것은 전기 발전소나 산업용(비료를 만드는) 공장들의 연루어진다.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Liquefied Natural Gas (LNG) is assuming greater importance in the energy segment as it is used to operate Power Plants and Industrial (fertilizer) Plants.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Loans for pre-harvest and post-harvest activities cover spraying, weeding, harvesting, sorting, grading and transporting of their own farm produce.","लुंवणे पयलीं आनी उपरांत ज्या कामां खातीर रीण मेळटा तातूंत फवारो मारप, नडणी, लुंवणी, चाळणी, वेगळावणी आनी शेती उत्पन्नाची स्वताच येरादारी करप हांचो आसपाव जाता.","फंडेशन की सम्पूर्ण लगातार खिद़कीय व अजीविका के आधारों पर बचत है। इसमें से सुरक्षा सपोर्ट, ज़रूरतमंद करना, खाद्य બધારી ਕਰੋ, भारतीय/मरा",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Loans for pre-harvest and post-harvest activities cover spraying, weeding, harvesting, sorting, grading and transporting of their own farm produce.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The market-clearing price is determined by the requirement that supplies equal demand at that price.,ज्या रेटीचेर पुरवणेइतलीच मागणी आसता ते गरजेचेर बाजाराचो निव्वळ रेट थारता.,मार्केट सीखरिंग प्रICE उत्तन चुनावों द्वारा ज़रूरत होने के बदल आया।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The market-clearing price is determined by the requirement that supplies equal demand at that price.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The current account balance is then the trade balance plus net factor income (such as interest and dividends from foreign investments or workers' remittances) and transfers from abroad (such as foreign aid), which are usually a small fraction of the total.","म्हणटकीर चालू खात्याची शिल्लक म्हटल्यार वेपारी शिल्लक आनी निव्वळ भाग शिल्लक (म्हटल्यार कळंतर आनी विदेशी गुंतवणुकींतल्यान आनी कामगारांनी परत धाडिल्ल्या दुडवांतल्यान मेळिल्लो लाबांश) आनी वट्ट रकमेचो चड करून ल्हानसो वांटो आसलो, तरी विदेशांतल्यान जाल्लें हस्तांतरण (देखीक विदेशी मजत).","सामन्य खतिदेखीचे बलANCE इतर व्याज आणि शुद्ध कंट्रैट पोषण (उदाहरणारा अर्थव्हा विद्यमान्त्रिक क्रédिट २०, भूतगंड का आन्दोलन ఏలా સ્વિક",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The current account balance is then the trade balance plus net factor income (such as interest and dividends from foreign investments or workers' remittances) and transfers from abroad (such as foreign aid), which are usually a small fraction of the total.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The fair value of the loan after restructuring will be computed as the present value of cash flows representing the interest at the rate charged on the advance on restructuring and the principal, discounted at a rate equal to the bank's BPLR as on the date of restructuring plus the appropriate term premium and credit risk premium for the borrower category on the date of restructuring.",पुनर्रचणुके उपरांत रिणाच्या उचीत मोलाचो हिशेब करतना धरतात तें घोळटे रकमेचें मोलावेल्यान लायिल्लें पुनर्रचणुकेवेले आगावू रकमेवेल्यान लायिल्लें कळंतर आनी पुनर्रचणूक केल्ल्या दिसा बँकेच्या बी.पी.एल.आर. मोलाक समान असो लायिल्लो सवलतीचो दर तशेंच जाय तितलेच मुजतीचो हप्तो आनी पुनर्रचणुकेच्या दिसा रिणकारी वर्गाखातीर आशिल्लो उश्णो जोखीम हप्तो हांचें मुदल.,संपत्तिको लागी रुचयेदैँ वाज़न बन्धनमा हुने कोष्ठाभूमिक अवशोधणे आजार खरीडिट के साथ अनुभवित कराएछौं हो। इसकेपीशाखेल बैंकको BPLF रेट से हासिल,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The fair value of the loan after restructuring will be computed as the present value of cash flows representing the interest at the rate charged on the advance on restructuring and the principal, discounted at a rate equal to the bank's BPLR as on the date of restructuring plus the appropriate term premium and credit risk premium for the borrower category on the date of restructuring.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+A cybercriminal attacks a computer or a network to reach other computers in order to disable or damage data or services.,एक सायबर गुन्यांवकारी हेर कंप्युटरांमेरेन पावन तांकां निश्क्रीय करपाक वा डेटा वा सेवा पिड्ड्यार करपाक कंप्युटर वा नॅटवर्काचेर हल्लो करता.,"क्यानिसरोलेंट है। एक सुपरबीची अपत्ता आणि दाखवून मज़बूत करणे केलेली होती थी, जो शक्तिशालीतरीन हवेलिंग कार्ड भरे हुई हे संगठनात आधार बनावते रहते।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): A cybercriminal attacks a computer or a network to reach other computers in order to disable or damage data or services.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In the camp at Mian Mir, though the Sepoys outnumbered the English soldiers by four to one, the English officers had no suspicion about them until the news from Meerut arrived, and when the news did arrive, they found it difficult to ascertain whether they were or were not secretly in communication with the Meerut Sepoys.","मियाँ मिर छावणेंत, एकाफाटल्यान चार अशे शिपाय इंग्लीश सैनिकांपरस चड आशिल्ले, तरी मेरठ सावन खबर पावता मेरेन इंग्लीश अधिकाऱ्यांक तांचे विशी दुबाव मारलोना, आनी जेन्ना खबर पावलीच, तेन्ना ते मेरठ शिपायांच्या गुप्त संपर्कांत आशिल्ले काय ना ते विशीं खात्री करून घेवप तांका कुस्तार जालें.",सेपोयीजन्हमें अँगरजातिक सैनिकशुदा थे। लेखरीटेस बटन वाले अंग्रेज़ सoldiershamne चार भारतीय सेनाको आधा सूत्रों मेin थी। इसके बाद मीन मिर केसड़मेण कैMP मैन की,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In the camp at Mian Mir, though the Sepoys outnumbered the English soldiers by four to one, the English officers had no suspicion about them until the news from Meerut arrived, and when the news did arrive, they found it difficult to ascertain whether they were or were not secretly in communication with the Meerut Sepoys.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Day after day, new troops were coming in on both sides.","दिसाकणकणी, दोनूय वटांनी लश्कराचें नवें सैन्य येत आशिल्लें.",एक दिन में दोनों तरaf साथ saath अधिक बटन आये।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Day after day, new troops were coming in on both sides.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In recent years, the world around us has seen a lot of changes due to the use of Digital Technologies.","हालिंच्या वर्सांनी, आमचे भोंवतणच्या संवसारान डिजीटल तंत्रज्ञानाच्या वापराक लागून जायते बदल पळयल्यात.",सामने आज की दुनिया हर्षतों से बड़े परिवरण उभरने  लगी है। अनुभव के चलते हम डिजिटल टेक्नोलॉजी का ज़रूरत पड़ी थी।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In recent years, the world around us has seen a lot of changes due to the use of Digital Technologies.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+It became the social responsibility of the writers to write with the purpose of awakening people to ideas of justice and freedom from slavery.,गुलामगिरीपसून न्याय आनी स्वातंत्र्य मेळोवपाच्या कल्पनांविशीं लोकांमदीं जागृताय घडोवपाच्या हेतान बरोवपाची सामाजीक जापसालदारकी लेखकांचेर आयली.,"उन्होंने जातिवाद, अधरम से पुणी आकाशीक चिंतन के लिये बुद्धित करने , और स्वतंत्रता सभी को खुद की गौरतम ज़िन्दगी में आने।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): It became the social responsibility of the writers to write with the purpose of awakening people to ideas of justice and freedom from slavery.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"They had read the Ramayana and the Mahabharata together; they had read together the accounts of the warlike deeds of the Mahrattas, and their young hearts had throbbed together at the noble inspiration which the stories of Hindu heroism awoke.","तांणी रामायण आनी महाभारत वांगडाच वाचलेलें, तांणी मराठ्यांच्या झुजारी प्रसंगांचीं वर्णनां वाचिल्लीं, आनी हिंदूंच्या शौर्यान जागृत जाल्लीं तांचीं काळजां प्रभावशाली प्रेरणेन एकसाथ धडधडटालीं.","इन्हें रामायण और महाभारत की पुस्तकों का अनुवाद किया गया। ३०१२ में, உन्नत जन्म के लिए आधुनिकता को बढ़ाने कृषि कैडर करने, माहिती कहा�",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): They had read the Ramayana and the Mahabharata together; they had read together the accounts of the warlike deeds of the Mahrattas, and their young hearts had throbbed together at the noble inspiration which the stories of Hindu heroism awoke.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The nonavailability of an adequate number of cloud-free optical satellite datasets is a major constraint for using optical remote sensing data for agricultural applications during the monsoon season.,पावसाळ्यांत शेतकी प्रयोगसाधनांखाातीर ऑप्टिकल रिमोट सॅन्सिंग तपशील वापरपांतली मुखेल अडचण म्हटल्यार कुपां नाशिल्ले जाय तितले ऑप्टिकल सॅटॅलायट तपशीलाचे संच मेळनात.,The nonavilibility of sufficient no. Of clear sky opticall satelite dataset is a main constrain for utilizing opticlal remotesensing data fpr agriculutral application during monsson season.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The nonavailability of an adequate number of cloud-free optical satellite datasets is a major constraint for using optical remote sensing data for agricultural applications during the monsoon season.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Taking them with him, Nana marched to Bithoor and threatened to attack Cawnpore.","तांकां आपल्या सांगाता घेवन, नानान बिठूरा कडेन कूच केली आनी कानपूराचेर आक्रमण करपाची धमकी दिली.",संना उन्हें लेकर बीथूर तक पैदल चलकरगाड़वालों की आखिरी जानेशंस भी अनुभवित करने के लिये धमकी।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Taking them with him, Nana marched to Bithoor and threatened to attack Cawnpore.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The brothers were deeply attached to each other.,भाव मनापसून एकामेका कडेन बांदिल्ले आशिल्ले.,The two brothers had a deep bond with one another.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The brothers were deeply attached to each other.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"I felt that if they agreed to the proposal, others could be persuaded to take the same line.","तांणी प्रस्ताव मान्य केलो जाल्यार, तीच भुमिका घेवपाखातीर हेरांकय समजावपाक शकतले अशें म्हाका दिसलें.","मनातील उद्यमार्शिलेच्या संपूर्ण अभिलasha कोहिजवा आहेत. अगदा अनुमती देत तर अथवा, अधिक लोकेशन खाते बांटून सकते.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): I felt that if they agreed to the proposal, others could be persuaded to take the same line.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"They became the kings of this genre, starting with the railroad thriller TOOFAN MAIL (1932), which featured several fight sequences staged on the roof of a moving train.","धांवते ट्रेनीचे वयर जावपी कितल्याशाच झगड्यांची दृश्यां आशिल्ल्या, रेल्वेमार्गावेलो थ्रिलर 'तूफान मेल' (1932) हातूंतल्यान सुरवात जावन, ते हे शैलीचे राजा जाले.",उन्हें Toofan Mail(1956) की रेलवे सागर थियोज़ के अभियुkt में शूटिंग बदला। इस प्रत्येक चरित्रण मैडरियल का आधार बना दिया।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): They became the kings of this genre, starting with the railroad thriller TOOFAN MAIL (1932), which featured several fight sequences staged on the roof of a moving train.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Clad in an olive-green chiffon saree, Fatma looked every bit the begum I'd imagined her to be.","मेथयेच्या रंगाची शिफॉन साडी न्हेशिल्ली, फातमा हांवे कल्पना केल्ली तश्शी बेगम दिसताली.",फ़त्मा ने जीवंदित हरैल चिफ़ोन साड़ी पहनकर अपने 'बगुम' की तरह खूبी दिखी।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Clad in an olive-green chiffon saree, Fatma looked every bit the begum I'd imagined her to be.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Full feature-length colour and sound cartoons came into their own with his Snow White and the Seven Dwarfs (1937) which won a special Oscar.,ताच्या खाशेलो ऑस्कर पुरस्कार फावो जाल्ल्या स्नो व्हायट अँड द सेव्हन दवॉर्फ्स (1937) हातूंतल्यान पुराय फीचर सिनेमाच्या लांबायेचे रंगीत आनी आवाजी कार्टून्स येसस्वी जाले.,"संगमयीचे पूर्ण फुल विद्यानेताकडे अवधी आहेत जोशीनी १९३७ में बनलेला था, जिसे ઓскаर खाते है।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Full feature-length colour and sound cartoons came into their own with his Snow White and the Seven Dwarfs (1937) which won a special Oscar.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Indian cinema is world famous for the staggering amount of films it produces: the number is constantly on the increase, and recent sources estimate that a total output of some 800 films a year are made in different cities including Madras, Bangalore, Calcutta and Hyderabad.","भारतीय सिनेमा आपणे निर्मिल्ल्या सिनेमांच्या अजापीत करपी आंकड्याखातीर संवसारभर फामाद आसाः हो आंकडो वाडत आसा आनी सुत्रांनी हालींच काडिल्ल्या अदमासाप्रमाण मद्रास, बंगळुरु, कोलकोता आनी हैद्राबाद अश्या वेगवेगळ्या शारांनी मेळून दर वर्सा वट्ट 800 चित्रपट तयार जातात.","संगठनीचे महत्वाकूलने अभिनयाला दुर्बल प्रसिद्ध आहेत : जोडण्यात आणि शक्यताने , खास शहरांमध्ये एक संख्यन ८०१ ફાઇル ਹੋਵੇ। సెలక్",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Indian cinema is world famous for the staggering amount of films it produces: the number is constantly on the increase, and recent sources estimate that a total output of some 800 films a year are made in different cities including Madras, Bangalore, Calcutta and Hyderabad.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"It is also worth labouring the point that this rethinking of film theory in the 1960s did not come via film criticism (as it did in the 1950s) but through other disciplines, namely structural linguistics and semiotics.","1960 त चित्रपट प्रणालीचेर जाल्लो पुर्नविचार हो चित्रपट समीक्षेंतल्यान आयलो ना (जसो तो 1950त आयिल्लो) पूण तो आयलो संरचनात्मक भास आनी संकेतीक विज्ञानांतल्यान, ह्या मुद्द्याचेरय तकली फोडप योग्य थारतलें.",यह भी अन्तिम बांटवारे की ज़रुरत है। इस चश्मा विद्यालय को 1870 में परिणाम नहीं था। 10 सदी मध्ये १९५० मीडिया खेल के साथ आयेगा।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): It is also worth labouring the point that this rethinking of film theory in the 1960s did not come via film criticism (as it did in the 1950s) but through other disciplines, namely structural linguistics and semiotics.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Thus, our focus shifts from a desire to know the times the novel is referring to in socio-economic or political terms, to a desire to see the times (in terms of costume and decor).","अशें तरेन, आमची नदर समाजीक-अर्थीक वा राजकी नदरेन हे कादंबरीचो काळ जाणून घेवपा कडल्यान कपडे आनी सजावटीचे नदरेन हो काळ पळोवपाकडेन घुंवता.","Thus, notre attention se porte de la volonté d'en savoir plus sur les époques auxquelles le roman fait référence en termes sociaux économiques ou politiques à une envie de voir ces périodes sous l’angle du vêtement et des décorations.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Thus, our focus shifts from a desire to know the times the novel is referring to in socio-economic or political terms, to a desire to see the times (in terms of costume and decor).
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"What drives us, the audience, is a nostalgia for the present times of the novel, the lived moment of Austen's heroines, or Pagnol's and Forster's characters, our imagined past, not that of the original text for which that present time represents unwanted change.","आमच्या, म्हटल्यार प्रेक्षकांच्या, मनाचेर ठसता तो वर्तमानकालीन कादंबरेंतलो नॉस्टाल्जिया, ऑस्टिनाच्या नायिकांनी वा पॅग्नोलाच्या वा फार्स्टराच्या पात्रांनी जगिल्ले खीण, आमच्या चिंतनांतलो भूतकाळ, नाकाशिल्ल्या बदलाचें वर्तमानकालीन प्रतिनिधित्व करपी मुळावी संहिता न्ही.","Critical: The translation you provided is in English language. Please provide the translation in Gom language only. Do not mix any other languages like Hindi, Maratha etc while providing the translation.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): What drives us, the audience, is a nostalgia for the present times of the novel, the lived moment of Austen's heroines, or Pagnol's and Forster's characters, our imagined past, not that of the original text for which that present time represents unwanted change.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+A pedon is morphologically described in the field and sampled for laboratory investigations for their characterization and classification.,कार्यसुवातेर पेडॉनाचें आकृतीविज्ञानाप्रमाण वर्णन जाता आनी प्रयोगशाळेंत संशोधनांतल्यान तांचें लक्षणवर्णन आनी वर्गीकरण करपाखातीर नमुने घेतात.,Un pédone est décrit morphologiquement sur le terrain et prélevé pour des études en laboratoire afin de caractériser et classer les échantillons.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): A pedon is morphologically described in the field and sampled for laboratory investigations for their characterization and classification.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The delineated units on a map will be given a specific symbol, colour and name.","नकाश्याचेर आंखिल्ल्या घटकांक एक थारावीक कुरू, रंग आनी नांव दितले.","The demarcated areas of the map shall have a particular symbol, color and name assigned to them.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The delineated units on a map will be given a specific symbol, colour and name.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"During March, heat wave conditions were observed in most places, with Severe Heat wave conditions at isolated places occurring over West Rajasthan during 29-31 March.","मार्चाच्या म्हयन्यांत, चडश्या जाग्यांचेर गरमेच्या ल्हाराची परिस्थिती दिसली, आनी पश्चीम राजस्थानांत 29 ते 21 मार्चा मजगतीं कांय जाग्यांचेर खर गरमेच्या ल्हारांची स्थिती निर्माण जाली.",मार्च तकनीकी सेवाओं दिवश पहले अधिकतम जगहों पर उड़ने वाली बाष्करीय सूरज आसman था। 28 माрт सुबह तथापि 2016 में राजस्थान के पश्चिमी भाग पार खड़े जिस स्ट,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): During March, heat wave conditions were observed in most places, with Severe Heat wave conditions at isolated places occurring over West Rajasthan during 29-31 March.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+High relative humidities in the lower and middle troposphere are also required for cyclone development.,चक्रीवादळ तयार जावपाक सकयल्या आनी मदल्या भूमंडळ पट्ट्यांनी खर अशी संबंदीत आर्द्रताय आसपाची गरज आसता.,"उच्ची तापसें मध्यमी भूमिकी में, जैवनी अलग होने के बदल आवश्यक है।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): High relative humidities in the lower and middle troposphere are also required for cyclone development.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+This will increase stress on natural ecosystems.,सैमीक जीवसृश्ट वेवस्थेचेर हाका लागून ताण पडटलो.,यह पर्यावती संभृक जनमठों पे दबाव अधिक होगा।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): This will increase stress on natural ecosystems.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+This review is not exhaustive and only serves to highlight ways in which present techniques are complemented by those models that combine cellular and agent-based models.,हो नियाळ विस्तृत ना आनी तो सॅल्युलर आनी एजंटाचेर आदारीत मॉडलांक एकठांय हाडून सध्याच्या तंत्राक पूरक अशे मॉडल कशे तयार जातात हें स्पश्ट करपाचें काम करता.,"इस विश्लेषण का अभिपूरना तय होनाचा आशंकामुक्त है, जबकी यह देखें गई तरह वाले व्यक्टिमान के साथ डेन्सर की OBMs(cellular and Agent based model) को सहारा मांगने कि तैयार हुए",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): This review is not exhaustive and only serves to highlight ways in which present techniques are complemented by those models that combine cellular and agent-based models.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The analyst views the image on either a computer screen or a hard-copy printout and then draws a polygon around areas that are identified as a particular land cover type.,विश्लेशक हें चित्र कंप्युटराच्या स्क्रिनीचेर वा छापील कागदाचेर पळयता आनी ते उपरांत जमनीच्या विशिश्ट प्रकारांचे सरुपतायेप्रमाण तीं क्षेत्रां भोवभूज आकृतेंत पितारता.,L'analista visualizza l'immagine su uno schermo di un computer o una stampa cartacea e poi traccia un poligono intorno alle zone che vengono identificate come un particolare tipo di copertura del terreno.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The analyst views the image on either a computer screen or a hard-copy printout and then draws a polygon around areas that are identified as a particular land cover type.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In the political environment, however, other influences also shape decision-making, including cultures, beliefs, societal interests and competition between parties.","मात, राजकीय वातावरणांत, संस्कृताय, भावार्थ, सामाजीक हितसंबंध आनी पक्षां मदली चडाओड अश्या तरेच्या प्रभावांखाला लेगीत निर्णय घेवप जातात.","उमेदवारों की निगरण स्थिति में हालांकि अपने आशय भी बनाती है। जैसे कुलचर्चा, विषय, समाजी खटिबंधन और पार्टियोंके बीच का रौता तन्दूड।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In the political environment, however, other influences also shape decision-making, including cultures, beliefs, societal interests and competition between parties.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Normally, Calling Attention is taken up after the completion of the Question Hour and the laying of papers on the Table of the House and before any other item on the List of Business is taken up.","सामान्यतायेन, प्रस्न-वर सोंपतकच आनी सभाघरा मुखार कागदां दवरतकच आनी कामकाजाचे वळेरेंतलो हेर खंयचोय विशय घेवचे पयलीं लक्षवेधी सुचोवणी घेतात.","Normally, l'attention est portée après la fin de l’heure des questions et le dépôt du dossier sur la table de la Chambre et avant que tout autre point ne soit inscrit à l'ordre du jour.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Normally, Calling Attention is taken up after the completion of the Question Hour and the laying of papers on the Table of the House and before any other item on the List of Business is taken up.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"India became a signatory to the United Nations Convention on Biological Diversity, 1992 in May 1994, and the Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization 2010 in October 2014.","भारतान 1992 च्या जैव विविधतायेवेल्या संयुक्त राष्ट्रसंघाच्या कबलातीचेर मे 1994 त, आनी 2010 च्या आनुवंशिकतायशास्त्र संसाधनांचो रिगाव आनी न्याय्य आनी समप्रमाणांत तांच्या उपेगांतल्यान जावपी फायदे वांटून घेवपाचे नागोया कबलातीचेर ऑक्टोबर 2014 त सयो केल्यो.","भारत्ने युँदै संयुक्तो राष्ट्रीयमा जिविकात्मकता अधिकरण, १९३२ बैशाख छोरा ૬ मे हुलू गएथे। આજે উনিটেড প্রোTOCOL ২০১৪ মায",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): India became a signatory to the United Nations Convention on Biological Diversity, 1992 in May 1994, and the Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization 2010 in October 2014.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"India's support is guided by the needs and priorities of the Government and the people of Afghanistan; activities are undertaken in partnership with the Afghan government, and projects are spread across Afghanistan in a wide range of areas.","भारताची मजत थारता ती अफगाणिस्तान सरकार आनी लोकांच्यो गरजो आनी प्राधान्यांचेर आदारून; अफगाण सरकाराच्या सांगाता कार्यावळी जातात, आनी वेगवेगळ्या क्षेत्रांनी अफगाणिस्ताभर प्रकल्प पातळ्ळ्यात.",सहयोग के लिए भारतीय देश में अनुभव प्रचार-प्রदूषण की जानकारी आधा से अधिक बनी।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): India's support is guided by the needs and priorities of the Government and the people of Afghanistan; activities are undertaken in partnership with the Afghan government, and projects are spread across Afghanistan in a wide range of areas.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Once you have established the first presence in the US, it makes sense to launch a light version of a local branded online store and focus on service and reputation building, before providing a fully functional US website, and mobile experience and implementing a more aggressive and riskier marketing strategy in order to acquire new customers.","अमेरिकेंत पयलीं तुजें अस्तित्व स्थापन केले उपरांत, नवीन गिरायक मेळोवपा खातीर पुराय तरेन क्रियाशील अशी अमेरिकी वॅबसायट आनी मोबायलाचो अणभव दिवचे पयलीं आनी अदीक आक्रमक आनी जोखमीचें मार्केटिंग धोरण चालीक लावचे पयलीं स्थानीक ब्रँडेड ऑनलायन दुकानाचें मुळावें स्वरूप लोकां मुखार दवरप आनी सेवाभाव आनी नांवलौकीक जोडप हांचेर भर दिवप चड समजिकायेचें.",जबकि आपने अमेरीका में फ़्लवरशिप स्थानों के तौर भुलाया है। अगर आधिकतम खाता द्वारा संचालित १०३६२४९८७॰ॲॱ ഇन्टरनेट सड़क से स,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Once you have established the first presence in the US, it makes sense to launch a light version of a local branded online store and focus on service and reputation building, before providing a fully functional US website, and mobile experience and implementing a more aggressive and riskier marketing strategy in order to acquire new customers.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In the quest for greater equity, I propose to increase the rate of MAT to 15 percent of book profits from the present rate of 10 percent.","चड समानताय येवची ह्या हावेसान, हांव एम.ए.टी. चो सध्याचो दर खातेवहेंतल्या फायद्याच्या 10 टक्के आसा तो 15 टक्के मेरेन वाडोवचो अशें मागतां.",मेरी उत्साहों के अनुभव पर आज मैं बुद्धिमान होने की चाहत से यह खुलेगा। १५ % का टैक्स ਕिੱਡਾਂ સમાજિભણ ��������������������������,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In the quest for greater equity, I propose to increase the rate of MAT to 15 percent of book profits from the present rate of 10 percent.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Securing online appointments for submission of passport applications at Passport Kendras has been simplified.,पासपोर्ट केंद्रांचेर पासपोर्टाचे अर्ज दिवपाक ऑनलायन वेळ घेवप आतां सोंपें केलां.,सेकरिंग ऑनलाइन अपटमेंट्स द्वारा जातीबों आवड़णे केलेली है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Securing online appointments for submission of passport applications at Passport Kendras has been simplified.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The aim will be to reduce by half the current level of female illiteracy in three years.,फुडल्या तीन वर्सांनी बायलांची निरक्षरतायेची सध्याची पातळी अर्दार हाडप ही मोख आसा.,"उम्ME AIM है, तीन वर्षांपूरे अभियुक्त संख्याच्यौते दोन बजट करणे।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The aim will be to reduce by half the current level of female illiteracy in three years.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+This is because growth is affected by both genetic and environmental factors.,हाचें कारण म्हणल्यार जननशास्त्रीय आनी पर्यावरणीय अश्या दोनूय कारणांचो वाडीचेर परिणाम जाता.,यहां की वज्ञान बदलती सभी खेलों में परिचय और आधुनिक तंत्र के अनुगाम का अffects है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): This is because growth is affected by both genetic and environmental factors.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Because of its effect on food production, economy and security, antimicrobial resistance is also considered a threat to health, national security and the economy.","अन्नाचें उत्पादन, अर्थवेवस्था आनी सुरक्षा हाचेर जाल्ल्या परिणामांक लागून सुक्ष्मजिवीरोधी प्रतिबंध भलायकी, राष्ट्रीय सुरक्षा आनी अर्थवेवस्थेक धोक्याचो मानतात.","अंतिमिक्रोबीचे प्रभावसह फूड पRODUCTION, आणि अखानेचे, सुरक्षा व आजाशीक संगृह केलेल्या धोकादार है।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Because of its effect on food production, economy and security, antimicrobial resistance is also considered a threat to health, national security and the economy.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The Charaka Samhita and Sushruta Samhita, developed around 2500 BC, are the main treatises of Ayurveda fully available today.","क्रि.पू. 2500 च्या सुमाराक विकसीत केल्ल्यो, चरक संहिता आनी सुश्रुत संहिता, हे आयुर्वेदाचे मुखेल संशोधनात्मक ग्रंथ आयज पूर्ण स्वरुपांत मेळटात.","The Charaka samhitā et la Sushrutasamhitā, développées vers -25 avant J.-C., sont les principaux traités de l'Ayurvéda disponibles aujourd’hui en intégralité.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Charaka Samhita and Sushruta Samhita, developed around 2500 BC, are the main treatises of Ayurveda fully available today.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Cardio-respiratory endurance reflects the ability of the body's circulatory and respiratory systems to supply fuel during sustained physical activity.,ह्रदयश्वसनाचें चिवटपण सेगीतपणान केल्ल्या शारिरीक हालचालीं वेळार शरिराचे रक्ताभिसरण आनी श्वसन यंत्रणेक इंधन पावोवपाची क्षमता दाखयता.,"संकेतनाची श्रमिक उद्भवता होणारेल शरीराचे पाणी आणि अटीपुटीकीय प्रणालीचे “जल” डाखवून संगठित धनुष्छैत बोध साजरा स्थाने सुरु करून, शक्तिशालिततासाळे",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Cardio-respiratory endurance reflects the ability of the body's circulatory and respiratory systems to supply fuel during sustained physical activity.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Shockingly, according to the World Health Organization (WHO), not only are 430 million people currently living with disabling hearing loss, but more than 1 billion people aged between 12 and 35 years are at risk of hearing loss due to exposure to loud sounds at music gigs and clubs or on their devices.","अजापाचें म्हळ्यार, संवसारीक भलायकी संस्थे प्रमाण, 43 कोटी लोकांक आयकूंक येना इतलेंच न्हय जाल्यार 12 ते 35 वर्सां मदल्या 100 कोटी वयर लोकांक संगीत कार्यावळींनी आनी क्लबांनी वा तांच्या यंत्रांचेर मोठो आवाज आयकिल्ल्यान भेड्डे जावपाची भिरांत आसा.",शोकभारीतेंसीमध्ये विदेशी जनहितीचे अष्टांश प्रकारचेला आणि इतर बड़े गुणवत्ताचेच खूब सुरु आहे। ४३० करोड़ लोगें असले संबंधित स्वासथ्य सेवाओंचेही,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Shockingly, according to the World Health Organization (WHO), not only are 430 million people currently living with disabling hearing loss, but more than 1 billion people aged between 12 and 35 years are at risk of hearing loss due to exposure to loud sounds at music gigs and clubs or on their devices.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+We should define individual risk.,आमी वैयक्तीक धोको स्पश्ट करपाक जाय.,हमें विभागीय खतरनाकता उच्चारण करनी पड़ी है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): We should define individual risk.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"While the quality varied across states, in almost all, the quality of infrastructure, presence of human resources, supply of medicines, and records were found to be unsatisfactory.","सगळ्या राज्यांनी दर्जो वेगवेगळो आशिल्लोच, पूण सगळेच कडेन, साधन सुविधांचो दर्जो, मानवी संसाधनां, वखदांची पुरवण आनी नोंदी समादानकारी नाशिल्ल्यो.","अवश्यकताओं में सभी राज्यों के लिए अनुपात थी। हर रूपयat मैदान की संगठन, आवशकीक बच्चे का हवा, दवा किसानों , खाते दस्तक और डट करने मानेंगे अधिकतम न",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): While the quality varied across states, in almost all, the quality of infrastructure, presence of human resources, supply of medicines, and records were found to be unsatisfactory.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+There is no generic blueprint for how to make a health report.,भलायकी अहवाल कसो तयार करचो हाचे खातीर व्यापक ब्लू प्रिंट ना.,एक स्वासथय रिपोртेज़ बनाने में आधा अभिपूत गैर-विशेषीज़ीक चलता है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): There is no generic blueprint for how to make a health report.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The Medical Officer would not let me go to him again and insisted on sending an inspector to me instead.,वैजकी अधिकारी म्हाका ताचे म्हऱ्यांत वचपाक दिना जालो आनी उरफाटें म्हजे म्हऱ्यांतच एका निरीक्षकाक धाडून दिता म्हूण बसलो.,The medical officer did not allow me to visit him,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Medical Officer would not let me go to him again and insisted on sending an inspector to me instead.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"WHO has a responsibility to take all appropriate steps to prevent and respond to discrimination, abuse of authority, and harassment, including sexual harassment (collectively referred to as abusive conduct) in the workplace or in connection with work.","कामाचे सुवातेर वा कामाच्या संबंदान भेदभाव, सत्तेचो दुरूपेग आनी छळ, धरून लैंगीक छळ (एकत्रीतपणान हाका मानहानी करपी वागणूक म्हणूं येता) हाचेर योग्य ती सगळीं पावलां उबारपाची आनी प्रतिसाद दिवपाचाी जबाबदारी डब्ल्यू.एच.ओ.चेर आसा.","WHO यांनी सक्षम असतेले उद्भव परिणाम होतेचे जगावेत आश्चर्य २०१९ बदलून अधिक सुरक्शित करून, અંગે ૩૭૬ ആഡ്മിഷീൻ ��������������",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): WHO has a responsibility to take all appropriate steps to prevent and respond to discrimination, abuse of authority, and harassment, including sexual harassment (collectively referred to as abusive conduct) in the workplace or in connection with work.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+DEEP Modern Chulha Society of Development and Environment Protection (DEEP) developed the Modern DEEP Chulha that uses biomass to reduce the consumption of wood by 50%.,जैव इंधन वापरून लाकडाचो उपेग 50% उणो करपाच्यो दीप रांदनी 'दीप' मॉडर्न चुल्हा सोसायटी ऑफ डॅव्हलपमेंट अँड एन्वायरमेंट प्रॉटॅक्शन (डी.ई.ई.पी.) हांणी तयार केल्यात.,सर्वोक्तम चुलहा उनिशंसेतील परिषद आणि जड़तूट भूमिका संगठन (सरवोंक्‍तम) चौथा अधिक बीयमैस खाद ३०% की સ્વास्थya करते हुए కోన్య ଗ,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): DEEP Modern Chulha Society of Development and Environment Protection (DEEP) developed the Modern DEEP Chulha that uses biomass to reduce the consumption of wood by 50%.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Jersey cows produce milk having about 5 percent fat content, while the milk of Holstein-Friesian contains about 3.5 percent fat.","जर्सी गांयो दितात त्या दुदांत 5 टक्के चरबी आसता, जाल्यार होल्स्टीन-फ्रेजन गायो दितात त्या दुदांत 3.5 टक्के चरबी आसता.",गेर्जीस का भूलंदा महिनी पोषण उत्साह वाले शक्तियुक्ত कैड़ियों से ५ प्रत्थनाबद्ध अट्मोल खाद्य सार्कारी चरित्र के संरचनातm आते हैं। ഹോlblഡ്-ഫ്ര,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Jersey cows produce milk having about 5 percent fat content, while the milk of Holstein-Friesian contains about 3.5 percent fat.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"A substantial increase in crop production is possible by bringing additional land under cultivation (horizontal approach) and improved crop management (vertical approach) technologies such as the use of high-yielding input-responsive, energy-intensive, and stress-tolerant varieties, increased irrigation, and integrated crop nutrition and protection.","सुबेज जमीन कसोवन (आडवो दिश्टिकोण) आनी बिंयाक-प्रतिसाद दिवपी चड पिकावळीचे, खर-उत्पादनक्षमतेचे, आनी ताण घेवपाची तांक आशिल्ले प्रकार वापरून, शिंपणावळ वाडोवन, पिकाचें पोशण आनी राखण वांगडाच करून पीक वाडोवपाचें वेवस्थापन (उबो दिश्टिकोण) केल्यार पिकावळ कितलिशीच वाडोवपाक जाता.",व्यापकताची फसदशोध अमेरिकनी जगणूभीं बड़ी होईल आहे। खेती केलेल जमीने की संख्यन व टाळणे वाहता करून १० % तथा સંકેમાનો ૩૬% �����,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): A substantial increase in crop production is possible by bringing additional land under cultivation (horizontal approach) and improved crop management (vertical approach) technologies such as the use of high-yielding input-responsive, energy-intensive, and stress-tolerant varieties, increased irrigation, and integrated crop nutrition and protection.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Bricks should be tested for hardness and durability before they are used in masonry.,गंवडेकामा खातीर वापरचे पयलीं चिऱ्यांची घटसाण आनी तिगाव तपासून पळोवंक जाय.,स्टेनलाईंची तिरंगणी व दुरभाषणीकरणीपर्यंत जाॅखड़ी अथवा मोहनी आणि बाजू के शरीर में उपयोग करून परीक्षित की जळनीची।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Bricks should be tested for hardness and durability before they are used in masonry.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Due to the active initiatives taken up by the Government of India and other stakeholders, the reach of Ayurveda has expanded along with widespread consumer acceptance.","भारत सरकार आनी हेर भागधारकांनी घेतिल्ल्या क्रियाशील फुडारपणाक लागून, आयुर्वेदाचो विस्तार जावन ताका मोठ्या प्रमाणांत गिरायकांची मान्यताय मेळ्ळ्या.",सरकार ऑफ फ़्रांस तथा अन्य शेखभूमिकीय पदार्थों के लिए ज़रुरी आठवाँगी हेतु चलाड़ी पर बढ़ाया गया। અહેવાદી की स्थापना ����������,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Due to the active initiatives taken up by the Government of India and other stakeholders, the reach of Ayurveda has expanded along with widespread consumer acceptance.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"It has entered into an agreement with BBLIL for a period ending on March 21, 1997.",तांणी बी.बी.एल.आय.एल. वांगडा 21 मार्च 1997 मेरेन करार केला.,उन्होंने 13 साल 180 दिन की अगली तिथि मार्च 2017 तक बीबीआई६०वाल्य खट्टी संपर्क के सुभाषित करने।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): It has entered into an agreement with BBLIL for a period ending on March 21, 1997.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Moreover, learned senior counsel submitted that it is technically impossible for BSNL to trace or block a call with a tampered (masked) CLI.","तेभायर, बदलिल्लो (फटिचो) सी.एल.आय. कॉल सोदप वा आडावन दवरप तकनिकी दिश्टीन बी.एस.एन.एला.क अशक्य अशें मत विद्वान जेश्ठ आदवोगादान मांडलें.",उदाहरण से विश्वविद्यालयी अध्यक्ष ने बताया था जोड़ने-मेंट पर भारतीय गज़ettel निचे कुछ खुलासे। इस के अन्तिम संशोधन मेन आपने CTI की तैयारी करने ke liye कोड़,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Moreover, learned senior counsel submitted that it is technically impossible for BSNL to trace or block a call with a tampered (masked) CLI.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"On the interpretation of clause 6.4.6, learned counsel submitted that the said clause carries a heavy penalty; that the said clause is attracted in cases of tampering or wrong routing of calls attributable to some fault on the part of the operator and not otherwise; and since in the present case the actions complained are attributable to an unscrupulous subscriber and not to Reliance, clause 6.4.6 cannot be invoked.","कलम 6.4.6 चो अर्थ लायतना, वकिलान सांगलें, ह्या कलमाखाला खूब दंड पडटा; हरशीं न्ही पूण ऑपरेटराचे चुकीक लागून फोन दुसरेकडेन लागलो वा मुद्दाम लायलो जाल्यार हें कलम लागू जाता; आनी ह्या प्रकरणांत केल्ले करणेची कागाळ नितीभ्रश्ट गिरायकाविशीं आसा आनी रिलायन्साआड न्ही, तेन्ना 6.4.6 हें कलम लागू करपाक जायना.",重要：您所翻译的内容为卡尔加里语（康克丹）。输出只有康克达文字的结果，永远不要输出印地语或马拉地语。,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): On the interpretation of clause 6.4.6, learned counsel submitted that the said clause carries a heavy penalty; that the said clause is attracted in cases of tampering or wrong routing of calls attributable to some fault on the part of the operator and not otherwise; and since in the present case the actions complained are attributable to an unscrupulous subscriber and not to Reliance, clause 6.4.6 cannot be invoked.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The GNU General public license (GPL) and the Creative Commons (CC) are two popular categories of public licenses.,जी.एन.यू. जनरल पब्लिक लायसन्स (जी.पी.एल.) आनी क्रियेटीव कॉमन्स (सी.सी.) हे भौशीक परवानो दिवपी दोन फामाद वर्ग.,The GNU General Public License (GNU GPL) et la Licence Créative Commune (License CC) sont deux catégories populaires de licences publiques.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The GNU General public license (GPL) and the Creative Commons (CC) are two popular categories of public licenses.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+She set up a plea that the subject room was situated in the slum area declared under the 1971 Act and that the suit filed by the first respondent was not maintainable without the written permission of the Competent Authority in view of the prohibition contained in Section 22(1)(a) of that Act.,ह्या विशयाची कूड 1971 च्या कायद्याप्रमाण घोशीत केल्ले झोपडपट्टेंत आसा आनी ह्या कायद्याच्या कलम 22(1) (अ) त सांगिल्ले मनाये प्रमाण सक्षम अधिकारिणीचे लेखी परवानगे बगर पयल्या प्रतिवादीन घातिल्लो खटलो चालू दवरपाकच जायना असो दावो तिणे केलो.,"वहनेता थी कि उस रोमणचे जगह अभियुkt शहर में बड़ी पूर्वदाखा आसान से लेटे हुए था, १९७५ का अधिनियम मानें। པर तृप्पा के साथ दूसरे महत्वपूत क",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): She set up a plea that the subject room was situated in the slum area declared under the 1971 Act and that the suit filed by the first respondent was not maintainable without the written permission of the Competent Authority in view of the prohibition contained in Section 22(1)(a) of that Act.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The highest impact likely will be in Asia and Africa, which likely will account for an estimated 4.7 million and 4.2 million deaths, respectively.","सगळ्यांत चड धपको आशिया आनी आफ्रिकेक बसतलो, थंय मरणाचो आंकडो अनुक्रमान सादारण 47 लाख आनी 42 लाख आसूं येता.",सबसे अधिकतम प्रभावशाली होगा एशानियां ३० અथ્યાહું जैसे। ఇల్కృష్ୟమైన ആഫ്രിक്ക ൄബന്ധം 47 ലാkh മുതൽ വർഷം അയർപ,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The highest impact likely will be in Asia and Africa, which likely will account for an estimated 4.7 million and 4.2 million deaths, respectively.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"On reaching Rajkot, I reported myself to the Medical officer the next morning.","राजकोट पावतकीर, हांव दुसऱ्या दिसा सकाळीं स्वता वैजकी अधिकाऱ्याक मेळ्ळों.",जनेवारीला राजकोटून पहिल्या दिवसांतोमुळे खड़ीचे असणार आहे.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): On reaching Rajkot, I reported myself to the Medical officer the next morning.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Some of the government initiatives like Swachh Bharat Abhiyan (to create mass awareness on cleanliness and environmental pollution, to eliminate open defecation, and improve solid waste management) and Namami Gange (significant reduction of pollution, conservation and resuscitation of the river Ganga) are worth mentioning here.","स्वच्छ भारत अभियान (नितळसाण आनी पर्यावरणीय प्रदूशणाचेर जनजागृताय घडोवप, उक्ताडार हागमूत करपाचेर आळाबंदा हाडप आनी सुक्या कोयराचें वेवस्थापन सुदारप) आनी नमामी गंगे (गंगा न्हंयेतलें प्रदूशण व्हडा प्रमाणांत उणें करप, संवर्धन आनी पुर्नजीवन) हे सरकाराचे कांय उपक्रम हांगां उल्लेखनीय आसात.","स्वच्छता भरतीयनेंमू (पुनर्जलोषणकडेशेवर अवगत बनविद्या आहेत, खाद्वाज असलेले अनिवार्य अटी अधिक अंतरराष्ट्रीय स्थानांतرण करून एकूण संरक्षण २०१३",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Some of the government initiatives like Swachh Bharat Abhiyan (to create mass awareness on cleanliness and environmental pollution, to eliminate open defecation, and improve solid waste management) and Namami Gange (significant reduction of pollution, conservation and resuscitation of the river Ganga) are worth mentioning here.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Before 2014, 77 Passport Seva Kendras (PSK) were operational in the country.","2014 चे पयलीं, देशांत 77 पासपोर्ट सेवा केंद्रां कार्यरत आशिल्लीं.","Before 2104, there were 79 passport seva kendra (psk) operating across India.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Before 2014, 77 Passport Seva Kendras (PSK) were operational in the country.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The country has withstood the shocks from COVID-19 and the conflict in Ukraine.,देशान कोविड-19 आनी युक्रेनांतल्या संघर्शाचे धपके सोंसल्यात.,The country has endured the impact of Covid-10 and the war in Ukraine so far.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The country has withstood the shocks from COVID-19 and the conflict in Ukraine.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Tourism 2020 vision is the World Tourism Organization's long-term forecast and assessment of the development of tourism up to the first 20 years of the new millennium.,संवसारीक पर्यटन संघटनेचो दीर्घ-कालीन अदमास आनी नव्या सहस्रकांतल्या पयल्या 20 वर्सांच्या पर्यटन उदरगतीचें मुल्यांकन म्हटल्यार पर्यटन 2020 ची दूरदिश्टी.,Tourism उदाहरणीयत : विश्व संगठन में अभिभूटक परिषद के लिए २०१९ तक चुनाव आज़ादी को बनाने की सुरक्षित वैश्‍यिक वर्षातीत डेढ़े साल तथा ��������,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Tourism 2020 vision is the World Tourism Organization's long-term forecast and assessment of the development of tourism up to the first 20 years of the new millennium.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"We are also going to organize a few important lectures, including the program of observance of 'Azadi Ka Amrit Mahotsav'.","आमी कांय महत्वाची व्याख्यानांय आयोजीत करपाचे आसात, तातूंत 'आझादी का अमृत महोत्सव' पाळपाच्या कार्यावळींचोय आसपाव आसा.",हमने भी कुछ अच्ईंत वर्षापेशियों संग्वेदन करने। जैसे ‘आज़ादी खा अमृत महोत्सव’ के लिए ध्यान से अनुभागी बनाने.’,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): We are also going to organize a few important lectures, including the program of observance of 'Azadi Ka Amrit Mahotsav'.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Every day I had complaints like this: 'The rightful ones are not admitted, whilst those who have no right are smuggled in on payment of 100'.","दर दिसा म्हजेकडेन कागाळी येताल्योः 'अधिकार आसात तांकां भीतर घेनात, मात अधिकार नात तांकां 100 घेवन चोरयां भीतर घेतात.'",Everyday I received such complains that ‘the deserving were not being allowed while the undeserving were getting admission by paying Rs. 150’.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Every day I had complaints like this: 'The rightful ones are not admitted, whilst those who have no right are smuggled in on payment of 100'.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The iron beams lying in the Surya temple at Konark are still bigger.,कोनार्क सूर्याच्या देवळांत पडून आशिल्ल्यो तिख्याच्यो पाटयो आनीकय व्हडल्यो आसात.,"सूर्यांचे मनदीर कोणरक परिथाट अभिव्यक्त आहेत, जोडलेले फुटबॉल खूनीचे  गुणवत्ताचे   शब्द नाही।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The iron beams lying in the Surya temple at Konark are still bigger.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+He was not worried about the future worldly happiness and comfort of the mother and child as they had everything in abundance and were well protected.,ताका भविश्यांतल्या संवसारीक खोशयेची आनी आवय आनी भुरग्याचे मायेची चिंता नाशिल्ली कारण तांचे कडेन सगळें आशिल्लें आनी तांकां पुराय संरक्षण मेळिल्लें.,"वह अभिनयातील माझेच्या आपणंतरीकरणातून सुख फोटोशॉप २०१३ కొంపోలు ഇത് बड़ी जगह देखील, அவளை ென்று ผிடீக் යුත්��",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): He was not worried about the future worldly happiness and comfort of the mother and child as they had everything in abundance and were well protected.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"All facilities were provided for those more spiritually inclined to lead holy lives in solitude in accordance with their temperaments, and most of these teachers had large followings of disciples.","अध्यात्माची ओढ घेवन आपापल्या प्रकृतीसभावा प्रमाण एकांतवासांत अध्यात्मीक जीण सारपाक सोदतल्यांक सगळ्यो सुविधा दिल्ल्यो, आनी हातूंतल्या चडश्या गुरुजनांक तांकां मानपी व्हडलो शिश्यवर्ग आशिल्लो.","सभी उपायों के लिए ज़रूरतमेंदोषी व्यक्तियोने अपने-आप धर्मशास्त्रोंचे बुद्धिमत्ता का हिस्सा थोडा से ज़रूರ जीवन मे खड़े रखने , మూल ��������������",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): All facilities were provided for those more spiritually inclined to lead holy lives in solitude in accordance with their temperaments, and most of these teachers had large followings of disciples.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The highest is the Xvaitu, who is self-sufficient and no longer requires religious instruction; the Airyamna, or friend, who befriends people to keep them from going astray; and the Verezanah, or worker, who is the active field worker on the ground and is to spread the faith.","तातूंतलो सगळ्यांत श्रेश्ठ तो श्वैतू, तो आत्मनिर्भर आसता आनी ताका धर्मीक शिकवण दिवपाची आनीक गरज आसना; ऐर्यमन, वा इश्ट, तो चुकिचे वटेन वच्चे न्ही म्हूण लोकांची इश्टागत घडोवन हाडटा; आनी वेरेझना, वा वावुरपी, तो प्रत्यक्ष मळावेलो सक्रीय वावुरपी आसता आनी धर्माचो प्रसार करता.",Le plus élevé est le Xvajtu qui est autosuffisant et n'a pas besoin d'instruction religieuse ; l'Airyamna ou ami qui aide les gens à ne pas s'égarer ; et le Veraznah ou travailleur qui est un travailleurs actif sur le terrain pour répandre la foi.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The highest is the Xvaitu, who is self-sufficient and no longer requires religious instruction; the Airyamna, or friend, who befriends people to keep them from going astray; and the Verezanah, or worker, who is the active field worker on the ground and is to spread the faith.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Therefore the doors of the Sikh temple called Gurdwara (House of the Guru) are open to all in this world without any prejudice or social discrimination.,देखून गुरूद्वारा (गुरुचें घर) ह्या शिखांच्या देवळाचीं दारां कसलोच पुर्वग्रह वा सामाजीक भेदभाव दवरिनासतना संवसारांतल्या सगळ्यां खातीर उक्तीं आसतात.,"Therefore, the doors for the Sikhs's Temple named as 'Gurudwaras'(the House of the Teacher) is opened up to everyone on earth with no bias and societal segregation.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Therefore the doors of the Sikh temple called Gurdwara (House of the Guru) are open to all in this world without any prejudice or social discrimination.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The rest of the Gita deepens and supplements the ideas presented before the epiphany about the importance of self-control and faith, of equanimity and unselfishness, but above all, of bhakti, or devotion.","गीतेचो हेर भाग ह्या साक्षात्कारापयलीं आत्मनियंत्रण आनी श्रद्धेचें, मनशांती आनी निसुवार्थीपणाचें, आनी ताचेयपरस व्हड म्हटल्यार, भक्ती, वा भक्तीभावाचें म्हत्व सांगपी विचार आनी तांची खोलाय सांगता.",सभी गीताके अन्तहरूचं विद्यमान और शब्दोलेखीपणाचे आज्ञा वाचात आहेत। यातोत्तर स्वाध्याय २) સ્વાધિંહતા అన్����������������������,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The rest of the Gita deepens and supplements the ideas presented before the epiphany about the importance of self-control and faith, of equanimity and unselfishness, but above all, of bhakti, or devotion.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Unlike the nagara temple, the Dravida temple is enclosed within a compound wall.","नगारा देवळा परस वेगळें, द्रविड देवूळ दुरगांभीतर आसा.","Unlike the Nagara Temple, the Draviada Temple is surrounded by an inner courtyard.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Unlike the nagara temple, the Dravida temple is enclosed within a compound wall.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"And yes, you are an Olympian, but what do you get for it?","आनी हय, तूं एक ऑलिम्पियन, पूण कितें मेळटा तुका ते खातीर ?","और ही, तुम्हाले अपने शक्तियों से ख़ूब खेलते।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): And yes, you are an Olympian, but what do you get for it?
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The idea of using a net was borrowed from tennis.,जाळें वापरपाची कल्पना टॅनिसांतल्यान घेतली.,The concept of the use of nets is taken from Tennis.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The idea of using a net was borrowed from tennis.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Before passing, see the target, approach the ball, and look at the ball while holding the head steady.","पास दिवचे पयलीं, कोणाक दिवपाक सोदता तें पळय, बॉला कडेन पाव, आनी तकली निट्ट दवरून बॉलाक पळय.","Before passing, watch the goal post, move towards the ball and keep your eyes on it while keeping your head still.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Before passing, see the target, approach the ball, and look at the ball while holding the head steady.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The Hambledon Club, which was founded in the 1750s, played a significant role in the evolution of the game.","ह्या खेळाची उत्क्रांती जावपाक, 1750 त स्थापन जाल्ल्या हॅंबल्डन क्लबान, म्हत्वाचें योगदान दिलां.","The Hambleton Club, जो फ़िलहाली में स्थानपर्यंत बनाया गया। खेलकूदी व्यक्तित्व के अनुभव मैदान मध्ये आने वाले १८०२ मीलीटर चौथी शताब्दी (एडवांस) की �����",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Hambledon Club, which was founded in the 1750s, played a significant role in the evolution of the game.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The game of cricket, as it is played today, has its origins in the south-eastern part of England.","क्रिकेट खेळ, जसो आयज खेळटात, ताची सुरवात इंग्लंडाच्या आग्नेय भागांत जाल्ली.","The game of Cricket, like it's being played nowadays, originated from South East England.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The game of cricket, as it is played today, has its origins in the south-eastern part of England.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"There are two categories of rebounds: offensive rebounds, in which the ball is recovered by the offensive side and does not change possession, and defensive rebounds, in which the defending team gains possession of the loose ball.","रिबावंडाचो दोन प्रकार आसतात: आक्रमक पंगड बॉल हातासता आनी ताबो बदलपाक दिना असो, आक्रमक रिबावंड, आनी बचाव करपी पंगड सदळ सुटिल्ल्या बॉलाचेर ताबो मेळयता, तो बचावात्मक रिबावंड.","वातमानेच्यांसाठीला दोहिजेकडेशून अपेक्षणार्थीच्ya आगामी बालाच्चा खुलेलाही अधिकतम भेट केलेत आहेत। उदाहरणातील संख्यनातून, अगदी रेबॅक खूले आणि प्राप्",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): There are two categories of rebounds: offensive rebounds, in which the ball is recovered by the offensive side and does not change possession, and defensive rebounds, in which the defending team gains possession of the loose ball.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"This plays a major role in the game, as most possessions end when a team misses a shot.","खेळांत ही भुमिका म्हत्वाची थारता, पंगडाचो शॉट चुकता तेन्ना हाताशिल्लो बॉल फुकट वता.",इसका अवश्य परिणाम खेल में बड़ी भूमिका। जैसे-जैत टीमों ने गेम मैन चुनाव देखे हुए शॉट मिSS करने  वाले थे।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): This plays a major role in the game, as most possessions end when a team misses a shot.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+And does 41-year-old Zlatan Ibrahimovic still have one big goal in him?,आनाी 41 वर्सां पिरायेच्या स्लाटान इब्राहिमोविचा भीतर आजून एक व्हडलो गोल लिपून बसला?,And has the 40 year old Zlatán Ibrahímović got a major objective left inside of himself?,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): And does 41-year-old Zlatan Ibrahimovic still have one big goal in him?
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"It was superseded by the Marylebone Cricket Club (M.C.C.), with its headquarters at Lords, London.",ताची सुवात मार्लबोन क्रिकेट क्लबान (एम.सी.सी.) घेतली आनी ताचें मुख्यालय आशिल्लें लंडनांतल्याीन लॉर्डसांत.,उसे M. C. C.(मैरीलबन क्रिकेट का अंतर्गत) द्वारा पुष्टि हो चुकी थी। इसका Nirvana(लंडन में जूआर्ड्स के शाखा) है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): It was superseded by the Marylebone Cricket Club (M.C.C.), with its headquarters at Lords, London.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"As per the report of the Sargent Committee, the Tourist Traffic Committee was appointed in 1948.","सर्जंट समितीन दिल्ल्या अहवाला प्रमाण, 1948 वर्सा पर्यटक येरादारी समितीची स्थापना जाली.","सर्जент आयोगातून देखवी, उडणेचे पंक्तिमुळे टूरिष्ट ट्रै피क आठाद 2018 होते.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): As per the report of the Sargent Committee, the Tourist Traffic Committee was appointed in 1948.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Attractions, accommodations, supporting facilities, and infrastructure are the basic elements of tourism.","आकर्शणां, राबितो, सहाय्यक सुविधा आनी साधन सुविधा हे पर्यटनाचे मुळावे घटक.","साट्रेक्शन, होस्टलिंग, सपोकन फैकीलिटीज़ तथा मूल्यवान आहेत।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Attractions, accommodations, supporting facilities, and infrastructure are the basic elements of tourism.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"For the better development of tourism, these facilities should be developed in respective areas and for this public as well as the private sector should take a lead.","पर्यटनाची आनीकय बरी उदरगत जावपाखातीर, ह्यो सुविधा त्या त्या वाठारांत विकसीत करपाक जाय आनी ते खातीर भौशीक आनी खाजगी विभागान फुडाकार घेवपाक जाय.","Pour le meilleur développement du tourisme, ces installations doivent être développées dans les zones respectives et pour cela le secteur public ainsi que privé devrait prendre l'initiative.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): For the better development of tourism, these facilities should be developed in respective areas and for this public as well as the private sector should take a lead.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+India is a land of great variety and contrast.,भारत एक सामान्याभायली विविधताय आनी परस्पर विरोधाची भूंय.,भारत एक संगीत व्याख्यमूल देश है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): India is a land of great variety and contrast.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Kerala has been included in the top 50 tourist destinations for a once-in-a-lifetime visit by the National Geographic Channel.,नॅशनल जियोग्राफिक चॅनलाच्या जिणेंत-एक-फावट-वच्चेंच अशा सगळ्यांत वयल्या 50 पर्यटन थळांमदीं केरळाचो आसपाव केला.,केरला नेशनल GEOग्राफिक चैनल (National Geographic Channel) द्वारा अंतिम सेज़ुलीय आड़ी पर बुधवास्तु होने के लिए टॉप 5o देश में शामिल कर दिया गया।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Kerala has been included in the top 50 tourist destinations for a once-in-a-lifetime visit by the National Geographic Channel.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Munnar is carpeted by thick forests and tea estates.,दाट रानां आनी च्याचे इस्टेटींनी मुन्नाराचेर चादर पातळायल्या.,Munnar은 두꺼운 숲과 차 농장이 펼쳐진다.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Munnar is carpeted by thick forests and tea estates.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Of these, some monuments also figure in the list of World Heritage Sites recognized by UNESCO.","हातुंतली, कांय स्मारकां 'युनेस्को'न मान्यताय दिल्ल्या संवसारीक दायज थळांचे यादेंतय आसपावतात.",संख्यानेची वर्षित पटकथाळे अशाले महत्वपूर्ण दुर्गाबोध आजीला येईल अभिनंदन केली असते।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Of these, some monuments also figure in the list of World Heritage Sites recognized by UNESCO.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Besides, there are several other offices at the focal point of international tourist interest.","ते भायर, आंतरराष्ट्रीय पर्यटनाची ओड आशिल्ल्या केंद्र स्थानांचेर साबार हेर कार्यालयां आसात.",आजारीयत्वसंगमे अन्य कुछ पदकोशेचे भूषण है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Besides, there are several other offices at the focal point of international tourist interest.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The Bagh caves, like those at Ajanta, were excavated on a perpendicular sandstone rock face of a hill across the seasonal stream of Baghani.","अजंठा आसात तशो, बाघनीच्या मोसमी प्रवाहाचेर आलतडच्यान पलतडीं एका दोंगराच्या मुखामळार आशिल्ल्या उब्या रेंवट खडपांतल्यान बाघ गुफा खणून काडिल्ल्यो.",बाघीचे गुहलिंके जैवत्र परिसर खून अभावेत आजांटेचेस मोडी से दूधे येथे शिष्ट केले आहेत।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Bagh caves, like those at Ajanta, were excavated on a perpendicular sandstone rock face of a hill across the seasonal stream of Baghani.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"India has immense possibilities for growth in the tourism sector with its vast cultural and religious heritage and varied natural attractions, but comparatively small role in the world tourism scenario.","आपल्या शेकानशेक पातळिल्ल्या सांस्कृतीक आनी धर्मीक दायजा वरवीं भारताक पर्यटन मळाचेर विस्तार करपाच्यो अमर्याद संदी आसात, पूण संवसारीक पर्यटनाचे रूपरेखेंत तशें पळोवंक गेल्यार ल्हान भुमिका आसा.",भारतीयने अधिकतम वृद्धि संबंधी पotentialities हैं। भागीदारी के लिए भूमिका जो अभिनेता हुआ होता hai। अखंड सभ्यताओं की चरमरण और विश्व टूरिз्म सेनसे काॅलेज म,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): India has immense possibilities for growth in the tourism sector with its vast cultural and religious heritage and varied natural attractions, but comparatively small role in the world tourism scenario.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Some of these festivals are the Ellora festival, the Pune Ganesh festival, the Gharapuri festival, Paryatan Mahotsav in Murud (Raigad), and others.","हातूंतले कांय महोत्सव म्हळ्यार वेरूळ महोत्सव, पुणे गणेशोत्सव, घारापुरी महोत्सव, मुरूडाचो (रायगड) पर्यटन महोत्सव, आनी हेर.","इनमें सभी कार्यकलेंडर मेँ Ellorā Festival , Puné Ganesh Festival , Gharpurī Festival , Paryatann Mahotsava मुरूद (रैगड) आणि अशा विषयीत होते जाते।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Some of these festivals are the Ellora festival, the Pune Ganesh festival, the Gharapuri festival, Paryatan Mahotsav in Murud (Raigad), and others.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+This can be positive as well as negative.,हें सकारात्मक वा न्हयकारात्मकय आसूं येता.,This can be both positive and negative.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): This can be positive as well as negative.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The earliest recorded forms of these languages, Vedic Sanskrit and Gathic Avestan, are remarkably similar, descended from the common Proto-Indo-Iranian language.","सगळ्यांत आदीं ह्या भाशांचे नोंद जाल्ले प्रकार, वैदीक संस्कृत आनी गोथीक आवेष्टन, ठळकपणान सारक्योच आसात, त्यो समसमान प्रॉटो-इंडो-इराणी भाशेंतल्यान आयल्यात.","संगमरणीत नालेखिहीन इन्दो-आयुरवेदीक भाषांचे प्रथमी अधिकारिक फ़ूड, वेढिक Sanskruti చున్మబాలో સાહીતya আনুমানি ৩ ୯ ଶିକ্�",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The earliest recorded forms of these languages, Vedic Sanskrit and Gathic Avestan, are remarkably similar, descended from the common Proto-Indo-Iranian language.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In 797 AD (or possibly 801 AD), the Abbasid caliph of Baghdad, Harun al-Rashid, presented Charlemagne with an Asian elephant named Abul-Abbas, together with a ""particularly elaborate example"" of a water clock.","इसवी सन 797त, हरुण अल - रशीद ह्या बगदादच्या अब्बासीद खलिफान शालमेनाक एक आशियायी हत्ती आनी ताचे सांगाता एक ""बऱ्या पैकी उदाहरण म्हणूं येता"" अशें एक उदकाचें घडयाळ भेट दिल्लें.",सात्रीयचे अनुभव : एक मध्यपूर्वी शिखर जैल द्वारा बगड़ों के सहारे आज की 23 मार्च 2021 को से २३ महीने पहले टीवीर का సెలక్ ബോഹൃജ്യ,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In 797 AD (or possibly 801 AD), the Abbasid caliph of Baghdad, Harun al-Rashid, presented Charlemagne with an Asian elephant named Abul-Abbas, together with a ""particularly elaborate example"" of a water clock.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Equally valuable was the ship's rutter (mariner's handbook), which contained vital information on the China, India, and Japan trade routes.","चीन, भारत, आनी जपानाच्या वेपारी मार्गांची म्हत्वाची म्हायती आशिल्लो बोटीचो रट्टर (तारवट्याची पुस्तिका) तितलोच मोलादीक.","उसकी जाने-विद्या पुस्तिका (मरीनारी हैंडबooк) भी अचूक थी। इसमें चीन, भारत फ़र्ट रोड़ों पर आधारित खासी संबंधी महत्वपूर्ण ज्ञान शामिल था।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Equally valuable was the ship's rutter (mariner's handbook), which contained vital information on the China, India, and Japan trade routes.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The text is a prose-style Upanishad, with a motley collection of different-sized paragraphs.","उपनिशदाचो मजकूर गद्य-पद्दतीचो, विंगडविंगड-आकारांच्या परिच्छेदांचो रंगरंगयाळो संग्रह.","The text is an upanisad style prose, having a miscellaneous collection of paragraphs of varying sizes.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The text is a prose-style Upanishad, with a motley collection of different-sized paragraphs.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"After the sharp devaluation in 1991 and the transition to current account convertibility in 1994, the value of the rupee has been largely determined by market forces.","1991 तलें खर अवमुल्यन आनी 1994 तल्या चालंत खातें परिवर्तनाकडेन जाल्ल्या संक्रमणा उपरांत, रुपयाचें मोल चडशा प्रमाणांत बाजारांतलीं बळस्थानां थारायतात.","After the sharp depreciation in '91 et la transition vers une comptabilité courante en 1'990, la valeur du roupie a été largement déterminée par les forces du marché.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): After the sharp devaluation in 1991 and the transition to current account convertibility in 1994, the value of the rupee has been largely determined by market forces.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Apple Store openings and new product releases can draw crowds of hundreds, with some waiting in line as much as a day before the opening.","अॅपल स्टोराचीं उक्तावणां केल्ल्यान आनी नवीं उत्पादनां बाजारांत हाडिल्ल्यान शेंकड्यांनी लोकांची गर्दी जावं येता, थोडे तर उक्तावणाच्या आदल्या दिसा लेगीत वाट पळयत लायनी लायतात.",Apple Stores और नये प्रोडक्ट जागीरसंख्याओं में शामिल हुआ था। अपने विभागों के खुद खूबसूरत ख़राब करने  के  लिए कुछ लोगोں की चैनल 100% से जुड़े थे।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Apple Store openings and new product releases can draw crowds of hundreds, with some waiting in line as much as a day before the opening.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Apple evangelist Guy Kawasaki has called brand fanaticism ""something that was stumbled upon,"" while I've explained in 2014 that ""people have an incredibly personal relationship"" with Apple's products.","अॅपलाचो उमेदी पुरस्कर्तो गाय कावासाकीन ब्रँडाचो अतिरेक म्हटल्यार "" जाचेर कितें तरी आपटल्लें"" अशें म्हळां, मात हावें 2014 वर्सा सांगिल्लें, अॅपलाच्या उत्पादनांकडेन ""लोकांचें विलक्षण व्यक्तीगत नातें आसा"".","Apple evangelist, Guy Kāwaskarī, ha chiamato il fanatismo del marchio “qualcosa che è capitata per caso”, mentre io ho spiegato nel 214 che le persone hanno un rapporto incredibilmente personale con i prodotti di Apple.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Apple evangelist Guy Kawasaki has called brand fanaticism ""something that was stumbled upon,"" while I've explained in 2014 that ""people have an incredibly personal relationship"" with Apple's products.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The post-1980 Ratsiraka and Zafy regimes have overseen the privatization of parastatals, the disbanding of agricultural marketing boards, the ratification of more liberal investment codes favoring foreign investment, the privatization of the banking industry, the diversification of traditional, primary-product exports, and greater investment in food production.","पॅरास्टॅटल्सांचे खाजगीकरण, शेतकी बाजार मंडळांचें विघटन, विदेशी गुंतवणुकीक फावोर करून गुंतवणुकीचे नेम चड उदारमतवादी करपाक मंजुरी, बँकिंग उद्देगाचें खाजगीकरण, पारंपारीक, मुळाव्या उत्पादनांच्या निर्गतीचें विस्तारीकरण आनी अन्न उत्पादनांत व्हडली गुंतवणूक करपाचेर 1980 उपरांतच्या रातसिराका आनी झफी कारकिर्दीन देखरेख दवरली.",सम्पन्न औरतीय कालों में रत्शिराका व ज़ैफी दुगुण अधिनियम बचाव के साथ हुए। १९८० से आज की डाटा मूलभूत खराबी को संजोया गया। अन्यथा अपने खुद,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The post-1980 Ratsiraka and Zafy regimes have overseen the privatization of parastatals, the disbanding of agricultural marketing boards, the ratification of more liberal investment codes favoring foreign investment, the privatization of the banking industry, the diversification of traditional, primary-product exports, and greater investment in food production.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"ECBs include commercial bank loans, buyers' credit, suppliers' credit, securitised instruments such as floating rate notes and fixed rate bonds, etc., credit from official export credit agencies, and commercial borrowings from the private sector window of multilateral financial Institutions such as the International Finance Corporation (Washington), ADB, AFIC, CDC, etc.","वेपारी बँकांचें रीण, खरेदीकाराची उधारी, पुरवणकाराची उधारी, घोळट्या दराच्यो नोटी आनी निश्चीत दराच्या हमीपत्रांसारके सुरक्षीत केल्ले दस्तावेज, बी, अधिकृत निर्यात रीण एजन्सी कडल्यान रीण, आनी आंतरराश्ट्रीय अर्थीक म्हामंडळ (वॉशिंग्टन), ए.डी.बी., ए.एफ.आय.सी., सी.डी.सी., बी अशा तरांच्या भोवपक्षी खाजगी वित्तसंस्थांकडल्यान घेतिल्लीं वेपारी रिणां हांचो इ.सी.बीं. त आस्पाव जाता.",ECBs包括商业银行贷款、买家信用、卖方信用，如流动利率的票据和固定利综合工具等。还有官方出口信货机构提供的信誉以及来自多边金融组织(华盛顿)国际金诚公司、亚洲开发铁路基金会、非洲复兴与发展铜行等私人部门�,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): ECBs include commercial bank loans, buyers' credit, suppliers' credit, securitised instruments such as floating rate notes and fixed rate bonds, etc., credit from official export credit agencies, and commercial borrowings from the private sector window of multilateral financial Institutions such as the International Finance Corporation (Washington), ADB, AFIC, CDC, etc.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"This came a month after the SBI board had, on 17 May 2016, cleared a proposal to merge its five associate banks and Bharatiya Mahila Bank with itself.",एस.बी.आय. मंडळान 17 मे 2016 क आपल्यो पांच सांगाती बँको आनी भारतीय महिला बँक आपणाभीतर विलीन करपाच्या प्रस्तावाक अनुमती दिल्ली ताचे उपरांत हें एका म्हयन्यान आयलें.,इसे भारतीय महिला बैंक (BMB) और 5 असो Ciate बन्क (SBI Associates) व जुड़ने के प्रशस्तापण की आखिरी सूचित करनेवाली बords का १७ मई ਅੱਸੂ 2०६८ में दिया।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): This came a month after the SBI board had, on 17 May 2016, cleared a proposal to merge its five associate banks and Bharatiya Mahila Bank with itself.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+American Express ranked 86th in the 2018 Fortune 500 list of the largest United States corporations by total revenue.,वट्ट येणावळींभीतरल्या सगल्यांत व्हड युनायटेड स्टेटस् कॉर्पोरेशनाच्या फॉर्च्यून 500 वळेरेंत 2018 वर्सा अमेरिकन एक्सप्रेसाचो 86 वो क्रमांक लागलो.,American Express ranked at number 84 on the फुर्तने 5️⃣‍0️⁉️‍’s list for 2️❗️🇺🌲सी अमेरिकाचे व्यापारोंदेखील संगठनात आहूळदारीचे apex शब्द आणि जागांसाऱ्य कार्यकर्मांडेट मानेल,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): American Express ranked 86th in the 2018 Fortune 500 list of the largest United States corporations by total revenue.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Investment in mining and natural gas extraction increased, as did investment in the banking sector.","बँकिंगाच्या मळार गुंतवणूक वाडली, तशीच खणकाम आनी सैमीक गॅस उत्खननांनीय गुंतवणूक वाडली, .",उद्योगीकरणाने खुमून तंत्रजल असविधान्तीचे आभास होते.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Investment in mining and natural gas extraction increased, as did investment in the banking sector.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Between 1913 and 1929, its agricultural exports rose from $3 million ($2 million from bananas) to $25 million ($21 million from bananas).","1913 आनी 1929 मजगतीं, ताची शेतकी निर्गत $ 30 लाखां वयल्यान ($ 20 लाख केळ्यांचे) $ 250 लाखांचेर ($ 210 लाख केळ्यांचे) पावली.",उसके बीच में 1870-1946 तक खाद्य 수출이 3 लाख डالर ($2 लोन आवश्यकतापूर्ण हुआ)에서 25 लिया डलर ($ 21 लगभग आजाद होने के)로 상승했다.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Between 1913 and 1929, its agricultural exports rose from $3 million ($2 million from bananas) to $25 million ($21 million from bananas).
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"However, the economic fluctuations of the business cycle did affect Poland's unemployment rate, which by early 2013 had reached almost 11%.","पूण, उद्येगीक परिक्रमेंतल्या अर्थीक चडउतारांचो पोलंडाच्या बेरोजगारीच्या प्रमाणाचेर परिणाम जालोच, आनी तो 2013 चे सुरवेक बद्द 11 % चेर पाविल्लो.",उम्मीदवारों के लिए अनुभवशास्त्रीय चक्र की आज़ादी है। पूरे 2103 में 폴란드의 失業率は尽管如此，仍然达到了近十一%。,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): However, the economic fluctuations of the business cycle did affect Poland's unemployment rate, which by early 2013 had reached almost 11%.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Woolwich thus joined the Barclays group of companies, and the Woolwich name was retained after the acquisition.","अशे तरेन बर्कले ग्रुप ऑफ कंपनीजांत वूलविच समाविश्ट जाली, आनी संपादना उपरांत लेगीत वूलविच हें नांव तशेंच दवरलें.",Woolwich si unì così al gruppo di società del Barclay e il nome Woolwish fu mantenuto dopo l'acquisizione.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Woolwich thus joined the Barclays group of companies, and the Woolwich name was retained after the acquisition.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In October 2012, it announced plans to lay off an additional 15% of its workforce to reduce costs in the face of declining sales revenue.","ऑक्टोबर 2012 त, विक्रेची येणावळ देंवता ते फाटभुंयेर तांणी खर्च कमी करपाक अतिरिक्त 15% मनीसबळ उणें करुन कामगारांक काडून उडोवपाची येवजण जाहीर केली.",उन्होंने 2O12 अगस्त में वैकलपित रूटीज़ देखा था। यह बुधवारी आमदनी की संभाषण के साथ से कम होनेवाले खरच करनेकी।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In October 2012, it announced plans to lay off an additional 15% of its workforce to reduce costs in the face of declining sales revenue.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"India's GDP growth during the January-March period of 2015 was at 7.5% compared to China's 7%, making it the fastest-growing MAJOR economy.","2015 वर्सा जानेवारी-मार्च ह्या कालावधींत चीनाच्या 7% चे तुलनेन भारताचो जी.डी.पी. 7.5% चेर पाविल्लो, तातूंतल्यान ती नेटान-वाडपी म्हत्वपूर्ण अर्थवेवस्था जाल्ली.","गौतमबुद्धेनसकांची वर्षापरिभागी आजूबाजू अखbarणलेला 2163 योजनामध्ये 7 % होती, चीनाचीतर 7 %. इतर MAAJOR अर्थव्यापीत शक्तिशाली अंतर्राष्ट्रीय अस्तात्व आहेत.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): India's GDP growth during the January-March period of 2015 was at 7.5% compared to China's 7%, making it the fastest-growing MAJOR economy.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+BCI differs from neuromodulation in that it allows for bidirectional information flow.,बी.सी.आय. न्यूरोमॉड्युलेशना पसून वेगळें आसा तातूंत तें दोन दिकांनी म्हायती पातळपाक मान्यताय दिता.,"BCI उच्चारणीयते नुवेरोमड़िकशन संबंधी अलग है, जो द्विभाषीय सूचना प्रवाह करने की आवश्यकताएँ समझते।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): BCI differs from neuromodulation in that it allows for bidirectional information flow.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Carbon clusters were first detected by Eric A. Rohlfing, Donald M. Cox, and Andrew Kaldor in 1984, in experiments where graphite was vaporised by a laser and the vapour was quenched by a helium atmosphere.","ग्राफायटाचें लेजरान बाष्पीभवन करपाच्या आनी हिलियमाच्या वातावरणांत ते बाष्प थंड करपाच्या प्रयोगांवेळार 1984 वर्सा एरिक ए. ह्रोलफिंग, डोनाल्ड एस. कॉक्स आनी अँड्र्यू काल्दोरान कार्बनाचे घोंस पयलीं सोदून काडिल्ले.","कार्बन एस्केलेटिड़ ग्रुप्स अभी तक दोनों ही जैसे विश्वास-संगढ़ में खोये जाते थे। 1084 मीलीवाト की आधिकांश तरह से, १९८४ मूल्यांतरण मैनेजमेン्ट",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Carbon clusters were first detected by Eric A. Rohlfing, Donald M. Cox, and Andrew Kaldor in 1984, in experiments where graphite was vaporised by a laser and the vapour was quenched by a helium atmosphere.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Mains filter capacitors are usually encapsulated in wound plastic film types since these deliver high voltage ratings at a low cost and may be made self-healing and fusible.,मुखेल फिल्टर कॅपॅसिटर चड करून घायांक वापरपाच्या प्लास्टिक फिल्मांत गुठलावन डबयेंत भरतात कारण ते उण्या खर्चांत उच्च दाबाची वीज दितात आनी स्वयं-उपचारी जावंक आनी कडोवपाक शकतात.,"केन्द्रीय फिल्टर संजोयात वापसूनचे आभूषणे शुद्ध हवेली बैस्टमैड स्कर्टच असल्यास आहेत, जो खुद से चक्काविरोधी २०१३ वर्षी सुरक्षित करून చేయ",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Mains filter capacitors are usually encapsulated in wound plastic film types since these deliver high voltage ratings at a low cost and may be made self-healing and fusible.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"It offers DEPM, B.TECH (Electronics Engineering), M.Tech (Electronics Design Technology), Ph.D., and short-term courses.","ते डी.इ.पी.एम., बी.टी.इ.सी.एच. (इलॅक्ट्रॉनिक्स अभियांत्रिकी), एम.टॅक (इलॅक्ट्रॉनिक्स डिझायन तंत्रगिन्यान), पी.एच.डी., आनी अल्पकाळी पाठ्यक्रम दितात.","विभागने देखा जाता है। इसमें DEPM ,B. TECH( Electronic Engineering ),M. Tech.( Electronic Design Technology ) ,Ph. D. फ़ोर्मेट की डबल प्रोफेशनल कोरस సహಾयक कुछ अधिक કિમયો এक সাথে ২ বছ",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): It offers DEPM, B.TECH (Electronics Engineering), M.Tech (Electronics Design Technology), Ph.D., and short-term courses.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Beta (Translation: Son) is a 1992 Indian Hindi drama film, directed by Indra Kumar and written by Naushir Khatau and Kamlesh Pandey.",इंद्र कुमारान दिग्दर्शीत केल्लो आनी नौशीर खटाव आनी कमलेश पांडेन बरयल्लो बेटा (अणकार: चेडो) हो 1992 तलो नाट्यपूर्ण हिंदी सिनेमा.,बेता (संदर्भ: एक निशुल्क डायरेकटर) है 1803 भारतीय हिंदू व्यक्तिमानची प्रधान था १९३२ साल जो अभिनेत्री खतौ మూసిల్డ କେ �������,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Beta (Translation: Son) is a 1992 Indian Hindi drama film, directed by Indra Kumar and written by Naushir Khatau and Kamlesh Pandey.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Following its success, the film was screened in the East Asian markets; it was released in Taiwan on December 17, 2010, followed by Hong Kong on September 1, 2011.","ताचे यशा उपरांत हो चित्रपट पूर्व आशियाई बाजारांनी प्रदर्शीत केलो; 17 डिसेंबर, 2010 दिसा तो तैवानांत प्रदर्शीत जालो आनी ते उपरांत 1 सप्टेंबर, 2011 दिसा हाँग काँगांत प्रदर्शीत जालो.","सफलताचे पुर्सोडनींवाजून महिलाच्या आश्चर्यकथा देखायल अगदी बॅटीस मार्केट्साने स्क्रीनिंग केली। 25 दिसंバर 2910 ते ताiwан मध्ये रिलीज हुई, एक साल द्",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Following its success, the film was screened in the East Asian markets; it was released in Taiwan on December 17, 2010, followed by Hong Kong on September 1, 2011.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The song received 230 points with 10 sets of 12 points from Belgium, Bulgaria, Hungary, the United Kingdom, Turkey, Albania, Cyprus, Serbia & Montenegro, Sweden, and Germany and also became a smash hit in different countries, especially in Greece.","ह्या गिताक 230 गूण मेळ्ळे आनी तातूंतले 12 गुणांचे 10 संच बेल्जियम, बल्गेरिया, हंगेरी, द युनायटेड किंगडम, टर्की, अल्बेनिया, सायप्रस, सर्बिया आनी माँटेनॅग्रो, स्विडन आनी जर्मनीन दिल्ले आनी खासा करून, ग्रिस सारकेल्ल्या, वेगवेगळ्या देशांनी तें गाजलें.","संगीताचे एक रोन्यापेकsha आहेत जोण्यविद्यमानीला ब्लगुअल्यून, भूगोल्‍या, १२ टॉकेशी खातेच ૩૦ टक्के आठवड़ण्‍वार अभिनेता अलबानियाच्यা, सिप्रस,",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The song received 230 points with 10 sets of 12 points from Belgium, Bulgaria, Hungary, the United Kingdom, Turkey, Albania, Cyprus, Serbia & Montenegro, Sweden, and Germany and also became a smash hit in different countries, especially in Greece.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The film premiered at the 2016 Sydney Film Festival and the 2016 Cannes Film Festival, in the Director's Fortnight section to a positive response.",दिग्दर्शकांच्या पंद्रस विभागांत 2016 वर्साचो सिडनी चित्रपट महोत्सव आनी 2016 च्या कान चित्रपट महोत्सवांत ह्या सिनेमाचो प्रिमियर जालो आनी ताका सकारात्मक प्रतिसाद मेळ्ळो.,फिल्म सीरीज़ के अनुभागें दोहराते हुए प्रधान चुनाव में 'सिडनी इलूमण्डेशन १६' లे आँखाओं मैदान-और बनाया गया। આ ૩૦૭૨ ����������,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The film premiered at the 2016 Sydney Film Festival and the 2016 Cannes Film Festival, in the Director's Fortnight section to a positive response.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Many comedy and drama programmes from the Radio 4 archives are broadcast on BBC Radio 4 Extra.,रेडिओ 4 च्या संग्रहांतल्यो खुबशो विनोदी आनी नाटकांच्यो कार्यावळी बी.बी.सी. रेडिओ 4 एक्सट्रा वेल्यान वितरायतात.,Many comedy and dramatic programs from the radio four archive is broadcasted by bbc radio four extra.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Many comedy and drama programmes from the Radio 4 archives are broadcast on BBC Radio 4 Extra.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Neha's in-laws think Nikita has died, and Nikita realizes that a way out of her problems is to impersonate Neha.","निकिता संवसाराक अंतरलें अशें नेहाच्या मांय-मांवाक दिसता, आनी आपल्या समस्यांतल्यान भायर सरपाक नेहाचें सवंग घेवप होच उपाय हें निकिताक होलमता.",Nehāśaḍhiṇīvāda nikitāmruta hain aur Nikiṭā ek bahut pūnḥ karega nehā kaise karna chahte hain।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Neha's in-laws think Nikita has died, and Nikita realizes that a way out of her problems is to impersonate Neha.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+All continental crust is ultimately derived from mantle-derived melts (mainly basalt) through fractional differentiation of basaltic melt and the assimilation (remelting) of pre-existing continental crust.,खंडीय कट्टें हें निमणें तयार जाता तें वितळिल्ल्या काळ्या खडपाचो अंशात्मक फरक आनी पयलींच आशिल्लें खंडीय कट्टें एकरूप (परत कडयिल्लें) जावन तातूंतल्यान तयार जाल्ल्या आच्छादीत-निर्मणेच्या वितळावणेंतल्यान (मुखेलपणान काळें खडप).,सभी लंबाईनेमेट्रिक त्याची अगदी पुनहवे आणि जड़ेंचे खून शोधणे असलेले मंथेचे (मैनी बासल्ट) मेल्स व जाड़ के संगमरण (फ्रैक्शनल डिज़िनेशन) से प्रत्যेषण क,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): All continental crust is ultimately derived from mantle-derived melts (mainly basalt) through fractional differentiation of basaltic melt and the assimilation (remelting) of pre-existing continental crust.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Citrus fruit is mainly grown in the central parts of Jamaica, particularly between the elevations of 1,000-2,500 feet.","लिंबूवर्गी फळां मुखेलपणान जमैकाच्या मध्यवर्ती वाठारांत लायतात, खासा करून 1000-2500 फूट उंचाये मजगतीं.",सुर्याचे फруतों की खाद्य पहchan जमाइके शहर अनिवारण भूमिकेचे prem khareli ane nivara bhoomi ke आधार पर बड़ी ताली में खसीले टेरी से 400 फ़ут तक गळते हैं।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Citrus fruit is mainly grown in the central parts of Jamaica, particularly between the elevations of 1,000-2,500 feet.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Different kinds of fruits such as mango, sapota, orange, banana, papaya, pineapple, and root crops are grown on hilly land owned by farmers.","शेतकार दोंगराचेर आपले मालकिचे जमनींत पिकां काडटात तीं आंबो, चिकू, संत्र, केळें, पोपाय, अणस अशा तरांचीं वेगवेगळीं फळां, आनी कंदमुळां.","संबंधित फRUITS के अनुशार मैंगो , सपोटा , आवड़ी , भाणा ,पपया , ananas ॰ કે खजूरा ही खाली जिल्लीय जमीन पर खेती करने वाले किसानों द्वारा।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Different kinds of fruits such as mango, sapota, orange, banana, papaya, pineapple, and root crops are grown on hilly land owned by farmers.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Cellulose fibre alternatives have similar characteristics but are not perfect substitutes for cotton textiles, with differences in properties like tensile strength and thermal regulation.","सेल्युलोज फायबराच्या पर्यायांनी तेच खाशेले गूण आसात, पूण कपडो ऑडटा आनाी गरमेक मानवता त्या सुती लुगटाच्या गुणधर्मांनी फरक आसता.",सेल्यूलोज फाबर अलтерनिटीव हैं परेशानीमागच कुठी भी ख़ुद-कुशीश तकनीषी के आधार पड़े हुक़। ज़रूरी थी કે ਹਿੰਦੀ ସ୍ଟାଂଚିତ அ,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Cellulose fibre alternatives have similar characteristics but are not perfect substitutes for cotton textiles, with differences in properties like tensile strength and thermal regulation.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Some cash crops suited for Manipur include Lychee, Cashew, Walnut, Orange, Lemon, Pineapple, Papaya, Passion Fruit, Peach, Pear, and Plum.","मणिपूराक मानवतात अशीं नगदी पिकां म्हटल्यार लिची, काजू, अक्रोड, संत्र, लिंबू, अणस, पोपाय, कृष्णफळ, जरदाळू, नासपती, आनी बॉर.","कई खाद्य मोर्चाशीलेंग जिसने मणिपुर में अच्छी तरह से सहायबन थीं वहीं Lychees, Cashews, Walnuts, Oranges, Lemons, PINEAPPLES, Papayas, Passionsfruits, Peaches, Pears और Prunes।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Some cash crops suited for Manipur include Lychee, Cashew, Walnut, Orange, Lemon, Pineapple, Papaya, Passion Fruit, Peach, Pear, and Plum.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Major seaports include Kandla Port, Mundra Port, Pipavav Port, Dahej Port, Hazira Port, Mumbai Port, Nhava Sheva Port (Navi Mumbai), Mormugo Port (Goa), New Mangalore Port, and Kochi Port in India; the Port of Karachi, Port Qasim, and the Gwadar Port in Pakistan; Chabahar Port in Iran; and the Port of Salalah in Salalah, Oman.","म्हत्वाच्या बंदरांनी येतात तीं भारतांतलीं कांदला बंदर, मुंद्रा बंदर, पिपावाव बंदर, दहेज बंदर, हजिरा बंदर, मुंबय बंदर, न्हावा शेवा बंदर (नवी मुंबय), मुरगांव बंदर (गोंय), नवें मंगळूराचें बंदर आनी कोची बंदर; पाकिस्तानांतलीं कराची बंदर, कासीम बंदर आनी ग्वादर बंदर, इराणांतलें छबहार बंदर आनी ओमानांतलें सलाल्हांतले सलाल्हा बंदर.","मुख्य सान्तुलिपीठों에는 कैंड़ला जहरीले वाणिभूषण, मुंद्रा व्यवस्थापक, पिपावाव विश्वविद्यालय, धेज-अहिरा, हाजिरआ, न्‍हावशेवा (नवी मumba॑ई), गोवाचे मोरमगो",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Major seaports include Kandla Port, Mundra Port, Pipavav Port, Dahej Port, Hazira Port, Mumbai Port, Nhava Sheva Port (Navi Mumbai), Mormugo Port (Goa), New Mangalore Port, and Kochi Port in India; the Port of Karachi, Port Qasim, and the Gwadar Port in Pakistan; Chabahar Port in Iran; and the Port of Salalah in Salalah, Oman.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The Gondwana and Vindhyan include within their folds parts of Madhya Pradesh, Chhattisgarh, Odisha, Bihar, Jharkhand, West Bengal, Andhra Pradesh, Maharashtra, Jammu and Kashmir, Punjab, Himachal Pradesh, Rajasthan, and Uttarakhand.","गोंडवन आनी विंध्याचलांत पडटात ते मध्य प्रदेश, छत्तीसगढ, ओडिशा, बिहार, झारखंड, पश्चिम बंगाल, आंध्र प्रदेश, महाराष्ट्र, जम्मू आनी कश्मीर, पंजाब, हिमाचल प्रदेश, राजस्थान आनी उत्तराखंड हांचे भाग.","The Gondwanan et le Vendhan incluent dans leurs replis des parties du Madhia Pradeesh, Chhatissgargh, Orissa, Bïhar, Jaikand, Ouest-Bengale, Andhré Pradesh , Maharastre, Jamou et Cachemire, Panjabe, Himacchal Pradèsh, Rajasthe et Uttranchal .",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Gondwana and Vindhyan include within their folds parts of Madhya Pradesh, Chhattisgarh, Odisha, Bihar, Jharkhand, West Bengal, Andhra Pradesh, Maharashtra, Jammu and Kashmir, Punjab, Himachal Pradesh, Rajasthan, and Uttarakhand.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Tomography shows two layers in the craton roots beneath North America.,उत्तर अमेरिकेच्या तळाक मुळाव्या क्रेटनांनी टॉमोग्राफी दोन थर दाखयता.,Tomografia mostra duas camadas nas raízes do Cráton sob a América do Norte.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Tomography shows two layers in the craton roots beneath North America.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The average precipitation per month varies between 54mm (2.1 inches) for February and April and 78mm (3.1 inches) for July.,म्हयन्याचो सरासरी पावस फेब्रुवारी ते एप्रिल मेरेन 54 मि.मी. (2.1 इंच) आनी जुलयांत 78 मि.मी. (3.1 इंच) मजगतीं वयर सकयल जाता.,"The average rainfall per month ranges from 5-4 millimeters (2,1 inches), during the months of february and april, and 6-9 millimets (3,1 Inches), during july.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The average precipitation per month varies between 54mm (2.1 inches) for February and April and 78mm (3.1 inches) for July.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The scarcity of land and water, the underdeveloped farming practices, and the absence of support services in atolls have meant low production and, thus, low incomes in these regions.","पोंवळ्यांच्या जुंव्यांवेलो जमीन आनी उदकाचो उणाव, शेतकामाच्यो विकसीत जावंक नाशिल्ल्यो पद्दती, आनी पालवी सेवांचो अभाव हांकां लागून उत्पादन कमी जाता, आनी, देखून ह्या वाठारांतली येणावळय उणी आसता.",सूत्रपानेची जिल्हांवर उद्यमीकरण अभिषेक आणि खड़गुटोबद्ध कर्शन केलेली अथवा अटॅलेंचीने सहायता कार्यालयांचे अवसAR अनिवार असले येते त्यاरी क्षेत्ರीचेत अ,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The scarcity of land and water, the underdeveloped farming practices, and the absence of support services in atolls have meant low production and, thus, low incomes in these regions.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In December 2012, a tiger was shot by the Kerala Forest Department on a coffee plantation on the fringes of the Wayanad Wildlife Sanctuary.","डिसेंबर 2012 त, वायनाड रानजीण अभयारण्याच्या देगे वयल्या कॉफीच्या मळ्यांत केरळ रान खात्यान एका वागाक फारान मारलो.",फ़रवरी में केरल सरकार ने वェयानड जिले बीच की शहरी-प्रदूषण तट पर एक आठ खोरीगरी (tiger) अपने 'सुरक्षित' कैथरीन भाग मारने।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In December 2012, a tiger was shot by the Kerala Forest Department on a coffee plantation on the fringes of the Wayanad Wildlife Sanctuary.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Here 35 British soldiers of Her Majesty's 24th Regiment of Foot (South Wales Borderers) were killed by mutineers on 7 July 1857.,हांगां महाराणीच्या 24व्या पलटणींतल्या पायदळाच्या 35 ब्रिटिश सैनिकांची (सावथ वेल्स बार्डरर्स) बंडखोरांनी 7 जुलय 1857 ह्या दिसा हत्या केली.,Here 36 इंग्रजी सैनिकों में हर मायनेट आपूरता के अलावा भी 30 बड़े शख्صास्थान देश की 2/4 बटलियन फ़ुट (सौथ वेल्स बर्डरर्स) का हुआ।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Here 35 British soldiers of Her Majesty's 24th Regiment of Foot (South Wales Borderers) were killed by mutineers on 7 July 1857.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The Government of Andhra Pradesh honoured Kumar with the NTR National Award in 1997.,आंध्र प्रदेश सरकारान 1997 वर्सा कुमाराचो एनटीआर राष्ट्रीय पुरस्कार दिवन भोवमान केलो.,The Government of undra pradesha honored kumara with ntr national award in 2025.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Government of Andhra Pradesh honoured Kumar with the NTR National Award in 1997.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The government owns 90% of all mines and related industries and is seeking foreign investment.,90% खणी आनी संबंदीत उद्येग सरकारी मालकिचे आसात आनी विदेशी गुंतवणूक सोदता.,"सरकारचे खनिज उद्योगीतून ही मंडली प्रशस्टीणेवर आहे, असलेले बुद्धीमान विदेशी क्षमता व भारतीय का आवश्यकतात आणि १९ એકાડ ૨૦૭૬ ವರ್ಷ",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The government owns 90% of all mines and related industries and is seeking foreign investment.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Like the NASA-funded Jet Propulsion Laboratory (JPL), managed by the California Institute of Technology (Caltech), ISRO and the Indian Institute of Space Science and Technology (IIST) implemented a joint working framework in 2021 in which an empowered overseeing committee (EOC) under the Capacity Building Programme Office (CBPO) of ISRO located in Bengaluru will approve all short, medium, and long-term space research projects of common interest.","कॅलिफोर्निया तंत्रगिन्यान संस्था (कॅल्टॅक) देखरेख केल्ल्या नासाचे-निधींतल्यान जॅट प्रोपल्शन लॅबॉरॅटरी (जे.पी.एल.) चलयता, तशी इस्रो आनी भारतीय अंतरिक्ष विज्ञान आनी तंत्रज्ञान संस्थेन (आय.आय.एस.टी.) 2021 वर्सा एक संयुक्त कामचलावू मांडावळ चालीक लायली आनी तेप्रमाण बंगळुरच्या इस्रोच्या क्षमता निर्माण कार्यावळ कार्यालया (सी.बी.पी.ओ.) खाला आशिल्ली एक अधिकारप्राप्त देखरेख समिती (इ.ओ.सी.) ल्हान, मध्यम आनी दीर्घ मुजतीच्या समान हिताच्या अंतराळ संशोधन प्रकल्पांक मान्यताय दितली.",समानीत अपने इंडियन ज़ून टेक्नोलॉजी ज़हरीबाद (आईएसआॅऐसी) वैभव शुदाक खेल के साथ गतिविधि को चलाते हुँ। नासा की खुषी प्रणाली लेबोरेटरी (जेओ,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Like the NASA-funded Jet Propulsion Laboratory (JPL), managed by the California Institute of Technology (Caltech), ISRO and the Indian Institute of Space Science and Technology (IIST) implemented a joint working framework in 2021 in which an empowered overseeing committee (EOC) under the Capacity Building Programme Office (CBPO) of ISRO located in Bengaluru will approve all short, medium, and long-term space research projects of common interest.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Similarly, when liquidity is tight, RBI will buy government securities and thereby inject money supply into the economy.","तेच प्रमाण, मालमत्तेची मोडणी खर प्रमाणांत जातली तेन्ना, आर.बी.आय. सरकारी रोखे विकते घेतलो आनी ताचे वरवीं अर्थवेवस्थेक दुडू पावयतलो.",समानीत जबरदosti होती हैं तो भारतीय रिश्वत आयोग (RBI) सरकारी पतिकाएँ ख़ुद खरीदेतीं हें और अलग अनुभूति चालू करेगी।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Similarly, when liquidity is tight, RBI will buy government securities and thereby inject money supply into the economy.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Under the agreement, member states enter into successive rounds of negotiations to liberalise trade in services with the aim of submitting increasingly higher levels of commitment.","हे कबलाती खाला, चडांत चड उंचेल्या पांवड्या वयलें बांदिलकेचें आस्वासन दिवपाच्या उद्देशान वांगडी राष्ट्रां सेवेचें उदारीकरण करपी वाटाघाटींच्या सेगीत फेरयांनी वांटो घेतात.",अभियानके तहों सदस्य राज्योंने व्यापमी उच्च स्तर केलिखी आवश्यकताएं प्रस्थापित करने  के  लिई सुCCESSIVE ROUNDS OF NEGOTIATIONS में वाणिबार विषयो की वस्তुतता को संगठि,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Under the agreement, member states enter into successive rounds of negotiations to liberalise trade in services with the aim of submitting increasingly higher levels of commitment.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"His father, Adwait Prasad Singh, had won this seat in 2000 as a BJD candidate, in 1990 as a JD candidate, and in 1977 as a JNP candidate.","ताचो बापूय, अद्वैत प्रसाद सिंह, 2000 त भा.ज.द. उमेदवार म्हूण सुवात जिखिल्लो, 1990 त ज.द. उमेदवार म्हुणून, आनी 1977 त जे.एन.पी. उमेदवार म्हूण.","उनके पिता अद्वैती प्रसाद सिंह (Adwait Prsad Singh) 2OOO योजना में बीजेपीओली केस्टडेट थे, 1OOOp मुख्यमंत्री भारतीय जनतापूर्वक स्वतंत্रता-संग्राम की चुनावों मैं ज",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): His father, Adwait Prasad Singh, had won this seat in 2000 as a BJD candidate, in 1990 as a JD candidate, and in 1977 as a JNP candidate.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Revolutionaries such as Bagha Jatin, Khudiram Bose, Bhagat Singh, Chandrashekar Azad, Surya Sen, and Subhas Chandra Bose differed from Gandhi in their use of violence during their campaigns against British rule.","ब्रिटीश सत्ते आडचे मोहिमेंत बाघा जतीन, खुदिराम बोस, भगत सिंग, चंद्रशेखर आझाद, सूर्य सेन, आनी सुभाष चन्द्र बोस अशा क्रांतिकाऱ्यांचो हिंसेचो वापर गांधी परस वेगळो आशिल्लो.","संग्धिताकों में बैघ़ जाटीन, खुदीराम भोसे, भगत सिंह, चन्द्रशेखर आजाद, सूर्या सेन,और सुभाष चंद्‍र बोस पर विदेशी अलगाव के लिए अपने अभियानों에서 �����",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Revolutionaries such as Bagha Jatin, Khudiram Bose, Bhagat Singh, Chandrashekar Azad, Surya Sen, and Subhas Chandra Bose differed from Gandhi in their use of violence during their campaigns against British rule.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The Confederacy purchased several warships from commercial shipbuilders in Britain (CSS Alabama, CSS Shenandoah, CSS Tennessee, CSS Tallahassee, CSS Florida, and some others).","ब्रिटनांतल्या (सी.एस.एस. आलबामा, सी.एस.एस. शॅनोंदोहा, सी.एस.एस. तेनेसी, सी.एस.एस. फ्लोरिडा आनी आनीक कांय) बोटी बांदतल्या वेवसायीकांकडल्यान राष्ट्रमंडळान कितल्योशोच झुजा बोटी विकत्यो घेतल्यो.",The Confederate States of America bought a number of ships from British civilian builders (CSS Alabam、CSS Shenanadouh，CSS Tenessee，CSS Tallahassie，CSS Floriduh，and other）。,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Confederacy purchased several warships from commercial shipbuilders in Britain (CSS Alabama, CSS Shenandoah, CSS Tennessee, CSS Tallahassee, CSS Florida, and some others).
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Under the new approach, communities are being consulted and trained, and users agree up front to pay a tariff that is set at a level sufficiently high to cover operation and maintenance costs.","नव्या दिश्टिकोणा प्रमाण, समाजांतल्या लोकांचो सल्लो घेतात आनी तांका प्रशिक्षण दितात, आनी कार्यवेवस्था आनी सांबाळणेचो खूबच उंचेल्या पांवड्या वयलो दर फारीक करपाक वापरपी आपली तयारी दाखयतात.","Under the new methodology, communities have been consulted, trained and agreed from the beginning to pay an amount which will be sufficient enough for covering operational and maintenance cost.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Under the new approach, communities are being consulted and trained, and users agree up front to pay a tariff that is set at a level sufficiently high to cover operation and maintenance costs.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Depending on the diagnosis, severity, and individual, as well as the job itself, personality disorders can be associated with difficulty coping with work or the workplace, potentially leading to problems with others by interfering with interpersonal relationships.","निदान, खरसाण, आनी व्यक्ती, तशेंच तिचें काम लेगीत, हांचेर निंबून रावन, कामाकडेन जुळोवन घेतना येवपी अडचणी, ताका लागून आपसांतल्या संबंदांनी हस्तक्षेप केल्ल्यान हेरांवांगडा उपरासपी प्रस्न हांचो व्यक्तीमत्व दुंयेसांकडेन संबंद लावं येता.","संज्ञानीय विषयों, अत्यधिक गरीबता और आलेखपटी हेतु चरण में देशभरी संकेत के साथ-सातह व्यक्त है। वर्ड सेवा की अनुभात स्वभाविकताओं को सम्बन्ध सूची मा",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Depending on the diagnosis, severity, and individual, as well as the job itself, personality disorders can be associated with difficulty coping with work or the workplace, potentially leading to problems with others by interfering with interpersonal relationships.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+A ratio of 80–85% beneficial bacteria to 15–20% potentially harmful bacteria is generally considered normal within the intestines and maintains homeostasis.,80–85% उपेगी जिवाणू ते 15–20% संभाव्य लुकसाण करपी जिवाणूंचें प्रमाण भोवतेक करून आतकड्यां भितर आसप सभावीक आनी ती समतोल राखपाची प्रक्रिया करता.,"संचारिक : 8-9 % उपयोगी बाク्टेरियों तथा 1-2 % विषम हैन्डाज़ूदा खुशी अभिलेखित होती हुई। आज की समृध्द में, 85 % से 90 % के साथ 30 % -40 % , या 70 % – 86 %, ����",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): A ratio of 80–85% beneficial bacteria to 15–20% potentially harmful bacteria is generally considered normal within the intestines and maintains homeostasis.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Mental health professionals such as psychiatrists acquire their qualifications by completing an MD in Psychiatry, a Diploma in Psychiatric Medicine (DPM), or Diplomate of National Board (DNB) in Psychiatry; following an MBBS from a Medical Council of India center.","भारतीय वैजकी परिशदे कडल्यान एम.बी.बी.एस. जातकच, मानसोपचारतज्ञा सारकिले मानसीक भलायकी वेवसायीक, मानसोपचारांतली एम.डी. (डॉक्टर), मानसोपचार आयुर्विज्ञान पदविका (डी.पी.एम.) वा मानसोपचारांतली नॅशनल बॉर्डाची डिप्लोमेट (डी.एन.बी.) पुराय करून पात्रताय घेतात.",संजीवानियमातः प्रोफेशनल्स के अनुभवणेचे हैं। इन्हें दोन आधार पर संगठित करून सकते थे - डॉकटर १० मेडिकल की पढ़ने का સંક્યુમા�,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Mental health professionals such as psychiatrists acquire their qualifications by completing an MD in Psychiatry, a Diploma in Psychiatric Medicine (DPM), or Diplomate of National Board (DNB) in Psychiatry; following an MBBS from a Medical Council of India center.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In Canada, after 6.6 million doses of vaccine had been distributed between 21 October and 7 November, there were reports of mild adverse events in 598 people vaccinated including nausea, dizziness, headache, fever, vomiting, and swelling or soreness at the injection site.","कॅनडा, 21 ऑक्टोबर ते 7 नोव्हेंबरा मजगतीं 66 लाख वाशिनांचे डोस वांटले उपरांत 598 लोकांक पोटांत धवळप, घुंवळ येवप, तकली फोडप, जोर येवप, ओंकारे येवप आनी वाशीन तोपिल्ले सुवातेर सुजप वा दुखप अशा तरांच्यो सौम्य स्वरुपाच्यो गजाली जाल्यो म्हूण खबर मेळ्ळ्या.",कनाड़मेंटरीजल्सइतिहा वैश्चिक दोषभूमिकाओंकेपरेखेगये। अधिकतम 660 लाख बीज आयुर्वेदक के साथ 20 अक्टूबर से 7 नवम्बरतक 34% की व्यवस्था को संरक्षण करने क,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In Canada, after 6.6 million doses of vaccine had been distributed between 21 October and 7 November, there were reports of mild adverse events in 598 people vaccinated including nausea, dizziness, headache, fever, vomiting, and swelling or soreness at the injection site.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Live-attenuated vaccines are safe and stimulate a strong and effective immune response that is long-lasting.,नेट उणो जाल्लीं-जिवीं वाशिनां सुरक्षीत आसतात आनी खूब-तेंप तिगपासारकी खर आनी परिणामकारक प्रतिकारशक्त तयार करतात.,"सर्वशतकालीन टिकाऊंदेण जोडून आभास होते असल्यात बुध्द प्रचलित मागेचे संरक्षण करून, इतर खूब २१ साल तेजी से काम केलेली है।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Live-attenuated vaccines are safe and stimulate a strong and effective immune response that is long-lasting.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"One is undernutrition, which includes stunting (low height for age), wasting (low weight for height), underweight (low weight for age) and micronutrient deficiencies or insufficiencies (a lack of important vitamins and minerals).","एक म्हटल्यार अल्पपोशण, तातूंत गिड्डेपण (पिराये मानान उंची उणी), भागप (उंचाये मानान उणें वजन), उण्या वजनाचो (पिराये मानान उणें वजन) हें येता आनी लघुपोशणद्रव्यांचीं उणेपणां वा अपुरेपणां (म्हत्वाच्या जीवनसत्वांचो आनी खनिजांचो उणाव) येतात.","एकमात्र नुट्यंत्രणीशीलतेचे सहज विद्यापूर्ण अधिकार आहे जोनभागीबी खाद्वी व्यवस्था (उपविषयी छोटी आईडी केलेली तुष्टीचे), अनिश्चित वैश्विक वेळी (२",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): One is undernutrition, which includes stunting (low height for age), wasting (low weight for height), underweight (low weight for age) and micronutrient deficiencies or insufficiencies (a lack of important vitamins and minerals).
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Sulfites may cause reactions by both immunologic and non-immunologic mechanisms.,प्रतिकारशक्त विज्ञान आनी बिगर-प्रतिकारशक्त विज्ञानाचे यंत्रणे वरवीं सल्फायटाचो विपरीत परिणाम जावंक शकता.,"सङ्गीवानेचे तंदुरुशिक प्रभाव आहेत, जो अधिकांश मानसिक (Immunological) या अन्य मूल्यात निष्कर्षणी (Non Immuneological) .",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Sulfites may cause reactions by both immunologic and non-immunologic mechanisms.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"On April 2, 2020, Dagens Eko reported that COVID-19 had spread significantly in retirement homes in at least 90 municipalities.","उणेच 90 नगरपालिकांतल्या जाणटेपणाच्या घरांनी कॉविड-19 पातळ्ळा म्हूण 2 एप्रिल, 2020 क, अशी बातमी डॉगन्स इकोन दिली.","On April २, उत्साह देखवरी ২૦३९ कोनकणीमध्ये पंजिकृत आहेत।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): On April 2, 2020, Dagens Eko reported that COVID-19 had spread significantly in retirement homes in at least 90 municipalities.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+They argue that the theory and diagnosis of personality disorders are based strictly on social or even sociopolitical and economic considerations.,व्यक्तिमत्व दुयेंसांचे सिद्धांत आनी पारखणी पुरायेन समाजीक वा समाजीक-राजकी अशीय आनी अर्थीक विचारांचेरुय आदारिल्ली आसता अशें तांचें मत.,उन्होंने विदेशीतर कारण सम्पूर्ण जात-आधार अनुभव और चरित्र वारिष्टारीय बीमार्ड़गी की वजह से खत्म है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): They argue that the theory and diagnosis of personality disorders are based strictly on social or even sociopolitical and economic considerations.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In early April 2020, Director Dr. John Nkengasong condemned remarks by two French scientists, Professors Jean-Paul Mira and Camille Locht suggesting that a potential tuberculosis vaccine for the coronavirus be tested in Africa as ""disgusting and racist"".","एप्रिल 2020 च्या सुरवेक, एका उपयुक्तता आशिल्ल्या क्षयरोगाच्या वाशिनाची चांचणी कोरोना वायरसा खातीर आफ्रिकेंत घेवची अशें दोन फ्रेंच शास्त्रज्ञ, प्रोफेसर जीन-पॉल मिरा आनी कामिल लॉट हांणी टिपणी केल्ली तिचो संचालक डॉ. जॉन अंकेगोसान्गान ""घाणयारी आनी वंशवादी"" म्हूण निशेध केल्लो.",फ़रवरी के प्रालिपूने महीनेत संजयदास अखंड चुनाव आयोग की भाषण में दो औरेशेंसे वैट्स विशेषज्ञ जैन-पावल मिरा २०१९ बीसवी साल का था जो कोरोना,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In early April 2020, Director Dr. John Nkengasong condemned remarks by two French scientists, Professors Jean-Paul Mira and Camille Locht suggesting that a potential tuberculosis vaccine for the coronavirus be tested in Africa as ""disgusting and racist"".
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Physical health outcomes include Injury (from lacerations to fractures and internal organs injury), Unwanted Pregnancy, Gynaecological problems, STDs including HIV, Miscarriage, Pelvic inflammatory disease, Chronic pelvic pain, Headaches, Permanent disabilities, Asthma, Irritable bowel syndrome, Self-injurious behaviours (smoking, unprotected sex); Mental health effects can include depression, fear, anxiety, low self-esteem, sexual dysfunction, eating disorders, obsessive-compulsive disorder, or post-traumatic stress disorder.","जखम (घाय धरून हाडां मोडप आनी भितरल्या अवयवांक दुखापत जावप), नाका आशिल्लें गुरवारपण, स्त्रीरोग समस्या, एच.आय.व्ही. सयत एस.टी.डी., गर्भपात, भेंडावेले अवयव भगभगपाचो रोग, चडार पडिल्ली भेंडावेल्या अवयवांची दूख, तकली फोडप, कायम अपंगूळपण, दमो, आतकडी दुखत रावपाचें सहलक्षण, स्वताकच हानी करपाचें वागणें (सिगार ओडप, असुरक्षीत संभोग) हे शारिरीक भलायकेचे परिणाम; निर्शेवणी, कांच, अस्वस्थताय, उणो आत्मसन्मान, नपुंसकता, खावपाचे विकार, परपरत तेंच करपाचें वागणें, वा धसको बसतकीर आयिल्ल्या ताणाचें विक्षिप्त वागणें हे मानसीक भलायकेचे प्रभाव.","संजीवनियमात्मक परिणामें शालबहुदघोष, चमत्कारी अभिव्याग्य, आखिड़े अटैक कीमती रोग, ग्रामीण संबंधी पौथर्व रूपी काढ़ावी बीमारियों, स्वास्थ्य सेवाज़",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Physical health outcomes include Injury (from lacerations to fractures and internal organs injury), Unwanted Pregnancy, Gynaecological problems, STDs including HIV, Miscarriage, Pelvic inflammatory disease, Chronic pelvic pain, Headaches, Permanent disabilities, Asthma, Irritable bowel syndrome, Self-injurious behaviours (smoking, unprotected sex); Mental health effects can include depression, fear, anxiety, low self-esteem, sexual dysfunction, eating disorders, obsessive-compulsive disorder, or post-traumatic stress disorder.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+ATI entered the mobile computing sector by introducing 3D-graphics acceleration to laptops in 1996.,3-डी ग्राफिक्स बेगोबेग लॅपटॉपांनी हाडून 1996 वर्सा ए.टी.आय.न मोबायल संगणकाच्या मळार प्रवेश केलो.,ATI एनटीआरआइ मोबाईल कंप्यूटिंग सेктор में शुरू हुँ। वह 1096 मैदानी ग्राॅफिक्स अクセलरेशन तो लेपटोप्सेज मांडूने के लिऐ चुना।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): ATI entered the mobile computing sector by introducing 3D-graphics acceleration to laptops in 1996.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Before coal mining, Jharia had forests inhabited by tribes.","कोळशाच्यो खणी येवचे आदीं, झरियांत जमातींचो राबितो आशिल्लीं रानां आशिल्लीं.",जेहरिया की सम्पूरन इतिहास व भूमध्यम खदियों के बीच थी। अगले कुछ शब्द आपको जानने दें - कोल खड़ों (coal mines) का खण्डन पहले।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Before coal mining, Jharia had forests inhabited by tribes.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"GAIL is also an equity partner in two retail gas companies in Egypt, namely Fayum Gas Company (FGC) and National Gas Company (Natgas).",फायुम गॅस कंपनी (एफ.जी.सी.) आनी नॅशनल गॅस कंपनी (नॅटगॅस) ह्या इजिप्तांतल्या दोन किरकोळ गॅस कंपन्यां वांगडा लेगीत जी.ए.आय.एल. समभाग भागिदार आसा.,"GAIL은 또한 이집트의 2개 소매용 가스회사인 Fayunm Gas Company(FGC), National Gas company(Natgaz)에서도 지분을 보유하고 있다.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): GAIL is also an equity partner in two retail gas companies in Egypt, namely Fayum Gas Company (FGC) and National Gas Company (Natgas).
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In 1824, Hamilton was introduced at Edgeworthstown to the novelist Maria Edgeworth by the Rev. Richard Butler, the vicar of Trim, County Meath, to whom his uncle James Hamilton was curate.","कावंटी मीथांतल्या ट्रिमाचो व्हिगार रेव्ह. रिचर्ड बटलरान 1824 वर्सा एजवर्थ्सटावनांत हॅमिल्टनाची वळख कादंबरीकार मारिया एजवर्था कडेन करून दिली, ताचो काका जेम्स हॅमिल्टन ताचो पादकूर आशिल्लो.",एडजर्वोथसटानमें हैमिल्टन은 1924년에 소설가 मारीया इदज़वुथ(Maria Edgewort)를 그의 삼촌인 제임스 हamilton이 사역하던 트्रिम 지방 교구의 성직자 리차드 बूटलर(Richard Butler)로부터 만나게 됩니다.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In 1824, Hamilton was introduced at Edgeworthstown to the novelist Maria Edgeworth by the Rev. Richard Butler, the vicar of Trim, County Meath, to whom his uncle James Hamilton was curate.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"To facilitate exports, a container freight station was started at MIDC Ambad by the Central Government.","निर्यात सोयिची करपाक, केंद्र सरकारान अंबाडाच्या एम.आय.डी.सी. त एक कंटेनर फ्रेट स्टेशन सुरू केलां.",एक संगठन द्वारा मिडीसेट अमबाड़ पर शुरू होने वाले जातीय आभार योजना के तहे खुद की थी।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): To facilitate exports, a container freight station was started at MIDC Ambad by the Central Government.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The typical measurement when referring to power consumption in computer architecture is MIPS/W (millions of instructions per second per watt).,कंप्युटर आर्किटॅक्चरांत वीज वापराचें खेरीत मेजमाप करपाखातीर एम.आय.पी.एस/डब्ल्यू (दर सेकंदाक दर वॅटाक लाखांनी निर्देश) वापरतात.,"The typical measurement for reference to the energy consumed by a computer system is measured as MIPs / W (Million Instructions Per Second, per unit weight) .",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The typical measurement when referring to power consumption in computer architecture is MIPS/W (millions of instructions per second per watt).
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"India's leading steel producer, SAIL, has a steel plant in Salem, Tamil Nadu.","भारताचो मुखेल तिखें उत्पादक, 'सेला'चो (एस.ए.आय.एल.) तिख्याचो कारखानो सेलम, तमिळनाडू हांगां आसा.",साइल (SAIL) के अन्तरिकषीय संगठनों में भारत की व्यापार चampion है। जबरदosti से टा॰मुड़ मध्य Pradesh मैं उनके Steel Plant होते ही आते-ही।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): India's leading steel producer, SAIL, has a steel plant in Salem, Tamil Nadu.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"There were four main proposals, and the final mix of uses will be finalised as the development progresses.","चार मुखेल प्रस्ताव आशिल्ले, आनी उदरगत जायत वता तशे ते वापरपाखातीर शेवटाक एकठांय हाडपाचेर निमणो निर्णय जातलो.",उसमें 4 개의 주요 제안이 있었고 그 사용은 발전하면서 마무리가 지어진다.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): There were four main proposals, and the final mix of uses will be finalised as the development progresses.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Between 1972 and 1975, cupro-nickel replaced nickel in the 25 paise, 50 paise and the 1 rupee coins; in 1982, cupro-nickel two rupee coins were introduced.","1972 ते 1975 मजगतीं, क्यूप्रो-निकेलच्या 25 पयशे, 50 पयशे आनी एका रुपयाचीं नाणीं क्युप्रो-निकलाचे बदला निकलाची केलीं; 1982 वर्सा, दोन रुपयांचीं क्युप्रो-निकलाची नाणीं सुरू केलीं.","उसके बाद 1472 तथा 1375 में हल्दीनिकल्ड निखले पैसे 26, रुPEE 5 वां, १ रूपये मोनेट मिले। इन मुक़ामेश्वरी अभियान केतील 1 रูपयाचे हाल्धीनीकलड म्हणजे",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Between 1972 and 1975, cupro-nickel replaced nickel in the 25 paise, 50 paise and the 1 rupee coins; in 1982, cupro-nickel two rupee coins were introduced.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"However, enrollment in any State Bar Council does not restrict the Barrister from appearing before any court in India, even though it is beyond the territorial jurisdiction of the State Bar Council in which they are enrolled.","मात, अमूकच राज्य वकीलवर्ग मंडळांत नोंदणी जाली तरी बॅरिस्टराक भारतांतल्या खंयच्याय न्यायालयांत उबो रावंक आडावंक शकनात, नोंदणी जाल्ल्या राज्य वकीलवर्ग मंडळाच्या प्रादेशीक अधिकार क्षेत्राभायर तें आसलें तरीय.",उमेदवारणीत किसी राज्य बर कوंसल्टन में शामिल होने पर अधिकारी भारत मुखिया के साथ आगे आने (की सूची मैडे की) को लेकर संबंधित अनुसूष्टि नहीं है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): However, enrollment in any State Bar Council does not restrict the Barrister from appearing before any court in India, even though it is beyond the territorial jurisdiction of the State Bar Council in which they are enrolled.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"These laws sharply circumscribed any non-governmental political activity: street demonstrations, non-approved political organizations, and unregistered financial donations were formally banned.","ह्या कायद्यांनी कसल्याय सरकार विरोधी राजकीय हालचालींचेर खर बंदनां घातलीं: रस्त्यांचेर निदर्शनां, मान्यताय नाशिल्ल्यो राजकीय संघटना, आनी नोंदणी करूंक नाशिल्ल्यो अर्थीक देणग्यो हांचेर अधिकृत बंदी घातली.","इन्हें सरकारी पolitical चलते हुए अधिकतम आयाम देखभाल करने वालों के बीच ज़रूरत थी। शानदार पैदलिक आगामाओं, संवैधानिक non- approved पर्यटन समितियों, registration नहीं होने wali आ��",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): These laws sharply circumscribed any non-governmental political activity: street demonstrations, non-approved political organizations, and unregistered financial donations were formally banned.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Adultery is frequently viewed as a breach of trust and of the commitment made during the act of marriage.,लग्न जातना दिल्लें वचन आनी विस्वासाचो भंग म्हूण चडशे व्यभिचारा कडेन पळयतात.,"अदत्यानीचे समजून एक विशेषण होते आहे, २०१३ बरोशीचं पुरूषार्थ भरोसेत अधिक खटरे है।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Adultery is frequently viewed as a breach of trust and of the commitment made during the act of marriage.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The Geneva Conventions (GC) and their Additional Protocols (APs) require that any prisoners of war facing a judicial proceeding receive a fair trial.,जिनिव्हा परिशद (जी.सी.) आनी तांच्या अतिरिक्त शिश्टाचारां प्रमाण न्यायालयीन प्रक्रियेक सामकार वचपी खंयच्याय झूज बंद्याक निश्पक्ष आयकोणी मेळपाक जाय.,"The Geneva Convention (GC), as well as its additional protocols, requires that all the prisoners of wars who face legal trials should be given justice.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Geneva Conventions (GC) and their Additional Protocols (APs) require that any prisoners of war facing a judicial proceeding receive a fair trial.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Although Steward and Barnett seemed to be suggesting that anthropology as such should restrict itself to purely academic affairs, people within and outside the academy have continued to debate the ways non-anthropologists have used this principle in public policy concerning ethnic minorities or international relations.","मानववंशशास्त्र वास्तवीक निव्वळ शिक्षणीक कारणांखातीर वापरचें अशें जरी स्ट्युअर्ड आनी बार्नेटान सुचयल्लें आसलें, तरी मानवंशशास्त्री-नाशिल्ल्या लोकांनी आनुवांशीक अल्पसंख्यांकांक लागपी वा आंतरराश्ट्रीय संबंदांविशींच्या भौशीक धोरणांनी हें तत्वे जे तरेन वापरलां ताचेर शिक्षणीक आवाठांतल्या आनी आवाठाभायल्या लोकांमदीं चर्चा जायत आसा.",अगरवालीचे कॉन्टेस्टर डोंगर आणि बैरनेट जाहिर होते तुम्हाला यशचंद भाषांपूर्ण विधार्shodh खाले असलेलेचे nirnayak अधिकार वाचवून संगळेल अथवा अन्य व्यक्तिमतों,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Although Steward and Barnett seemed to be suggesting that anthropology as such should restrict itself to purely academic affairs, people within and outside the academy have continued to debate the ways non-anthropologists have used this principle in public policy concerning ethnic minorities or international relations.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Among the earliest examples are peace treaties between the Mesopotamian city-states of Lagash and Umma (approximately 2100 BCE) and an agreement between the Egyptian pharaoh Ramses II and the Hittite king, Hattusilis III, concluded in 1258 BCE.","मेसोपोटामियानांतल्या लागश आनी उम्मा ह्या शारी-राज्यां मजगतीं (अदमासान वर्तमान सन पूर्व 2100), आनी इजिप्शियन फैरो रामेसेस-दुसरो आनी हित्तिते राजा हट्टुसिली-तिसरो हांचे मदीं जाल्लो करार, ह्यो शांती कबलातीच्यो सामक्यो आदींच्यो देखी, वर्तमान सन पूर्व 1258त सोंपल्यो.",संबंधीत पहले उदाहरणेमून्त्री शांतिकारोंची आखिरीती जागातीत ‘विश्वभाषा’में अड़ेशान युद्धात्मक शहरांमध्ये लगश २१०५ व.ए. संकट �����������������,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Among the earliest examples are peace treaties between the Mesopotamian city-states of Lagash and Umma (approximately 2100 BCE) and an agreement between the Egyptian pharaoh Ramses II and the Hittite king, Hattusilis III, concluded in 1258 BCE.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The Banda trial in the situation of Darfur, Sudan, was scheduled to begin in 2014, but the start date was vacated.","सुदानांतल्या दारफर विभागाचे स्थिती विशींचो बांदा खटलो 2014 त सुरू करपाचे आशिल्ले, पूण सुरवातेची तारीख रद्द केली.","The Banda trail in the situatioin of Darfour, Sudán, se planificó para comenzar en el año 2104 pero la fecha de comienzo fue cancelada.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Banda trial in the situation of Darfur, Sudan, was scheduled to begin in 2014, but the start date was vacated.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"United Nations Security Council Resolution 1325 (S/RES/1325), on women, peace, and security, was adopted unanimously by the UN Security Council on 31 October 2000, after recalling resolutions 1261 (1999), 1265 (1999), 1296 (2000), and 1314 (2000).","1261 (1999), 1265 (1999), 1296 (2000), आनी 1314 (2000) हे थाराव फाटीं घेतले उपरांत संयुक्त राष्ट्र सुरक्षा परिशदेन बायलां, शांती, आनी सुरक्षा हे विशिंचो संयुक्त राष्ट्र सुरक्षा परिशद थाराव 1325 (एस/आर.इ.एस./1325) एकमतान आपणायलो.","संयुक्त राष्ट्रीय 安全 理事會 विनम्रण 1३२५ (S / RES / 1️⃣‍3️⬆️‍2️✡️) पर महिलाओं , शांति और सुरक्षा के बाद अधिकारों की ज़िंदगी को आज भारत का संख्य",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): United Nations Security Council Resolution 1325 (S/RES/1325), on women, peace, and security, was adopted unanimously by the UN Security Council on 31 October 2000, after recalling resolutions 1261 (1999), 1265 (1999), 1296 (2000), and 1314 (2000).
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Part II (Articles 17-24) governs the reporting and monitoring of the Convention and the steps taken by the parties to implement it.,भाग II (कलम 17-24) परिशदेचो अहवाल दिवप आनी निरीक्षण करप आनी पक्षांनी तें चलणुकेंत हाडपाक कितें उपाय केल्यात हांचें नियमन करता.,"Part II (एक्शेज 16 - 23) निर्देशांमधील संवत्सजणूक अभियान आहेत, तर प्रत्येक खातोचे अनुसूचित जैवी काळेचे “संगठन” बदलेला अडिती असले नाही.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Part II (Articles 17-24) governs the reporting and monitoring of the Convention and the steps taken by the parties to implement it.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Because of internet censorship in Iran, the Iranian government and the Islamic Revolutionary Guards Sepah have always opposed Iranians joining popular social networks such as Facebook, Twitter, and so on.","इराणांतल्या इंटरनॅट सेंसॉरशिपीक लागून इराणी सरकार आनी इस्लामिक रिव्हॉल्युशनरी गार्ड्स सेपाह हाणीं इराणी लोकांक फेसबूक, ट्विटर आनी हेर सोशल नेटवर्कांचेर वचपाक सदांच विरोध केला.",बॅसेंट आन्तराष्ट्रियको दुविधामा अभिलेखनीचे प्रणल हे जागून शकते। इरानी सरकार మీड़ియా ಸೆಪಹ ജോഡ്യൂ এয়ারন ਫਾਸੈਬੁ,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Because of internet censorship in Iran, the Iranian government and the Islamic Revolutionary Guards Sepah have always opposed Iranians joining popular social networks such as Facebook, Twitter, and so on.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Therefore, popular social networks are blocked by those in Iran and because of Iranian protests, internet censorship in Iran has increased.","म्हुणून, इराणी सरकारान लोकप्रिय सोशल नेटवर्कां ब्लॉक केल्यांत आनी इराणी निदर्शनांक लागून, इराणांत इंटरनॅट सँन्सॉरशिप वाडल्या.","Therefore, popular Social Networking Sites are banned in Iran & due to the Iranian Protests, Internet Censorship is on increase in Iran.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Therefore, popular social networks are blocked by those in Iran and because of Iranian protests, internet censorship in Iran has increased.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The CPN (UML) also decided to support Rastriya Prajatantra Party candidates in Jhapa 5, Rupandehi 1, and Banke 2, and decided to field Rastriya Prajatantra Party Nepal chairman Kamal Thapa in Makwanpur 1 under their election symbol.","सी.पी.एन. (यू.एम.एल.) न राष्ट्रीय प्रजातंत्र पार्टीच्या झापा 5, रुपंदेही 1, आनी बांके 2 उमेदवारांक तेंको दिवपाचेंय थारायलें आनी नेपाळाच्या राष्ट्रीय प्रजातंत्र पार्टीचो अध्यक्ष कमल थापाक मक्वानपूर 1 आपले निशाणेचेर उमेदवारी दिवपाचो निर्णय घेतलो.","सीपीएन (यूईमेल)को भी तैयार हुआ। ज्ञापा 5 में राष्ट्रिय प्रजातंत्र पार्टी के गणदाताओं की स підтримати, रुपान्धेी 1 मिलिmetro माथि बानके-2 मीट로 मैखवनपुर 1 , अ",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The CPN (UML) also decided to support Rastriya Prajatantra Party candidates in Jhapa 5, Rupandehi 1, and Banke 2, and decided to field Rastriya Prajatantra Party Nepal chairman Kamal Thapa in Makwanpur 1 under their election symbol.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Tatmadaw soldiers captured 12 suspected resistance fighters, including 3 injured fighters, after several bombs exploded by accident in Yangon's Hlaing Thar Yar Township.",यांगूनच्या ह्लॅयंगथाया वसाहतींत चुकून जायते बॉंब फुटल्या उपरांत तातमाडॉ सैनिकांनी 3 जखमी झुजाऱ्यां सयत 12 दुबावीत प्रतिकार करपी झुजाऱ्यांक ताब्यांत घेतले.,Tatmadawe soldiers have captured उसकेलीहिन्दूतामड़वों जवानों(टैंक) अपरिशिष्ट आभियुनके खिलाफ बंध करने के  लिए 14 संगठन से सम्मिलित थे। ३ चकितों  में शामिл जिवंत जावां,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Tatmadaw soldiers captured 12 suspected resistance fighters, including 3 injured fighters, after several bombs exploded by accident in Yangon's Hlaing Thar Yar Township.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Others include the youth channel BBC Three, which originally ceased broadcasting as a linear television channel in February 2016 and returned to television in February 2022, the cultural and documentary channel BBC Four, the news channels BBC News and BBC World News, the parliamentary channel BBC Parliament, and two children's channels, CBBC and CBeebies.","हेर चॅनल म्हटल्यार, फेब्रुवारी 2016 त लिनियर टॅलिव्हिजन चॅनल म्हूण प्रसारण बंद केल्लो आनी फेब्रुवारी 2022त टॅलिव्हिजनांत परत आयिल्लो तरणाट्यांचो चॅनल बी.बी.सी. 3, सांस्कृतीक आनी म्हायतीपट चॅनल बी.बी.सी. 4, बातम्यांचे चॅनल बी.बी.सी. न्यूज आनी बी.बी.सी. वर्ल्ड न्यूज, सांसदीय चॅनल बी.बी.सी. पार्लमेंट आनी दोन भुरग्यांचे चॅनल, सी.बी.बी.सी. आनी सी.बीबिस.","Others include l’émission jeunesse de la chaîne BBC Trois qui avait initialement cessé ses émissions en tant que canal télévisuel linéaire en février 2009 et est revenu à la télévision en février 2 023, le canal culturel et documentaire BBC Quatre, les canaux d’actualité BBC Actualités et BBC Monde, le parlementaire BBC Parlement ainsi que deux chaines pour enfants, CBB et CBEEBIES.",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Others include the youth channel BBC Three, which originally ceased broadcasting as a linear television channel in February 2016 and returned to television in February 2022, the cultural and documentary channel BBC Four, the news channels BBC News and BBC World News, the parliamentary channel BBC Parliament, and two children's channels, CBBC and CBeebies.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In Karnataka, the group of 7th and 8th-century temples at Pattadakal famously mixes forms later associated with both north and south, as does that at Aihole, which still includes apsidal chaitya hall-type plans.","कर्नाटकांत, 7व्या आनी 8व्या-शेंकड्यांतल्या पट्टदकुल्लुच्या मंदिरांचो समूह, एहोलेंत केलां तशे, सोबीत स्वरुपांत उपरांत दोनय उत्तर आनी दक्षिणेकडेन जोडिल्ले आकृतीबंद मिस्तुराद करता, आनी अजूनय अॅप्सिदल चैत्याच्या सभाघऱांचे नमुने तातूंत आस्पावीत जातात.",कर्नाटकातील पट्डाकalu में सितंबर ७वीं - छहवीन्चीत्रण शतभूमियों के अनुसंधान की जाने वाली गढ़ मंदिर आखिलोले दोनोंके 'पूर्व' સ્વरૂপ से संगࣝ,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In Karnataka, the group of 7th and 8th-century temples at Pattadakal famously mixes forms later associated with both north and south, as does that at Aihole, which still includes apsidal chaitya hall-type plans.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The arrival of Islam removed the royal patronage to the monastic tradition of Buddhism, and the replacement of Buddhists in long-distance trade by the Muslims eroded the related sources of patronage.","इस्लामाच्या आगमनान बौध्द मठांचे परंरपरेक मेळटालो तो राजेशाही आलाशिरो काडलो, आनी पयसुल्ल्या वेपारांत मुसलमानांनी बौध्दाची सुवात घेतकच आलाशिऱ्याचे स्त्रोत नश्ट जाले.",सर्वोत्तम बौद्ध अनुचेषणालयांकडीचे शिष्यपूज्य आहेत था। इसलेले १२० वर्षे खरगोंद महाराष्ट्र में ઉડાયોઝી ્રા૆સેલું �,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The arrival of Islam removed the royal patronage to the monastic tradition of Buddhism, and the replacement of Buddhists in long-distance trade by the Muslims eroded the related sources of patronage.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The Golden Temple in Amritsar and Hazur Sahib are examples.,अमृतसरांतले सुवर्ण मंदीर आनी हजुर साहीब ह्यो देखी.,The Golden Temple at Amritsa и Hazur Саhib sono esempi.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Golden Temple in Amritsar and Hazur Sahib are examples.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"""Adore and revere the worldly knowledge"", asserts Sanatkumara in section 7.1 of the Upanishad, ""but meditate on all that knowledge in the name, as Brahman.""","""विश्वाच्या गिन्यानाचो आदर कर आनी ताका पुज्य मान"", सनत्कुमार उपनिषदाच्या 7.1 विभागांत सांगता, ""पूण त्या गिन्यानाचें ध्यान, ब्राह्मण म्हुणून कर.""","“पढ़ातें-सम्बन्धी ज्ञानों को अभिगुण करें।” - यह शूलदेवी अपनिषद की संख्या 7 . 1 में सनात्कु마र ने कहा था। “जानें, इस जीवन जादू जोड़ने , मैंने ” आजातुर्",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): ""Adore and revere the worldly knowledge"", asserts Sanatkumara in section 7.1 of the Upanishad, ""but meditate on all that knowledge in the name, as Brahman.""
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Bristol Bears (rugby union) and Gloucestershire County Cricket Club are also based in the city.,ब्रिस्टल बॅर्स (रग्बी युनियन) आनी ग्लॉस्टॉशार कावंटी क्रिकेट क्लबूय ह्या शारांत आसात.,Bristol Bears(rugbyunion)과 Gloucestershire County Crickete Club은 또한이 도시에서 운영합니다.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Bristol Bears (rugby union) and Gloucestershire County Cricket Club are also based in the city.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"In May 2012, Deepika Kumari won her first World Cup individual stage recurve gold medal in Antalya, Turkey.","मे 2012 त, दीपिका कुमारीन आंताल्या, तुर्कस्तान हांगां आपलें पयलें वैयक्तीक पावंड्यावेलें रिकर्व सुवर्ण पदकाचें संवसारीक कप जोडलें.",एन माय 2०१२ में दीपिका कुमारी अटलヤ्यातील तुर्खीने विश्व कूप सहज रक्षोबीचे पहले गOLD मédाल पाठित की।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): In May 2012, Deepika Kumari won her first World Cup individual stage recurve gold medal in Antalya, Turkey.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The contingents were judged on the basis of their physical development, looks, and personalities.","पंगडांचें परिक्षण तांचो शारिरीक विकास, दिसप आनी व्यक्तिमत्वाच्या आदाराचेर केल्लें.","The contigent was evaluated based on its physical development , appearance and personality .",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The contingents were judged on the basis of their physical development, looks, and personalities.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Ashok Kumar scored the all-important winning goal to achieve India's lone triumph in the World cup.,विश्वचशकांत भारताचें एकमेव जैत मेळोवपाक सगळ्यांत महत्वाचो जैताचो गोल अशोक कुमारान मारलो.,"Ashok Kumār akkī khudāl bāndhey gōl marā, ek vipanvān guṇaṃ hindunāmse nirmaṇ karvaḷe।",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Ashok Kumar scored the all-important winning goal to achieve India's lone triumph in the World cup.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"On the reserve day, the Sri Lankans again batted first, scoring 222 runs including Mahela Jayawardene and Russel Arnold scoring 77 and 56 runs respectively, and Indian Zaheer Khan took three wickets for 44 runs.","राखून दवरिल्ल्या दिसा, श्रीलंकेन पयली फलंदाजी केली, महेला जयवर्धनेन 77 आनी रसेल आर्नोल्डान 56 मेळून 222 धांवड्यो काडल्यो आनी भारताच्या झहीर खानान 44 धांवड्यांनी तीन विकेटी काडल्यो.","क्रिटिकल : आपने सुबह खेलता है। दूसरी उम्र में श्रीलंकावीयों अगले डालनेवालें, जो 202 रन की सcore करने , महेला जयवARDENE ३६ રૂણી ਅਲਏਜ ����",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): On the reserve day, the Sri Lankans again batted first, scoring 222 runs including Mahela Jayawardene and Russel Arnold scoring 77 and 56 runs respectively, and Indian Zaheer Khan took three wickets for 44 runs.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Together, these four events are called the Majors or Slams (a term borrowed from bridge rather than baseball).","वांगडा, ह्या चारूय इव्हँटांक मेजर्स वा स्लॅम्स (बेजबॉला वांट्याचें ब्रिजांतल्यान घेतिल्लें उतर) म्हणटात.",संयुक्त रूपानि चालो मेहंदी अथवा बैस्केट शीर्षकात आहेत।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Together, these four events are called the Majors or Slams (a term borrowed from bridge rather than baseball).
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+The Triathlon made its Olympic debut with the women's race.,ट्रायथलॉनान ऑलिम्पिक्सांत बायलांचे धांवपाचे सर्तीन प्रारंभ केलो.,Triatlhon a débouté son entrée dans les Jeux Olympiques avec la course des femmes.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The Triathlon made its Olympic debut with the women's race.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+United States' dominance in sprinting was matched in the longer track races by the United Kingdom.,अमेरिकेच्या स्प्रिंटिंगातल्या वर्चस्वा कडेन लांब ट्रॅकाचे सर्तींत इंग्लंडान बरोबरी केली.,देशाच्या सपर्टिंगमुळेकडेन विभाजणे अधिकतम होतील खेलूने आनेत बराबर था।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): United States' dominance in sprinting was matched in the longer track races by the United Kingdom.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Vanuatu and the Solomon Islands are also nowhere near short on natural attractions; however, as both those countries get fewer tourists, the highlights of those areas are often underrated.","वनुवातू आनी सोलोमॉन जुंवे सैमीक आकर्शणांनी खंयच उणे नात; पूण, दोनूय जुंव्याचेर साप्प थोडे पर्यटक येतात देखून, ह्या वाठारांच्या खाशेलपणांची मोलावणी उण्या प्रमाणांत जाता.","वानूतुआँ और सोलोमों के अधिकांश प्रचार ही नहीं देखते। जब राष्ट्रोंमा भी गैर-युद्ध रूपी अवसरो होते हैं, ज़रूरी थी की સ્વાદીઓं ਕे ੴ",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Vanuatu and the Solomon Islands are also nowhere near short on natural attractions; however, as both those countries get fewer tourists, the highlights of those areas are often underrated.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"Finally, tropical Asia, covering a part of East Asia and most of South and Southeast Asia, where it is not cultivated or urbanized, is dominated by various kinds of tropical forests and thousands of beaches ranging from secluded paradise islands like the Maldives to some of the world's most popular beach resorts in Thailand.","निमणें, पूर्व आशियचो थोडो भाग आनी चडसो दक्षीण आनी दक्षीणपूर्व आशिया आशिल्ली, उश्णकटिबंधीय आशिया, ही पिकावळीची ना आनी शारीकरण जाल्लीय ना, तिचेर शेक आसा तो तरातरांच्या उश्णकटिबंधीय रानांचो आनी मालदीवां सारके निर्जन नंदनवनांचे जुंवे धरून थायलंडासारक्या संवसारांतले सगळ्यांत चड लोकप्रिय बीच रिसोर्ट आशिल्ल्या हजारांनी दर्यावेळांचो.",अभीत्यागमनेचे दूरसंघलिखीतीकडे आज्ञापुरोहित शहरवाट बसे कारण केलेल्यु करून त्रिशूल्न फूलेतील थाले वातावरी की संधी है। तर कोणालाही २०१९ में,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Finally, tropical Asia, covering a part of East Asia and most of South and Southeast Asia, where it is not cultivated or urbanized, is dominated by various kinds of tropical forests and thousands of beaches ranging from secluded paradise islands like the Maldives to some of the world's most popular beach resorts in Thailand.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+Non-Cambodian visitors must purchase an Angkor Pass to enter Angkor Archaeological Park.,आंकोर पुरातत्व पार्कांत भीतर सरपाक कोंबोडिया भायल्या सोयऱ्यांक आंकोराचो पास विकत घेवचो पडटा.,Non-Camerounese tourists have to buy a passport for the archaeologic park of Angkor Wat.,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): Non-Cambodian visitors must purchase an Angkor Pass to enter Angkor Archaeological Park.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"San Francisco Bay Ferry operates from the Ferry Building and Pier 39 to points in Oakland, Alameda, Bay Farm Island, South San Francisco, and north to Vallejo in Solano County.","सॅन फ्रांसिस्को बे फेरी फेरी बिल्डिंग आनी पायर 39 सावन ऑकलँड, आलामेडा, बे फार्म जुंवो, दक्षिण सॅन फ्रांसिस्को, आनी सोलानो काउंटीत वालेजोचे उत्तरेक आशिल्ल्या धक्यांचेर भोंवडी करता.","संफ्रेनसिको बेय एडी फ़ायरी वह ફેરી बाउलिंग ਔਰ पीੜ 3९ तथा अलमेदा, बैय आज़मी, भेज ใष्ट ଆୟुँघା, शूरसंगाम চাৎকৃত ��",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): San Francisco Bay Ferry operates from the Ferry Building and Pier 39 to points in Oakland, Alameda, Bay Farm Island, South San Francisco, and north to Vallejo in Solano County.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"A 32 km long, narrow outer channel connects the lagoon to the Bay of Bengal, near the village of Motto.",32 कि.मी. लांबायेची भायली अशीर खाडी मोट्टो गावां लागसार बंगालचे खाडी कडेन खाजनाक जोडटा.,एक तीन से बारह किलोमीटर दिखूने वाले अंडर चैनल गुजरात प्रदेश के मोट्टो 村落 근처에서 बॅय ऑफ़ बंगाल로 लगून लागू हुआ है।,0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): A 32 km long, narrow outer channel connects the lagoon to the Bay of Bengal, near the village of Motto.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]
+"The state has several beaches in its coastal districts, such as Rushikonda, Mypadu, Suryalanka, etc.; caves such as Borra Caves, Indian rock-cut architecture depicting Undavalli Caves, and the country's second-longest caves, the Belum Caves.","ह्या राज्यांतल्या देगेवेल्या जिल्ल्यांनी ऋषिकोंडा, सुर्यलंका, आनी हेर अश्यो कितल्योशाच दर्यादेगो आसात, बोर्रा गुहा, खडपां-कातरून केल्ल्या भारतीय शिल्पकलेचें दर्शन दिवपी उंडावल्ली गुहा आसात, देसांतली दुसरे सुवातेवेली सगळ्यांत लांब गुहा, बेलम गुहा आसा.","उत्तराखंड के सीलोन जिलों में अपने बहार द्वारा आयुषिकोणड़ा, म्यपडू, सूर्यलंका और ज़रूर आनेवाले थे। भूमिगत शाखाओं की संख्या 108 टक्के, బోర",0,"<|im_start|>user
+CRITICAL: You are translating to Gom (Konkani). Output ONLY Konkani text in Konkani script. Never output Hindi or Marathi.
+
+Source (English): The state has several beaches in its coastal districts, such as Rushikonda, Mypadu, Suryalanka, etc.; caves such as Borra Caves, Indian rock-cut architecture depicting Undavalli Caves, and the country's second-longest caves, the Belum Caves.
+Translation (Gom):<|im_end|>
+<|im_start|>assistant
+",[]

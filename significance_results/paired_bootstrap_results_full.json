@@ -1,0 +1,922 @@
+[
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k0",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.99,
+    "corpus_direct": 0.83,
+    "delta": 0.2318,
+    "p_value": 0.0698,
+    "significant": false,
+    "ci_pivot": [
+      2.76,
+      4.45
+    ],
+    "ci_direct": [
+      2.59,
+      4.18
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k0",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 18.0,
+    "corpus_direct": 18.11,
+    "delta": -0.0532,
+    "p_value": 0.5642,
+    "significant": false,
+    "ci_pivot": [
+      15.53,
+      18.44
+    ],
+    "ci_direct": [
+      15.53,
+      18.5
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k1",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.64,
+    "corpus_direct": 1.12,
+    "delta": 0.3766,
+    "p_value": 0.1011,
+    "significant": false,
+    "ci_pivot": [
+      2.59,
+      4.39
+    ],
+    "ci_direct": [
+      2.3,
+      3.92
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k1",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 17.7,
+    "corpus_direct": 18.34,
+    "delta": -0.3663,
+    "p_value": 0.709,
+    "significant": false,
+    "ci_pivot": [
+      15.73,
+      18.82
+    ],
+    "ci_direct": [
+      16.05,
+      19.26
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k2",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.74,
+    "corpus_direct": 1.33,
+    "delta": -0.2587,
+    "p_value": 0.7747,
+    "significant": false,
+    "ci_pivot": [
+      2.44,
+      4.24
+    ],
+    "ci_direct": [
+      2.68,
+      4.51
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k2",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 18.03,
+    "corpus_direct": 19.28,
+    "delta": -1.2314,
+    "p_value": 0.9774,
+    "significant": false,
+    "ci_pivot": [
+      15.91,
+      19.18
+    ],
+    "ci_direct": [
+      17.01,
+      20.51
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k3",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.87,
+    "corpus_direct": 0.05,
+    "delta": 3.7102,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      2.8,
+      5.08
+    ],
+    "ci_direct": [
+      0.13,
+      0.18
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k3",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 18.3,
+    "corpus_direct": 4.89,
+    "delta": 13.0899,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      16.01,
+      19.4
+    ],
+    "ci_direct": [
+      4.07,
+      5.07
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k4",
+    "metric": "bleu",
+    "n_sentences": 92,
+    "corpus_pivot": 0.8,
+    "corpus_direct": 0.03,
+    "delta": 3.7347,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      2.75,
+      5.09
+    ],
+    "ci_direct": [
+      0.1,
+      0.14
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k4",
+    "metric": "chrf++",
+    "n_sentences": 92,
+    "corpus_pivot": 18.43,
+    "corpus_direct": 4.12,
+    "delta": 13.6679,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      15.89,
+      19.37
+    ],
+    "ci_direct": [
+      3.47,
+      4.35
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k5",
+    "metric": "bleu",
+    "n_sentences": 84,
+    "corpus_pivot": 1.04,
+    "corpus_direct": 0.02,
+    "delta": 4.0121,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      2.86,
+      5.55
+    ],
+    "ci_direct": [
+      0.08,
+      0.11
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes",
+    "k": "k5",
+    "metric": "chrf++",
+    "n_sentences": 84,
+    "corpus_pivot": 18.46,
+    "corpus_direct": 3.62,
+    "delta": 14.4548,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      16.16,
+      19.73
+    ],
+    "ci_direct": [
+      3.04,
+      3.84
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k0",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.38,
+    "corpus_direct": 0.33,
+    "delta": -0.0231,
+    "p_value": 0.5499,
+    "significant": false,
+    "ci_pivot": [
+      0.82,
+      1.8
+    ],
+    "ci_direct": [
+      0.78,
+      1.94
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k0",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 12.69,
+    "corpus_direct": 12.69,
+    "delta": 0.0188,
+    "p_value": 0.4777,
+    "significant": false,
+    "ci_pivot": [
+      10.85,
+      13.07
+    ],
+    "ci_direct": [
+      10.77,
+      13.18
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k1",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.23,
+    "corpus_direct": 0.25,
+    "delta": -0.2007,
+    "p_value": 0.7191,
+    "significant": false,
+    "ci_pivot": [
+      0.46,
+      1.11
+    ],
+    "ci_direct": [
+      0.47,
+      1.7
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k1",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 11.02,
+    "corpus_direct": 10.75,
+    "delta": 0.3369,
+    "p_value": 0.228,
+    "significant": false,
+    "ci_pivot": [
+      9.38,
+      11.2
+    ],
+    "ci_direct": [
+      9.17,
+      10.73
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k2",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.2,
+    "corpus_direct": 0.2,
+    "delta": 0.1322,
+    "p_value": 0.3091,
+    "significant": false,
+    "ci_pivot": [
+      0.43,
+      1.33
+    ],
+    "ci_direct": [
+      0.35,
+      1.14
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k2",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 10.53,
+    "corpus_direct": 10.17,
+    "delta": 0.2502,
+    "p_value": 0.2218,
+    "significant": false,
+    "ci_pivot": [
+      9.01,
+      10.35
+    ],
+    "ci_direct": [
+      8.69,
+      10.18
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k3",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.19,
+    "corpus_direct": 0.02,
+    "delta": 0.4153,
+    "p_value": 0.0011,
+    "significant": true,
+    "ci_pivot": [
+      0.24,
+      0.9
+    ],
+    "ci_direct": [
+      0.11,
+      0.14
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k3",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 10.06,
+    "corpus_direct": 4.35,
+    "delta": 5.2472,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      8.6,
+      9.99
+    ],
+    "ci_direct": [
+      3.61,
+      4.51
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k4",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.06,
+    "corpus_direct": 0.02,
+    "delta": 0.6347,
+    "p_value": 0.0003,
+    "significant": true,
+    "ci_pivot": [
+      0.28,
+      1.44
+    ],
+    "ci_direct": [
+      0.09,
+      0.12
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k4",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 9.87,
+    "corpus_direct": 3.8,
+    "delta": 5.6155,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      8.5,
+      9.83
+    ],
+    "ci_direct": [
+      3.17,
+      3.95
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k5",
+    "metric": "bleu",
+    "n_sentences": 100,
+    "corpus_pivot": 0.21,
+    "corpus_direct": 0.01,
+    "delta": 0.4174,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      0.25,
+      0.8
+    ],
+    "ci_direct": [
+      0.08,
+      0.1
+    ]
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Tower",
+    "k": "k5",
+    "metric": "chrf++",
+    "n_sentences": 100,
+    "corpus_pivot": 10.06,
+    "corpus_direct": 3.35,
+    "delta": 6.2713,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      8.82,
+      10.07
+    ],
+    "ci_direct": [
+      2.82,
+      3.51
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k0",
+    "metric": "bleu",
+    "n_sentences": 205,
+    "corpus_pivot": 2.2,
+    "corpus_direct": 2.13,
+    "delta": 0.1156,
+    "p_value": 0.0751,
+    "significant": false,
+    "ci_pivot": [
+      2.97,
+      3.98
+    ],
+    "ci_direct": [
+      2.87,
+      3.86
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k0",
+    "metric": "chrf++",
+    "n_sentences": 205,
+    "corpus_pivot": 21.55,
+    "corpus_direct": 21.34,
+    "delta": 0.2185,
+    "p_value": 0.1971,
+    "significant": false,
+    "ci_pivot": [
+      20.44,
+      22.32
+    ],
+    "ci_direct": [
+      20.19,
+      22.09
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k1",
+    "metric": "bleu",
+    "n_sentences": 205,
+    "corpus_pivot": 1.93,
+    "corpus_direct": 2.47,
+    "delta": -0.1768,
+    "p_value": 0.8782,
+    "significant": false,
+    "ci_pivot": [
+      2.93,
+      3.83
+    ],
+    "ci_direct": [
+      3.03,
+      4.09
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k1",
+    "metric": "chrf++",
+    "n_sentences": 205,
+    "corpus_pivot": 20.31,
+    "corpus_direct": 21.18,
+    "delta": -0.8921,
+    "p_value": 0.9988,
+    "significant": false,
+    "ci_pivot": [
+      19.28,
+      20.96
+    ],
+    "ci_direct": [
+      20.14,
+      21.9
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k2",
+    "metric": "bleu",
+    "n_sentences": 205,
+    "corpus_pivot": 2.49,
+    "corpus_direct": 2.81,
+    "delta": -0.1178,
+    "p_value": 0.7506,
+    "significant": false,
+    "ci_pivot": [
+      3.12,
+      4.16
+    ],
+    "ci_direct": [
+      3.2,
+      4.35
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k2",
+    "metric": "chrf++",
+    "n_sentences": 205,
+    "corpus_pivot": 20.19,
+    "corpus_direct": 20.62,
+    "delta": -0.3263,
+    "p_value": 0.8939,
+    "significant": false,
+    "ci_pivot": [
+      19.39,
+      21.05
+    ],
+    "ci_direct": [
+      19.72,
+      21.41
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k3",
+    "metric": "bleu",
+    "n_sentences": 5,
+    "corpus_pivot": 1.97,
+    "corpus_direct": 0.34,
+    "delta": 2.8677,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      2.46,
+      4.04
+    ],
+    "ci_direct": [
+      0.14,
+      0.79
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k3",
+    "metric": "chrf++",
+    "n_sentences": 5,
+    "corpus_pivot": 22.38,
+    "corpus_direct": 12.67,
+    "delta": 9.8553,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      18.15,
+      26.5
+    ],
+    "ci_direct": [
+      7.48,
+      16.79
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k4",
+    "metric": "bleu",
+    "n_sentences": 5,
+    "corpus_pivot": 1.23,
+    "corpus_direct": 0.28,
+    "delta": 2.2266,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      1.91,
+      3.33
+    ],
+    "ci_direct": [
+      0.13,
+      0.67
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes",
+    "k": "k4",
+    "metric": "chrf++",
+    "n_sentences": 5,
+    "corpus_pivot": 21.57,
+    "corpus_direct": 11.62,
+    "delta": 11.0051,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      18.09,
+      28.01
+    ],
+    "ci_direct": [
+      6.82,
+      15.38
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k0",
+    "metric": "bleu",
+    "n_sentences": 205,
+    "corpus_pivot": 6.19,
+    "corpus_direct": 0.16,
+    "delta": 4.0629,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      4.32,
+      6.49
+    ],
+    "ci_direct": [
+      1.09,
+      1.47
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k0",
+    "metric": "chrf++",
+    "n_sentences": 205,
+    "corpus_pivot": 20.38,
+    "corpus_direct": 8.0,
+    "delta": 13.4857,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      20.25,
+      22.79
+    ],
+    "ci_direct": [
+      7.34,
+      8.64
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k1",
+    "metric": "bleu",
+    "n_sentences": 205,
+    "corpus_pivot": 0.26,
+    "corpus_direct": 0.33,
+    "delta": -0.0177,
+    "p_value": 0.5739,
+    "significant": false,
+    "ci_pivot": [
+      0.85,
+      1.18
+    ],
+    "ci_direct": [
+      0.86,
+      1.22
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k1",
+    "metric": "chrf++",
+    "n_sentences": 205,
+    "corpus_pivot": 6.93,
+    "corpus_direct": 7.69,
+    "delta": -0.8432,
+    "p_value": 0.9978,
+    "significant": false,
+    "ci_pivot": [
+      6.69,
+      7.83
+    ],
+    "ci_direct": [
+      7.54,
+      8.69
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k2",
+    "metric": "bleu",
+    "n_sentences": 205,
+    "corpus_pivot": 0.12,
+    "corpus_direct": 0.11,
+    "delta": 0.0681,
+    "p_value": 0.2327,
+    "significant": false,
+    "ci_pivot": [
+      0.87,
+      1.18
+    ],
+    "ci_direct": [
+      0.8,
+      1.12
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k2",
+    "metric": "chrf++",
+    "n_sentences": 205,
+    "corpus_pivot": 5.74,
+    "corpus_direct": 6.95,
+    "delta": -1.1115,
+    "p_value": 0.9999,
+    "significant": false,
+    "ci_pivot": [
+      5.69,
+      6.83
+    ],
+    "ci_direct": [
+      6.84,
+      7.91
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k3",
+    "metric": "bleu",
+    "n_sentences": 205,
+    "corpus_pivot": 0.12,
+    "corpus_direct": 0.28,
+    "delta": 0.6979,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      0.85,
+      1.19
+    ],
+    "ci_direct": [
+      0.25,
+      0.4
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k3",
+    "metric": "chrf++",
+    "n_sentences": 205,
+    "corpus_pivot": 6.5,
+    "corpus_direct": 9.14,
+    "delta": -1.9571,
+    "p_value": 1.0,
+    "significant": false,
+    "ci_pivot": [
+      6.28,
+      7.34
+    ],
+    "ci_direct": [
+      8.35,
+      9.19
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k4",
+    "metric": "bleu",
+    "n_sentences": 205,
+    "corpus_pivot": 0.19,
+    "corpus_direct": 0.22,
+    "delta": 0.8217,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      0.92,
+      1.24
+    ],
+    "ci_direct": [
+      0.21,
+      0.31
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k4",
+    "metric": "chrf++",
+    "n_sentences": 205,
+    "corpus_pivot": 6.16,
+    "corpus_direct": 8.0,
+    "delta": -1.1715,
+    "p_value": 0.9995,
+    "significant": false,
+    "ci_pivot": [
+      6.0,
+      6.97
+    ],
+    "ci_direct": [
+      7.29,
+      8.01
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k5",
+    "metric": "bleu",
+    "n_sentences": 204,
+    "corpus_pivot": 0.07,
+    "corpus_direct": 0.2,
+    "delta": 0.7965,
+    "p_value": 0.0,
+    "significant": true,
+    "ci_pivot": [
+      0.85,
+      1.19
+    ],
+    "ci_direct": [
+      0.18,
+      0.27
+    ]
+  },
+  {
+    "language": "Konkani",
+    "model": "Tower",
+    "k": "k5",
+    "metric": "chrf++",
+    "n_sentences": 204,
+    "corpus_pivot": 5.48,
+    "corpus_direct": 7.19,
+    "delta": -0.9844,
+    "p_value": 0.9986,
+    "significant": false,
+    "ci_pivot": [
+      5.45,
+      6.38
+    ],
+    "ci_direct": [
+      6.55,
+      7.22
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "model": "NousResearch/Hermes-2-Pro-Llama-3-8B",
+  "num_examples": 1,
+  "config": "No pivot",
+  "num_test_examples": 100,
+  "metrics": {
+    "BLEU": 6.27465531099474,
+    "chrF": 29.159400279882092,
+    "TER": 85.47008547008548,
+    "COMET": null
+  }
+}

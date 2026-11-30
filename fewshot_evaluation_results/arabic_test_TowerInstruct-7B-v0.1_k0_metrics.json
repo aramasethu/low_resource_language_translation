@@ -1,0 +1,12 @@
+{
+  "model": "Unbabel/TowerInstruct-7B-v0.1",
+  "num_examples": 0,
+  "config": "No pivot",
+  "num_test_examples": 100,
+  "metrics": {
+    "BLEU": 3.4585921141027356,
+    "chrF": 20.83930990651667,
+    "TER": 149.57264957264957,
+    "COMET": null
+  }
+}

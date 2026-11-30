@@ -1,0 +1,55 @@
+% ================================================================
+% SacreBLEU Signatures — add to appendix / footnote
+% ================================================================
+\subsection{Evaluation Reproducibility}
+\label{appendix:sacrebleu-signatures}
+All BLEU and chrF++ scores in this paper were computed using
+SacreBLEU v2.5.1~\citep{post-2018-call}.
+For reproducibility we report the scoring signatures:
+\begin{itemize}
+  \item BLEU: \texttt{nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1}
+  \item chrF++: \texttt{nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1}
+\end{itemize}
+Statistical significance is assessed via paired bootstrap
+resampling ($n$\,=\,1000) at the $p < 0.05$ level.
+
+% ================================================================
+% Corrected scores with 95% bootstrap CIs
+% ================================================================
+% Konkani              | Hermes-2-Pro    | k=0 | direct  | BLEU 2.13 ± 0.99 | chrF++ 21.34 ± 1.04  (orig BLEU 2.09, orig chrF 24.85)
+% Konkani              | Hermes-2-Pro    | k=0 | pivot   | BLEU 2.20 ± 1.04 | chrF++ 21.55 ± 1.06  (orig BLEU 2.35, orig chrF 24.93)
+% Konkani              | Hermes-2-Pro    | k=1 | pivot   | BLEU 1.93 ± 0.91 | chrF++ 20.31 ± 0.90  (orig BLEU 3.49, orig chrF 30.34)
+% Konkani              | Hermes-2-Pro    | k=2 | pivot   | BLEU 2.49 ± 1.02 | chrF++ 20.19 ± 1.02  (orig BLEU 2.36, orig chrF 27.59)
+% Konkani              | Hermes-2-Pro    | k=3 | pivot   | BLEU 2.31 ± 0.89 | chrF++ 19.92 ± 0.93  (orig BLEU 2.72, orig chrF 25.89)
+% Konkani              | Hermes-2-Pro    | k=4 | pivot   | BLEU 1.48 ± 0.78 | chrF++ 19.22 ± 0.93  (orig BLEU 7.77, orig chrF 27.53)
+% Konkani              | Hermes-2-Pro    | k=5 | pivot   | BLEU 2.09 ± 0.75 | chrF++ 19.76 ± 0.88  (orig BLEU 5.73, orig chrF 28.65)
+% Konkani              | TowerInstruct   | k=0 | direct  | BLEU 0.16 ± 0.07 | chrF++ 8.00 ± 0.67  (orig BLEU 1.52, orig chrF 1.17)
+% Konkani              | TowerInstruct   | k=1 | pivot   | BLEU 0.26 ± 0.21 | chrF++ 6.93 ± 0.58  (orig BLEU 2.58, orig chrF 16.03)
+% Konkani              | TowerInstruct   | k=2 | pivot   | BLEU 0.12 ± 0.06 | chrF++ 5.74 ± 0.56  (orig BLEU 5.68, orig chrF 8.94)
+% Konkani              | TowerInstruct   | k=3 | pivot   | BLEU 0.12 ± 0.06 | chrF++ 6.50 ± 0.55  (orig BLEU 4.11, orig chrF 17.66)
+% Konkani              | TowerInstruct   | k=4 | pivot   | BLEU 0.19 ± 0.15 | chrF++ 6.16 ± 0.50  (orig BLEU 2.84, orig chrF 4.90)
+% Konkani              | TowerInstruct   | k=5 | pivot   | BLEU 0.07 ± 0.02 | chrF++ 5.46 ± 0.51  (orig BLEU 2.84, orig chrF 6.11)
+% Tunisian Arabic      | Hermes-2-Pro    | k=0 | direct  | BLEU 0.83 ± 0.37 | chrF++ 18.11 ± 1.40  (orig BLEU 4.99, orig chrF 25.21)
+% Tunisian Arabic      | Hermes-2-Pro    | k=0 | pivot   | BLEU 0.99 ± 0.77 | chrF++ 18.00 ± 1.32  (orig BLEU 5.06, orig chrF 24.31)
+% Tunisian Arabic      | Hermes-2-Pro    | k=1 | pivot   | BLEU 0.64 ± 0.33 | chrF++ 17.70 ± 1.38  (orig BLEU 4.93, orig chrF 21.27)
+% Tunisian Arabic      | Hermes-2-Pro    | k=2 | pivot   | BLEU 0.74 ± 0.35 | chrF++ 18.03 ± 1.59  (orig BLEU 3.74, orig chrF 18.18)
+% Tunisian Arabic      | Hermes-2-Pro    | k=3 | pivot   | BLEU 0.87 ± 0.37 | chrF++ 18.30 ± 1.77  (orig BLEU 4.20, orig chrF 20.17)
+% Tunisian Arabic      | Hermes-2-Pro    | k=4 | pivot   | BLEU 0.74 ± 0.33 | chrF++ 18.01 ± 1.56  (orig BLEU 4.93, orig chrF 19.42)
+% Tunisian Arabic      | Hermes-2-Pro    | k=5 | pivot   | BLEU 1.09 ± 0.83 | chrF++ 18.60 ± 1.52  (orig BLEU 4.77, orig chrF 16.32)
+% Tunisian Arabic      | TowerInstruct   | k=0 | direct  | BLEU 0.33 ± 0.24 | chrF++ 12.69 ± 1.07  (orig BLEU 3.46, orig chrF 20.84)
+% Tunisian Arabic      | TowerInstruct   | k=0 | pivot   | BLEU 0.38 ± 0.27 | chrF++ 12.69 ± 0.98  (orig BLEU 4.37, orig chrF 16.45)
+% Tunisian Arabic      | TowerInstruct   | k=1 | pivot   | BLEU 0.23 ± 0.18 | chrF++ 11.02 ± 0.86  (orig BLEU 3.46, orig chrF 18.74)
+% Tunisian Arabic      | TowerInstruct   | k=2 | pivot   | BLEU 0.20 ± 0.16 | chrF++ 10.53 ± 0.67  (orig BLEU 4.99, orig chrF 16.57)
+% Tunisian Arabic      | TowerInstruct   | k=3 | pivot   | BLEU 0.19 ± 0.15 | chrF++ 10.06 ± 0.75  (orig BLEU 4.77, orig chrF 17.32)
+% Tunisian Arabic      | TowerInstruct   | k=4 | pivot   | BLEU 0.06 ± 0.01 | chrF++ 9.87 ± 0.72  (orig BLEU 3.09, orig chrF 19.80)
+% Tunisian Arabic      | TowerInstruct   | k=5 | pivot   | BLEU 0.21 ± 0.18 | chrF++ 10.06 ± 0.71  (orig BLEU 3.75, orig chrF 20.63)
+
+% ================================================================
+% Paired significance tests
+% ================================================================
+% Konkani              Hermes-2-Pro    k=0  BLEU      Δ=+0.06  p=0.2400 
+% Konkani              Hermes-2-Pro    k=0  chrF++    Δ=+0.21  p=0.1780 
+% Tunisian Arabic      Hermes-2-Pro    k=0  BLEU      Δ=+0.17  p=0.2980 
+% Tunisian Arabic      Hermes-2-Pro    k=0  chrF++    Δ=-0.11  p=0.6470 
+% Tunisian Arabic      TowerInstruct   k=0  BLEU      Δ=+0.05  p=0.3920 
+% Tunisian Arabic      TowerInstruct   k=0  chrF++    Δ=+0.01  p=0.5020 

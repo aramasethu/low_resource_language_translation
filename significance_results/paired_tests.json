@@ -1,0 +1,80 @@
+[
+  {
+    "language": "Konkani",
+    "model": "Hermes-2-Pro",
+    "k": 0,
+    "metric": "BLEU",
+    "system_a": "pivot",
+    "system_b": "direct",
+    "score_a": 2.2,
+    "score_b": 2.13,
+    "delta": 0.06,
+    "p_value": 0.24,
+    "significant_at_005": false
+  },
+  {
+    "language": "Konkani",
+    "model": "Hermes-2-Pro",
+    "k": 0,
+    "metric": "chrF++",
+    "system_a": "pivot",
+    "system_b": "direct",
+    "score_a": 21.55,
+    "score_b": 21.34,
+    "delta": 0.21,
+    "p_value": 0.178,
+    "significant_at_005": false
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes-2-Pro",
+    "k": 0,
+    "metric": "BLEU",
+    "system_a": "pivot",
+    "system_b": "direct",
+    "score_a": 0.99,
+    "score_b": 0.83,
+    "delta": 0.17,
+    "p_value": 0.298,
+    "significant_at_005": false
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "Hermes-2-Pro",
+    "k": 0,
+    "metric": "chrF++",
+    "system_a": "pivot",
+    "system_b": "direct",
+    "score_a": 18.0,
+    "score_b": 18.11,
+    "delta": -0.11,
+    "p_value": 0.647,
+    "significant_at_005": false
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "TowerInstruct",
+    "k": 0,
+    "metric": "BLEU",
+    "system_a": "pivot",
+    "system_b": "direct",
+    "score_a": 0.38,
+    "score_b": 0.33,
+    "delta": 0.05,
+    "p_value": 0.392,
+    "significant_at_005": false
+  },
+  {
+    "language": "Tunisian Arabic",
+    "model": "TowerInstruct",
+    "k": 0,
+    "metric": "chrF++",
+    "system_a": "pivot",
+    "system_b": "direct",
+    "score_a": 12.69,
+    "score_b": 12.69,
+    "delta": 0.01,
+    "p_value": 0.502,
+    "significant_at_005": false
+  }
+]

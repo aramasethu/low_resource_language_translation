@@ -1,0 +1,650 @@
+{
+  "fewshot_evaluation_results/konkani_test_Hermes-2-Pro-Llama-3-8B_k0.csv": {
+    "file": "fewshot_evaluation_results/konkani_test_Hermes-2-Pro-Llama-3-8B_k0.csv",
+    "language": "Konkani",
+    "model": "Hermes-2-Pro",
+    "k": 0,
+    "setting": "direct",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 2.09,
+      "ci": 6.87,
+      "ci_low": -2.4,
+      "ci_high": 11.33
+    },
+    "chrF": {
+      "score": 24.85,
+      "ci": 12.9,
+      "ci_low": 13.33,
+      "ci_high": 39.14
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k0.csv": {
+    "file": "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k0.csv",
+    "language": "Konkani",
+    "model": "Hermes-2-Pro",
+    "k": 0,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 2.35,
+      "ci": 6.89,
+      "ci_low": -2.43,
+      "ci_high": 11.35
+    },
+    "chrF": {
+      "score": 24.93,
+      "ci": 12.47,
+      "ci_low": 13.72,
+      "ci_high": 38.67
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k1.csv": {
+    "file": "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k1.csv",
+    "language": "Konkani",
+    "model": "Hermes-2-Pro",
+    "k": 1,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 3.49,
+      "ci": 5.4,
+      "ci_low": -0.8,
+      "ci_high": 10.01
+    },
+    "chrF": {
+      "score": 30.34,
+      "ci": 11.13,
+      "ci_low": 13.44,
+      "ci_high": 35.71
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k2.csv": {
+    "file": "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k2.csv",
+    "language": "Konkani",
+    "model": "Hermes-2-Pro",
+    "k": 2,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 2.36,
+      "ci": 8.09,
+      "ci_low": -3.35,
+      "ci_high": 12.82
+    },
+    "chrF": {
+      "score": 27.59,
+      "ci": 9.42,
+      "ci_low": 15.34,
+      "ci_high": 34.18
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k3.csv": {
+    "file": "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k3.csv",
+    "language": "Konkani",
+    "model": "Hermes-2-Pro",
+    "k": 3,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 2.72,
+      "ci": 7.69,
+      "ci_low": -3.05,
+      "ci_high": 12.33
+    },
+    "chrF": {
+      "score": 25.89,
+      "ci": 12.46,
+      "ci_low": 11.83,
+      "ci_high": 36.75
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k4.csv": {
+    "file": "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k4.csv",
+    "language": "Konkani",
+    "model": "Hermes-2-Pro",
+    "k": 4,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 7.77,
+      "ci": 4.23,
+      "ci_low": -0.1,
+      "ci_high": 8.37
+    },
+    "chrF": {
+      "score": 27.53,
+      "ci": 12.09,
+      "ci_low": 11.82,
+      "ci_high": 36.0
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k5.csv": {
+    "file": "results/konkani_test_Hermes-2-Pro-Llama-3-8B_k5.csv",
+    "language": "Konkani",
+    "model": "Hermes-2-Pro",
+    "k": 5,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 5.73,
+      "ci": 6.4,
+      "ci_low": -1.92,
+      "ci_high": 10.88
+    },
+    "chrF": {
+      "score": 28.65,
+      "ci": 13.16,
+      "ci_low": 10.55,
+      "ci_high": 36.87
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "fewshot_evaluation_results/konkani_test_TowerInstruct-7B-v0.1_k0.csv": {
+    "file": "fewshot_evaluation_results/konkani_test_TowerInstruct-7B-v0.1_k0.csv",
+    "language": "Konkani",
+    "model": "TowerInstruct",
+    "k": 0,
+    "setting": "direct",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 1.52,
+      "ci": 3.41,
+      "ci_low": -0.83,
+      "ci_high": 5.99
+    },
+    "chrF": {
+      "score": 1.17,
+      "ci": 10.71,
+      "ci_low": 0.94,
+      "ci_high": 22.35
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_k1.csv": {
+    "file": "results/konkani_test_k1.csv",
+    "language": "Konkani",
+    "model": "TowerInstruct",
+    "k": 1,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 2.58,
+      "ci": 3.13,
+      "ci_low": -0.63,
+      "ci_high": 5.62
+    },
+    "chrF": {
+      "score": 16.03,
+      "ci": 10.12,
+      "ci_low": 1.76,
+      "ci_high": 22.0
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_k2.csv": {
+    "file": "results/konkani_test_k2.csv",
+    "language": "Konkani",
+    "model": "TowerInstruct",
+    "k": 2,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 5.68,
+      "ci": 2.91,
+      "ci_low": -0.41,
+      "ci_high": 5.41
+    },
+    "chrF": {
+      "score": 8.94,
+      "ci": 8.62,
+      "ci_low": 1.78,
+      "ci_high": 19.02
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_k3.csv": {
+    "file": "results/konkani_test_k3.csv",
+    "language": "Konkani",
+    "model": "TowerInstruct",
+    "k": 3,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 4.11,
+      "ci": 3.46,
+      "ci_low": -0.88,
+      "ci_high": 6.04
+    },
+    "chrF": {
+      "score": 17.66,
+      "ci": 8.69,
+      "ci_low": 2.59,
+      "ci_high": 19.98
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_TowerInstruct-7B-v0.1_k4.csv": {
+    "file": "results/konkani_test_TowerInstruct-7B-v0.1_k4.csv",
+    "language": "Konkani",
+    "model": "TowerInstruct",
+    "k": 4,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 2.84,
+      "ci": 3.9,
+      "ci_low": -1.03,
+      "ci_high": 6.78
+    },
+    "chrF": {
+      "score": 4.9,
+      "ci": 7.93,
+      "ci_low": 2.55,
+      "ci_high": 18.4
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/konkani_test_k5.csv": {
+    "file": "results/konkani_test_k5.csv",
+    "language": "Konkani",
+    "model": "TowerInstruct",
+    "k": 5,
+    "setting": "pivot",
+    "n_samples": 205,
+    "BLEU": {
+      "score": 2.84,
+      "ci": 2.83,
+      "ci_low": -0.52,
+      "ci_high": 5.13
+    },
+    "chrF": {
+      "score": 6.11,
+      "ci": 7.8,
+      "ci_low": 2.01,
+      "ci_high": 17.61
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "fewshot_evaluation_results/arabic_test_Hermes-2-Pro-Llama-3-8B_k0.csv": {
+    "file": "fewshot_evaluation_results/arabic_test_Hermes-2-Pro-Llama-3-8B_k0.csv",
+    "language": "Tunisian Arabic",
+    "model": "Hermes-2-Pro",
+    "k": 0,
+    "setting": "direct",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 4.99,
+      "ci": 10.68,
+      "ci_low": -3.96,
+      "ci_high": 17.4
+    },
+    "chrF": {
+      "score": 25.21,
+      "ci": 16.85,
+      "ci_low": 4.65,
+      "ci_high": 38.36
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k0.csv": {
+    "file": "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k0.csv",
+    "language": "Tunisian Arabic",
+    "model": "Hermes-2-Pro",
+    "k": 0,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 5.06,
+      "ci": 10.68,
+      "ci_low": -4.18,
+      "ci_high": 17.19
+    },
+    "chrF": {
+      "score": 24.31,
+      "ci": 14.29,
+      "ci_low": 7.15,
+      "ci_high": 35.74
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k1.csv": {
+    "file": "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k1.csv",
+    "language": "Tunisian Arabic",
+    "model": "Hermes-2-Pro",
+    "k": 1,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 4.93,
+      "ci": 11.82,
+      "ci_low": -4.87,
+      "ci_high": 18.78
+    },
+    "chrF": {
+      "score": 21.27,
+      "ci": 19.12,
+      "ci_low": 2.99,
+      "ci_high": 41.23
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k2.csv": {
+    "file": "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k2.csv",
+    "language": "Tunisian Arabic",
+    "model": "Hermes-2-Pro",
+    "k": 2,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 3.74,
+      "ci": 12.7,
+      "ci_low": -6.2,
+      "ci_high": 19.21
+    },
+    "chrF": {
+      "score": 18.18,
+      "ci": 17.17,
+      "ci_low": 4.73,
+      "ci_high": 39.08
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k3.csv": {
+    "file": "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k3.csv",
+    "language": "Tunisian Arabic",
+    "model": "Hermes-2-Pro",
+    "k": 3,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 4.2,
+      "ci": 13.13,
+      "ci_low": -6.73,
+      "ci_high": 19.53
+    },
+    "chrF": {
+      "score": 20.17,
+      "ci": 17.17,
+      "ci_low": 5.24,
+      "ci_high": 39.59
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k4.csv": {
+    "file": "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k4.csv",
+    "language": "Tunisian Arabic",
+    "model": "Hermes-2-Pro",
+    "k": 4,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 4.93,
+      "ci": 11.68,
+      "ci_low": -5.33,
+      "ci_high": 18.03
+    },
+    "chrF": {
+      "score": 19.42,
+      "ci": 14.53,
+      "ci_low": 7.72,
+      "ci_high": 36.78
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k5.csv": {
+    "file": "results/arabic_test_Hermes-2-Pro-Llama-3-8B_k5.csv",
+    "language": "Tunisian Arabic",
+    "model": "Hermes-2-Pro",
+    "k": 5,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 4.77,
+      "ci": 11.82,
+      "ci_low": -5.36,
+      "ci_high": 18.28
+    },
+    "chrF": {
+      "score": 16.32,
+      "ci": 17.08,
+      "ci_low": 5.96,
+      "ci_high": 40.12
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "fewshot_evaluation_results/arabic_test_TowerInstruct-7B-v0.1_k0.csv": {
+    "file": "fewshot_evaluation_results/arabic_test_TowerInstruct-7B-v0.1_k0.csv",
+    "language": "Tunisian Arabic",
+    "model": "TowerInstruct",
+    "k": 0,
+    "setting": "direct",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 3.46,
+      "ci": 8.98,
+      "ci_low": -4.32,
+      "ci_high": 13.65
+    },
+    "chrF": {
+      "score": 20.84,
+      "ci": 15.16,
+      "ci_low": 2.13,
+      "ci_high": 32.44
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_TowerInstruct-7B-v0.1_k0.csv": {
+    "file": "results/arabic_test_TowerInstruct-7B-v0.1_k0.csv",
+    "language": "Tunisian Arabic",
+    "model": "TowerInstruct",
+    "k": 0,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 4.37,
+      "ci": 7.99,
+      "ci_low": -3.0,
+      "ci_high": 12.97
+    },
+    "chrF": {
+      "score": 16.45,
+      "ci": 16.21,
+      "ci_low": 1.02,
+      "ci_high": 33.45
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_TowerInstruct-7B-v0.1_k1.csv": {
+    "file": "results/arabic_test_TowerInstruct-7B-v0.1_k1.csv",
+    "language": "Tunisian Arabic",
+    "model": "TowerInstruct",
+    "k": 1,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 3.46,
+      "ci": 7.99,
+      "ci_low": -4.73,
+      "ci_high": 11.25
+    },
+    "chrF": {
+      "score": 18.74,
+      "ci": 9.39,
+      "ci_low": 6.34,
+      "ci_high": 25.12
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_TowerInstruct-7B-v0.1_k2.csv": {
+    "file": "results/arabic_test_TowerInstruct-7B-v0.1_k2.csv",
+    "language": "Tunisian Arabic",
+    "model": "TowerInstruct",
+    "k": 2,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 4.99,
+      "ci": 9.5,
+      "ci_low": -6.05,
+      "ci_high": 12.94
+    },
+    "chrF": {
+      "score": 16.57,
+      "ci": 7.44,
+      "ci_low": 7.66,
+      "ci_high": 22.54
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_TowerInstruct-7B-v0.1_k3.csv": {
+    "file": "results/arabic_test_TowerInstruct-7B-v0.1_k3.csv",
+    "language": "Tunisian Arabic",
+    "model": "TowerInstruct",
+    "k": 3,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 4.77,
+      "ci": 7.99,
+      "ci_low": -5.03,
+      "ci_high": 10.94
+    },
+    "chrF": {
+      "score": 17.32,
+      "ci": 9.31,
+      "ci_low": 5.59,
+      "ci_high": 24.2
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_TowerInstruct-7B-v0.1_k4.csv": {
+    "file": "results/arabic_test_TowerInstruct-7B-v0.1_k4.csv",
+    "language": "Tunisian Arabic",
+    "model": "TowerInstruct",
+    "k": 4,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 3.09,
+      "ci": 8.23,
+      "ci_low": -5.86,
+      "ci_high": 10.59
+    },
+    "chrF": {
+      "score": 19.8,
+      "ci": 8.45,
+      "ci_low": 6.0,
+      "ci_high": 22.89
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  },
+  "results/arabic_test_TowerInstruct-7B-v0.1_k5.csv": {
+    "file": "results/arabic_test_TowerInstruct-7B-v0.1_k5.csv",
+    "language": "Tunisian Arabic",
+    "model": "TowerInstruct",
+    "k": 5,
+    "setting": "pivot",
+    "n_samples": 100,
+    "BLEU": {
+      "score": 3.75,
+      "ci": 7.5,
+      "ci_low": -4.67,
+      "ci_high": 10.32
+    },
+    "chrF": {
+      "score": 20.63,
+      "ci": 6.72,
+      "ci_low": 8.1,
+      "ci_high": 21.55
+    },
+    "signatures": {
+      "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+      "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+    }
+  }
+}
